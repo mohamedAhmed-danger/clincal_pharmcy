@@ -1,0 +1,19 @@
+{
+  "pairs": [
+    {"drug_a": "Metformin", "drug_b": "Furosemide", "severity": "moderate", "description": "Furosemide may increase Metformin plasma levels; monitor renal function closely."},
+    {"drug_a": "Metformin", "drug_b": "ACE inhibitor", "severity": "moderate", "description": "ACE inhibitors may alter glycemic control; monitor blood glucose."},
+    {"drug_a": "ACE inhibitor", "drug_b": "ARB", "severity": "major", "description": "Dual RAAS blockade increases risk of hypotension, hyperkalemia, and renal failure."},
+    {"drug_a": "ACE inhibitor", "drug_b": "Diuretic", "severity": "moderate", "description": "Risk of first-dose hypotension; initiate ACE inhibitor at low dose."},
+    {"drug_a": "ACE inhibitor", "drug_b": "Potassium", "severity": "major", "description": "ACE inhibitors reduce potassium excretion; risk of hyperkalemia."},
+    {"drug_a": "Beta-blocker", "drug_b": "Calcium channel blocker", "severity": "major", "description": "Additive AV block and bradycardia risk, especially with diltiazem/verapamil."},
+    {"drug_a": "Antibiotic", "drug_b": "Statin", "severity": "moderate", "description": "Some antibiotics (e.g. clarithromycin) inhibit CYP3A4 and increase statin levels, risk of myopathy."},
+    {"drug_a": "ARB", "drug_b": "Diuretic", "severity": "moderate", "description": "Additive antihypertensive effect; monitor blood pressure and electrolytes."},
+    {"drug_a": "Insulin", "drug_b": "Beta-blocker", "severity": "moderate", "description": "Beta-blockers may mask hypoglycemia symptoms except sweating; monitor blood glucose."},
+    {"drug_a": "Diuretic", "drug_b": "Insulin", "severity": "moderate", "description": "Thiazide/loop diuretics may impair glucose tolerance; adjust insulin dose accordingly."},
+    {"drug_a": "Statin", "drug_b": "Calcium channel blocker", "severity": "moderate", "description": "Amlodipine may increase simvastatin levels; cap simvastatin at 20mg/day."},
+    {"drug_a": "Metformin", "drug_b": "Diuretic", "severity": "moderate", "description": "Diuretics can cause dehydration, increasing risk of lactic acidosis with Metformin."},
+    {"drug_a": "ACE inhibitor", "drug_b": "Antibiotic", "severity": "minor", "description": "Trimethoprim-containing antibiotics increase risk of hyperkalemia with ACE inhibitors."},
+    {"drug_a": "PPI", "drug_b": "Antibiotic", "severity": "minor", "description": "PPIs may alter absorption of some antibiotics (e.g., ampicillin, ketoconazole)."},
+    {"drug_a": "Insulin", "drug_b": "ACE inhibitor", "severity": "moderate", "description": "ACE inhibitors may enhance insulin sensitivity; increased risk of hypoglycemia."}
+  ]
+}

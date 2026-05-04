@@ -1,0 +1,457 @@
+[
+  {
+    "id": "PT-294191",
+    "name": "Hassan Fawzy",
+    "age": 55,
+    "sex": "male",
+    "weight": 70,
+    "department": "Cardiology",
+    "diagnosis": "Hypertension",
+    "comorbidities": "",
+    "admission_date": "2025-10-01",
+    "discharge_date": "2025-10-13",
+    "labs": [
+      {
+        "date": "2025-10-01",
+        "serum_creatinine": 1.29
+      }
+    ],
+    "medications": [
+      "Diuretic"
+    ]
+  },
+  {
+    "id": "PT-224073",
+    "name": "Salma Kamel",
+    "age": 51,
+    "sex": "female",
+    "weight": 60,
+    "department": "Nephrology",
+    "diagnosis": "Acute Kidney Injury",
+    "comorbidities": "",
+    "admission_date": "2026-01-04",
+    "discharge_date": "2026-01-05",
+    "labs": [
+      {
+        "date": "2026-01-04",
+        "serum_creatinine": 0.96
+      }
+    ],
+    "medications": [
+      "Calcium channel blocker",
+      "Metformin"
+    ]
+  },
+  {
+    "id": "PT-459440",
+    "name": "Ahmed Hassan",
+    "age": 24,
+    "sex": "male",
+    "weight": 70,
+    "department": "Nephrology",
+    "diagnosis": "Acute Kidney Injury",
+    "comorbidities": "HTN, T2DM",
+    "admission_date": "2025-10-31",
+    "discharge_date": "2025-11-06",
+    "labs": [
+      {
+        "date": "2025-10-31",
+        "serum_creatinine": 1.01
+      }
+    ],
+    "medications": [
+      "ACE inhibitor",
+      "Antibiotic",
+      "Metformin",
+      "PPI"
+    ]
+  },
+  {
+    "id": "PT-855283",
+    "name": "Mostafa Abdelrahman",
+    "age": 29,
+    "sex": "male",
+    "weight": 70,
+    "department": "Oncology",
+    "diagnosis": "Anemia",
+    "comorbidities": "Dyslipidemia, HTN",
+    "admission_date": "2025-06-19",
+    "discharge_date": "2025-07-02",
+    "labs": [
+      {
+        "date": "2025-06-19",
+        "serum_creatinine": 1.18
+      }
+    ],
+    "medications": [
+      "ACE inhibitor"
+    ]
+  },
+  {
+    "id": "PT-507210",
+    "name": "Mohamed Fawzy",
+    "age": 82,
+    "sex": "male",
+    "weight": 70,
+    "department": "Cardiology",
+    "diagnosis": "Pneumonia",
+    "comorbidities": "",
+    "admission_date": "2025-11-05",
+    "discharge_date": "2025-11-07",
+    "labs": [
+      {
+        "date": "2025-11-05",
+        "serum_creatinine": 0.82
+      }
+    ],
+    "medications": [
+      "ACE inhibitor",
+      "Beta-blocker",
+      "Calcium channel blocker",
+      "PPI"
+    ]
+  },
+  {
+    "id": "PT-551327",
+    "name": "Mai Soliman",
+    "age": 45,
+    "sex": "female",
+    "weight": 60,
+    "department": "Internal Medicine",
+    "diagnosis": "Anemia",
+    "comorbidities": "Dyslipidemia, IHD",
+    "admission_date": "2025-09-20",
+    "discharge_date": "2025-09-24",
+    "labs": [
+      {
+        "date": "2025-09-20",
+        "serum_creatinine": 1.15
+      }
+    ],
+    "medications": [
+      "ARB",
+      "Insulin"
+    ]
+  },
+  {
+    "id": "PT-415360",
+    "name": "Tarek Kandil",
+    "age": 36,
+    "sex": "male",
+    "weight": 70,
+    "department": "Endocrinology",
+    "diagnosis": "COPD Exacerbation",
+    "comorbidities": "",
+    "admission_date": "2026-02-09",
+    "discharge_date": "2026-02-10",
+    "labs": [
+      {
+        "date": "2026-02-09",
+        "serum_creatinine": 2.75
+      }
+    ],
+    "medications": [
+      "Beta-blocker",
+      "Calcium channel blocker",
+      "Diuretic"
+    ]
+  },
+  {
+    "id": "PT-604154",
+    "name": "Mina Ali",
+    "age": 25,
+    "sex": "male",
+    "weight": 70,
+    "department": "Gastroenterology",
+    "diagnosis": "Acute Kidney Injury",
+    "comorbidities": "Smoking",
+    "admission_date": "2025-11-24",
+    "discharge_date": "2025-12-07",
+    "labs": [
+      {
+        "date": "2025-11-24",
+        "serum_creatinine": 0.96
+      }
+    ],
+    "medications": [
+      "Diuretic",
+      "PPI"
+    ]
+  },
+  {
+    "id": "PT-702829",
+    "name": "Ahmed Kandil",
+    "age": 59,
+    "sex": "male",
+    "weight": 70,
+    "department": "Oncology",
+    "diagnosis": "Chronic Kidney Disease",
+    "comorbidities": "",
+    "admission_date": "2026-02-07",
+    "discharge_date": "2026-02-08",
+    "labs": [
+      {
+        "date": "2026-02-07",
+        "serum_creatinine": 0.98
+      }
+    ],
+    "medications": [
+      "Antibiotic",
+      "Diuretic",
+      "Insulin"
+    ]
+  },
+  {
+    "id": "PT-116731",
+    "name": "Rana Ezzat",
+    "age": 43,
+    "sex": "female",
+    "weight": 60,
+    "department": "Internal Medicine",
+    "diagnosis": "Pneumonia",
+    "comorbidities": "",
+    "admission_date": "2025-08-18",
+    "discharge_date": "2025-08-22",
+    "labs": [
+      {
+        "date": "2025-08-18",
+        "serum_creatinine": 0.56
+      }
+    ],
+    "medications": [
+      "Antibiotic",
+      "Diuretic",
+      "Statin"
+    ]
+  },
+  {
+    "id": "PT-693194",
+    "name": "Hassan Nasser",
+    "age": 67,
+    "sex": "male",
+    "weight": 70,
+    "department": "Internal Medicine",
+    "diagnosis": "COPD Exacerbation",
+    "comorbidities": "",
+    "admission_date": "2026-02-07",
+    "discharge_date": "2026-02-17",
+    "labs": [
+      {
+        "date": "2026-02-07",
+        "serum_creatinine": 1.08
+      }
+    ],
+    "medications": [
+      "Calcium channel blocker",
+      "Metformin",
+      "PPI",
+      "Statin"
+    ]
+  },
+  {
+    "id": "PT-634339",
+    "name": "Sara Mohamed",
+    "age": 41,
+    "sex": "female",
+    "weight": 60,
+    "department": "ICU",
+    "diagnosis": "Hypertension",
+    "comorbidities": "HTN",
+    "admission_date": "2026-04-22",
+    "discharge_date": "2026-04-29",
+    "labs": [
+      {
+        "date": "2026-04-22",
+        "serum_creatinine": 0.45
+      }
+    ],
+    "medications": [
+      "Antibiotic"
+    ]
+  },
+  {
+    "id": "PT-559862",
+    "name": "Reem Ibrahim",
+    "age": 88,
+    "sex": "female",
+    "weight": 60,
+    "department": "Endocrinology",
+    "diagnosis": "Type 2 Diabetes Mellitus",
+    "comorbidities": "",
+    "admission_date": "2026-02-14",
+    "discharge_date": "2026-02-15",
+    "labs": [
+      {
+        "date": "2026-02-14",
+        "serum_creatinine": 1.09
+      }
+    ],
+    "medications": [
+      "Antibiotic",
+      "Metformin",
+      "Statin"
+    ]
+  },
+  {
+    "id": "PT-505770",
+    "name": "Youssef Mohamed",
+    "age": 69,
+    "sex": "male",
+    "weight": 70,
+    "department": "Endocrinology",
+    "diagnosis": "Type 2 Diabetes Mellitus",
+    "comorbidities": "Dyslipidemia, IHD, Obesity",
+    "admission_date": "2025-08-19",
+    "discharge_date": "2025-08-29",
+    "labs": [
+      {
+        "date": "2025-08-19",
+        "serum_creatinine": 1.27
+      }
+    ],
+    "medications": [
+      "PPI"
+    ]
+  },
+  {
+    "id": "PT-730782",
+    "name": "Aya Salem",
+    "age": 64,
+    "sex": "female",
+    "weight": 60,
+    "department": "Surgery",
+    "diagnosis": "Gastroenteritis",
+    "comorbidities": "Obesity",
+    "admission_date": "2026-04-19",
+    "discharge_date": "2026-04-22",
+    "labs": [
+      {
+        "date": "2026-04-19",
+        "serum_creatinine": 0.64
+      }
+    ],
+    "medications": [
+      "ARB",
+      "Calcium channel blocker",
+      "Metformin",
+      "PPI"
+    ]
+  },
+  {
+    "id": "PT-128606",
+    "name": "Mariam Sayed",
+    "age": 47,
+    "sex": "female",
+    "weight": 60,
+    "department": "Nephrology",
+    "diagnosis": "COPD Exacerbation",
+    "comorbidities": "",
+    "admission_date": "2025-07-07",
+    "discharge_date": "2025-07-21",
+    "labs": [
+      {
+        "date": "2025-07-07",
+        "serum_creatinine": 0.7
+      }
+    ],
+    "medications": [
+      "Antibiotic",
+      "Calcium channel blocker",
+      "Diuretic"
+    ]
+  },
+  {
+    "id": "PT-116971",
+    "name": "Hussein Mahmoud",
+    "age": 36,
+    "sex": "male",
+    "weight": 70,
+    "department": "Internal Medicine",
+    "diagnosis": "Acute Kidney Injury",
+    "comorbidities": "",
+    "admission_date": "2026-04-06",
+    "discharge_date": "2026-04-20",
+    "labs": [
+      {
+        "date": "2026-04-06",
+        "serum_creatinine": 1.03
+      }
+    ],
+    "medications": [
+      "Antibiotic",
+      "Diuretic",
+      "PPI",
+      "Statin"
+    ]
+  },
+  {
+    "id": "PT-518280",
+    "name": "Fatma Abdelrahman",
+    "age": 52,
+    "sex": "female",
+    "weight": 60,
+    "department": "Internal Medicine",
+    "diagnosis": "Pneumonia",
+    "comorbidities": "CKD, HTN, T2DM",
+    "admission_date": "2025-08-10",
+    "discharge_date": "2025-08-16",
+    "labs": [
+      {
+        "date": "2025-08-10",
+        "serum_creatinine": 3.3
+      }
+    ],
+    "medications": [
+      "Calcium channel blocker",
+      "Diuretic"
+    ]
+  },
+  {
+    "id": "PT-714337",
+    "name": "Rana Ali",
+    "age": 33,
+    "sex": "female",
+    "weight": 60,
+    "department": "Emergency",
+    "diagnosis": "Hypertension",
+    "comorbidities": "Dyslipidemia, T2DM",
+    "admission_date": "2026-02-11",
+    "discharge_date": "2026-02-22",
+    "labs": [
+      {
+        "date": "2026-02-11",
+        "serum_creatinine": 1.04
+      }
+    ],
+    "medications": [
+      "ARB",
+      "Antibiotic",
+      "Diuretic",
+      "Statin"
+    ]
+  },
+  {
+    "id": "PT-239816",
+    "name": "Mohamed Ezzat",
+    "age": 25,
+    "sex": "male",
+    "weight": 70,
+    "department": "Gastroenterology",
+    "diagnosis": "UTI",
+    "comorbidities": "IHD, Smoking",
+    "admission_date": "2025-07-28",
+    "discharge_date": "2025-07-31",
+    "labs": [
+      {
+        "date": "2025-07-28",
+        "serum_creatinine": 0.84
+      }
+    ],
+    "medications": [
+      "ACE inhibitor",
+      "ARB",
+      "Beta-blocker",
+      "Diuretic"
+    ]
+  }
+]

@@ -1,0 +1,4525 @@
+{
+  "Amikacin": {
+    "thresholds": [],
+    "notes": [
+      "normal renal function.",
+      "\u2022 Dosing: Renal impairment Adult:",
+      "CrCl",
+      "\u2022 Dosing: Altered Kidney Function: Pediatric",
+      "Note: Renally adjusted dose recommendations are based on doses of 5 to 7.5",
+      "Continuous renal replacement therapy (CRRT): 7.5 mg/kg/dose every 12 hours,"
+    ]
+  },
+  "Gentamicin": {
+    "thresholds": [
+      "caution in patients with CrCl <40 mL/minute",
+      "Note: Use with caution in patients with CrCl <40 mL/minute; high-dose, extended-interval dosing",
+      "CrCl \u226560 mL/minute: IV: Administer every 24 hours; adjust dose and/or interval based on",
+      "CrCl 40 to <60 mL/minute: IV: Administer every 36 hours; adjust dose and/or interval based on",
+      "CrCl 20 to <40 mL/minute: IV: Administer every 48 hours; adjust dose and/or interval based on",
+      "CrCl <20 mL/minute: IV: Administer usual dose once, then determine subsequent dose and",
+      "CrCl \u226560 mL/minute: IM, IV: No dosage adjustment necessary.",
+      "CrCl \u226540 to <60 mL/minute: IM, IV: Administer usual dose every 12 hours; adjust dose and/or",
+      "CrCl 20 to <40 mL/minute: IM, IV: Administer usual dose every 24 hours; adjust dose and/or",
+      "CrCl <20 mL/minute: IM, IV: Administer usual dose every 36 to 48 hours; adjust dose and/or"
+    ],
+    "notes": [
+      "caution in patients with CrCl <40 mL/minute",
+      "Dosing: Renal Impairment: Adult",
+      "Note: Use with caution in patients with CrCl <40 mL/minute; high-dose, extended-interval dosing",
+      "CrCl \u226560 mL/minute: IV: Administer every 24 hours; adjust dose and/or interval based on",
+      "CrCl 40 to <60 mL/minute: IV: Administer every 36 hours; adjust dose and/or interval based on",
+      "CrCl 20 to <40 mL/minute: IV: Administer every 48 hours; adjust dose and/or interval based on"
+    ]
+  },
+  "Neomycin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "renal insufficiency. The risk of nephro- and/or ototoxicity is increased in patients with renal",
+      "Serum creatinine/BUN at baseline and periodically during chronic therapy; audiometry in",
+      "preexisting renal impairment, concomitant nephrotoxic medications, advanced age and",
+      "dehydration. Discontinue treatment if signs of nephrotoxicity occur; renal damage is usually",
+      "\u2022 Renal impairment: Use with caution in patients with preexisting renal insufficiency; dosage"
+    ]
+  },
+  "Streptomycin": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <30 mL/minute: 15 mg/kg/dose 2 to 3 times weekly."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl more than 50 mL/minute: Administer the dose every 24 hours.",
+      "CrCl 10 to 50 mL/minute: Administer the dose every 24 to 72 hours.",
+      "CrCl less than 10 mL/minute: Administer the dose every 72 to 96 hours.",
+      "CrCl \u226530 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <30 mL/minute: 15 mg/kg/dose 2 to 3 times weekly."
+    ]
+  },
+  "Tobramycin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "dysfunction, renal dysfunction, and/or concomitant use of nephrotoxic drugs. One hour after",
+      "Urinalysis, urine output, BUN, serum creatinine, peak, and trough plasma tobramycin levels.",
+      "renal dysfunction or taking concomitant nephrotoxic drugs should be closely monitored",
+      "(renal function tests and serum tobramycin concentrations) as clinically indicated. If"
+    ]
+  },
+  "Albendazole": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:"
+    ]
+  },
+  "Diethylcarbamazine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Renal function at baseline and periodically during treatment; in patients with loiasis, measure",
+      "\u2022 Renal impairment: Use with caution; dosage reduction recommended."
+    ]
+  },
+  "Ivermectin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:"
+    ]
+  },
+  "Levamisole": {
+    "thresholds": [],
+    "notes": [
+      "Renal: Renal failure, elevated serum creatinine rarely."
+    ]
+  },
+  "Mebendazole": {
+    "thresholds": [
+      "Periodic hematologic, hepatic, and renal function; check for helminth ova in feces within 3-4"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "Periodic hematologic, hepatic, and renal function; check for helminth ova in feces within 3-4"
+    ]
+  },
+  "Niclosamide": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult"
+    ]
+  },
+  "Praziquantel": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult"
+    ]
+  },
+  "Pyrantel": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:"
+    ]
+  },
+  "Triclabendazole": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:"
+    ]
+  },
+  "Amphotericin B": {
+    "thresholds": [
+      "[>0.1 mg/ml]), renal insufficiency"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult, Pediatric",
+      "Altered kidney function: IV: No dosage adjustment necessary for any degree of kidney",
+      "Renal replacement therapy: Poorly dialyzed; no supplemental dose or dosage adjustment",
+      "Renal: Renal function abnormality (including azotemia, renal tubular acidosis, nephrocalcinosis",
+      "[>0.1 mg/ml]), renal insufficiency",
+      "BUN and serum creatinine levels should be determined every other day when therapy is increased"
+    ]
+  },
+  "Anidulafungin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Renal: Increased serum creatinine (5%)",
+      "pulmonary deterioration, and renal and hepatic failure have been reported in premature"
+    ]
+  },
+  "Caspofungin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Renal: Increased serum creatinine",
+      "Renal: Hematuria, increased blood urea nitrogen, renal failure"
+    ]
+  },
+  "Fluconazole": {
+    "thresholds": [
+      "CrCl >50 mL/minute: No dosage adjustment necessary.",
+      "CrCl \u226450 mL/minute: Reduce maintenance dose by 50%."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "CrCl >50 mL/minute: No dosage adjustment necessary.",
+      "CrCl \u226450 mL/minute: Reduce maintenance dose by 50%.",
+      "CrCl less than 10 mL/minute/1.73 m2: for pediatrics, administer usual loading dose, then reduce",
+      "Periodic liver function tests (AST, ALT, alkaline phosphatase) and renal function tests, potassium",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment; dosage adjustment may"
+    ]
+  },
+  "Griseofulvin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "Periodic renal, hepatic, and hematopoietic function tests especially with long-term use"
+    ]
+  },
+  "Itraconazole Dosage form/ strengths Capsules 100mg, Syrup 10mg/ml": {
+    "thresholds": [
+      "prolonged therapy (>1 month). Obtain renal function tests and serum concentrations (when"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "Use with caution in patients with renal impairment; dosage adjustment may be needed.",
+      "prolonged therapy (>1 month). Obtain renal function tests and serum concentrations (when",
+      "caution in patients with risk factors for HF (COPD, renal failure, edematous disorders,",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment; limited information",
+      "ticagrelor and, in subjects with varying degrees of renal or hepatic impairment, colchicine,"
+    ]
+  },
+  "Ketoconazole": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "term use); adrenal function as clinically necessary",
+      "\u2022 Adrenal suppression: High doses of ketoconazole may depress adrenocortical function;",
+      "not be exceeded. Monitor adrenal function as clinically necessary, particularly in patients with",
+      "adrenal insufficiency and in patients under prolonged stress (eg, intensive care, major"
+    ]
+  },
+  "Micafungin": {
+    "thresholds": [
+      "-Renal: Renal failure syndrome (infants, children, and adolescents: <15%)",
+      "Renal: Renal failure syndrome (infants, children, and adolescents: <15%)"
+    ],
+    "notes": [
+      "-Renal Impairment:",
+      "-No dosage adjustment necessary for any degree of kidney dysfunction",
+      "-Renal: Renal failure syndrome (infants, children, and adolescents: <15%)",
+      "Renal: Renal failure syndrome (infants, children, and adolescents: <15%)",
+      "-Serum creatinine, BUN",
+      "-Use with caution in patients that develop worsening renal function during treatment and"
+    ]
+  },
+  "Nystatin Dosage form/ strengths Oral drops (suspension)": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:"
+    ]
+  },
+  "Voriconazole": {
+    "thresholds": [
+      "CrCl \u226550 mL/minute: There are no dosage adjustments needed.",
+      "CrCl <50 mL/minute: There are no specific dosage adjustments necessary while it is recommended",
+      "voriconazole when possible. IV therapy has been used in select patients with CrCl <50 mL/minute",
+      "CrCl \u226550 mL/minute: There are no dosage adjustments provided needed.",
+      "CrCl <50 mL/minute: There are no pediatric-specific dosage adjustments provided; has not been",
+      "Renal: Increased serum creatinine (children, adolescents: <5%; adults: \u226421%)"
+    ],
+    "notes": [
+      "treatment of disseminated Candida infections of the skin and abdomen, kidney, bladder wall, and",
+      "Dosing: Renal Impairment: Adult",
+      "CrCl \u226550 mL/minute: There are no dosage adjustments needed.",
+      "CrCl <50 mL/minute: There are no specific dosage adjustments necessary while it is recommended",
+      "of IV voriconazole; if IV therapy is used, closely monitor serum creatinine and change to oral",
+      "voriconazole when possible. IV therapy has been used in select patients with CrCl <50 mL/minute"
+    ]
+  },
+  "Posaconazole": {
+    "thresholds": [
+      "eGFR \u226550 mL/minute/1.73 m2: No dosage adjustment recommended.",
+      "eGFR <50 mL/minute/1.73 m2: Avoid use unless risk/benefit assessment warrants use; the",
+      "eGFR \u226520 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "eGFR <20 mL/minute/1.73 m2: No dosage adjustment necessary; however, monitor for",
+      "Renal: Acute kidney injury (<5%)",
+      "\u2022 Renal impairment: Do not use injection in patients with eGFR <50 mL/minute/1.73 m2, unless",
+      "patients with eGFR <50 mL/minute/1.73 m2; injection contains excipient cyclodextrin (sulfobutyl",
+      "outweighs the risk. If injection is used in patients with eGFR <50 mL/minute, monitor serum"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "eGFR \u226550 mL/minute/1.73 m2: No dosage adjustment recommended.",
+      "eGFR <50 mL/minute/1.73 m2: Avoid use unless risk/benefit assessment warrants use; the",
+      "intravenous vehicle (cyclodextrin) may accumulate. Monitor serum creatinine levels; if increases",
+      "eGFR \u226520 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "eGFR <20 mL/minute/1.73 m2: No dosage adjustment necessary; however, monitor for"
+    ]
+  },
+  "Artemether and lumefantrine": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:"
+    ]
+  },
+  "Artesunate": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:",
+      "-Renal: Acute renal failure (9%)"
+    ]
+  },
+  "Artesunate and amodiaquine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment; has not been"
+    ]
+  },
+  "Chloroquine": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:",
+      "- CBC (with differential), liver function, and renal function at baseline and periodically",
+      "acute renal failure])."
+    ]
+  },
+  "Hydroxychloroquine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CBC (with differential) at baseline and periodically; liver function; renal function (in patients",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment; dosage reduction"
+    ]
+  },
+  "Mefloquine": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:"
+    ]
+  },
+  "Pyrimethamine": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:",
+      "-Hepatic and renal function",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment."
+    ]
+  },
+  "Sulfadoxine and Pyrimethamine": {
+    "thresholds": [],
+    "notes": [
+      "-Renal impairment:",
+      "with renal failure.",
+      "-Prophylactic use in patients with renal failure, hepatic failure, or blood dyscrasias",
+      "-Renal impairment"
+    ]
+  },
+  "Abacavir": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment"
+    ]
+  },
+  "Lamivudine": {
+    "thresholds": [
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary.",
+      "CrCl <5 mL/minute: Administer 50 mg first dose, then 25 mg once daily.",
+      "CrCl <5 mL/minute: Administer 35 mg first dose, then 10 mg once daily.",
+      "impairment; assuming CrCl <5 mL/minute, administer 35 mg first dose, then 10 mg once daily."
+    ],
+    "notes": [
+      "Renal Impairment: Adult in HIV treatment",
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary.",
+      "CrCl 30 to 49 mL/minute: Administer 150 mg once daily.",
+      "CrCl 15 to 29 mL/minute: Administer 150 mg first dose, then 100 mg once daily.",
+      "CrCl 5 to 14 mL/minute: Administer 150 mg first dose, then 50 mg once daily.",
+      "CrCl <5 mL/minute: Administer 50 mg first dose, then 25 mg once daily."
+    ]
+  },
+  "Tenofovir Disoproxil fumarate": {
+    "thresholds": [
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary.",
+      "CrCl <10 mL/minute: has not been studied. avoid use. If no alternative therapy is available,",
+      "decreased in patients with CrCl <50 mL/minute",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment (CrCl <50 mL/minute);",
+      "with preexisting kidney disease (CrCl <50 mL/minute and not on hemodialysis or GFR <60"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary.",
+      "CrCl 30 to 49 mL/minute: 300 mg every 48 hours",
+      "CrCl 10 to 29 mL/minute: 300 mg every 72 to 96 hours (twice weekly)",
+      "CrCl <10 mL/minute: has not been studied. avoid use. If no alternative therapy is available,",
+      "Dosing: Renal Impairment: Pediatric"
+    ]
+  },
+  "Zidovudine": {
+    "thresholds": [
+      "CrCl \u226515 mL/minute: No dosage adjustment necessary.",
+      "CrCl <15 mL/minute: Oral: 100 mg 3 or 4 times daily or 300 mg once daily"
+    ],
+    "notes": [
+      "Renal impairment in adults",
+      "CrCl \u226515 mL/minute: No dosage adjustment necessary.",
+      "CrCl <15 mL/minute: Oral: 100 mg 3 or 4 times daily or 300 mg once daily",
+      "End-stage renal disease on intermittent hemodialysis (administer dose after dialysis on dialysis",
+      "CBC with differential; LFTs; serum creatinine; HIV viral load and CD4 count."
+    ]
+  },
+  "Nevirapine": {
+    "thresholds": [
+      "CrCl <20 mL/minute: There are no dosage adjustments (has not been studied)."
+    ],
+    "notes": [
+      "renal impairment",
+      "CrCl <20 mL/minute: There are no dosage adjustments (has not been studied)."
+    ]
+  },
+  "Efavirenz": {
+    "thresholds": [
+      "strong CYP3A4 inhibitor. Do not use in patients with CrCl less than 30 mL/min. Risk D:"
+    ],
+    "notes": [
+      "Renal impairment:",
+      "strong CYP3A4 inhibitor. Do not use in patients with CrCl less than 30 mL/min. Risk D:"
+    ]
+  },
+  "Atazanavir": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "End-stage renal disease:",
+      "Caution in patients with diabetes, Hemophilia A or B, or patients with hepatic or renal"
+    ]
+  },
+  "Lopinavir/Ritonavir": {
+    "thresholds": [],
+    "notes": [
+      "renal impairment"
+    ]
+  },
+  "Darunavir/ritonavir": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment",
+      "No dose adjustment in case of renal impairment",
+      "Management: Colchicine is contraindicated in patients with impaired renal or hepatic",
+      "function who are also receiving darunavir/ritonavir. In those with normal renal and"
+    ]
+  },
+  "Dolutegravir": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment",
+      "End-stage renal disease:"
+    ]
+  },
+  "Raltegravir": {
+    "thresholds": [],
+    "notes": [
+      "renal impairment",
+      "End-stage renal disease (ESRD) on intermittent hemodialysis (IHD): Dose after dialysis on"
+    ]
+  },
+  "Ethambutol": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute: If usual recommended dose is administered once daily, then do not adjust the",
+      "Hemodialysis, intermittent (thrice weekly): Dialyzable: Dose as CrCl <30 mL/minute; administer"
+    ],
+    "notes": [
+      "Altered kidney function Adult:",
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute: If usual recommended dose is administered once daily, then do not adjust the",
+      "Hemodialysis, intermittent (thrice weekly): Dialyzable: Dose as CrCl <30 mL/minute; administer",
+      "Dosing: Renal Impairment: Pediatric",
+      "renally excreted; monitor serum levels to determine adjustments; experience in adult patients"
+    ]
+  },
+  "Ethambutol , Isoniazid, Rifampicin and Pyrazinamide": {
+    "thresholds": [
+      "Moderate renal impairment (creatinine clearance 30 \u2013 60 ml/min): use with caution",
+      "Severe renal impairment (creatinine clearance < 30 ml/min): use is contra-indicated",
+      "[creatinine clearance < 10 mL/min or 0.17 mL/sec]"
+    ],
+    "notes": [
+      "Renal function impairment",
+      "Moderate renal impairment (creatinine clearance 30 \u2013 60 ml/min): use with caution",
+      "Severe renal impairment (creatinine clearance < 30 ml/min): use is contra-indicated",
+      "\u00bb Renal function impairment (ethambutol is excreted primarily through the kidneys,",
+      "patients with a renal function impairment may require a reduction in dosage; there may",
+      "be an increased risk of isoniazid toxicity in patients who have severe renal failure"
+    ]
+  },
+  "Isoniazid": {
+    "thresholds": [
+      "active chronic liver disease, severe renal dysfunction, age >35 years, concurrent use of any"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "No dosage adjustment necessary, monitor closely in severe renal impairment.",
+      "\u2022 Renal impairment: Use with caution in patients with severe renal impairment.",
+      "active chronic liver disease, severe renal dysfunction, age >35 years, concurrent use of any"
+    ]
+  },
+  "Pyrazinamide": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "\u2022 Renal impairment: Use with caution in patients with renal failure."
+    ]
+  },
+  "Rifampicin Dosage form/ strengths Capsule 150mg, 300mg, Oral Suspension 2": {
+    "thresholds": [
+      "CrCl <15 mL/minute, Hemodialysis: No dosage adjustment necessary for usual indication-"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "CrCl <15 mL/minute, Hemodialysis: No dosage adjustment necessary for usual indication-",
+      "Renal: Acute renal failure, interstitial nephritis, renal insufficiency, renal tubular necrosis",
+      "Baseline LFTs (AST, ALT, bilirubin), serum creatinine, CBC; periodic (every 2 to 4 weeks during",
+      "periodic monitoring of serum creatinine and CBC in patients with baseline abnormalities."
+    ]
+  },
+  "Rifampicin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "There are no dosage adjustments needed. Use with caution in severe renal impairment. Also",
+      "Baseline and periodic LFTs (AST, ALT), serum uric acid, serum bilirubin, serum creatinine, CBC,",
+      "\u2022 Renal impairment: Use with caution in patients with severe renal impairment.",
+      "(renal hypersensitivity reactions may occur upon resumption of therapy [rare])."
+    ]
+  },
+  "Acyclovir": {
+    "thresholds": [
+      "CrCl >25 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "CrCl <10 mL/minute/1.73 m2:",
+      "as CrCl <10 mL/minute/1.73 m2",
+      "CrCl >50 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "CrCl 25 to 50 mL/minute/1.73 m2: 5-10 mg/kg/dose every 12 hours",
+      "CrCl 10 to <25 mL/minute/1.73 m2: 5-10 mg/kg/dose every 24 hours",
+      "CrCl <10 mL/minute/1.73 m2: 2.5-5 mg/kg/dose every 24 hours"
+    ],
+    "notes": [
+      "in obese patients to avoid overdosing and subsequent toxicity (eg, acute renal failure)",
+      "Renal Impairment:",
+      "CrCl >25 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "CrCl 10 to 25 mL/minute/1.73 m2: If the usual recommended dose is 800 mg 5 times daily:",
+      "CrCl <10 mL/minute/1.73 m2:",
+      "as CrCl <10 mL/minute/1.73 m2"
+    ]
+  },
+  "Adefovir Dipivoxil": {
+    "thresholds": [
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary",
+      "CrCl 30-49 mL/minute: 10 mg every 48 hours",
+      "CrCl 10-29 mL/minute: 10 mg every 72 hours",
+      "Not been evaluated in patients with creatinine clearance < 10 mL/minute",
+      "Renal: Increased serum creatinine (\u22650.5 mg/dL: 2% to 3% in compensated liver disease;",
+      "use in children \u226512 years or adolescents with renal impairment. Calculation of creatinine"
+    ],
+    "notes": [
+      "Renal Impairment: Adult",
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary",
+      "CrCl 30-49 mL/minute: 10 mg every 48 hours",
+      "CrCl 10-29 mL/minute: 10 mg every 72 hours",
+      "Not been evaluated in patients with creatinine clearance < 10 mL/minute",
+      "Dosing: Altered Kidney Function: Pediatric"
+    ]
+  },
+  "Daclatasvir": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "\u2212 During treatment, monitor CBC, serum creatinine, calculated GFR, hepatic"
+    ]
+  },
+  "Entecavir": {
+    "thresholds": [
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary.",
+      "CrCl <10 mL/minute (including hemodialysis and CAPD): Administer 10% of usual dose daily",
+      "recommended for CrCl <50 mL/minute."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary.",
+      "CrCl 30 to 49 mL/minute: Administer 50% of usual dose daily or administer the normal dose",
+      "CrCl 10 to 29 mL/minute: Administer 30% of usual dose daily or administer the normal dose",
+      "CrCl <10 mL/minute (including hemodialysis and CAPD): Administer 10% of usual dose daily",
+      "Dosing: Renal Impairment: Pediatric"
+    ]
+  },
+  "Famciclovir": {
+    "thresholds": [
+      "CrCl \u226560 mL/minute: No dosage adjustment necessary.",
+      "CrCl <20 mL/minute: Administer 250 mg every 24 hours",
+      "CrCl <20 mL/minute: Administer 250 mg as a single dose",
+      "CrCl \u226540 mL/minute: No dosage adjustment necessary.",
+      "CrCl <20 mL/minute: Administer 125 mg every 24 hours"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl \u226560 mL/minute: No dosage adjustment necessary.",
+      "CrCl 40 to 59 mL/minute: Administer 500 mg every 12 hours",
+      "CrCl 20 to 39 mL/minute: Administer 500 mg every 24 hours",
+      "CrCl <20 mL/minute: Administer 250 mg every 24 hours",
+      "CrCl 40 to 59 mL/minute: Administer 500 mg every 12 hours for 1 day"
+    ]
+  },
+  "Favipiravir": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Hypersensitivity to favipiravir or any component of the formulation; severe renal or hepatic"
+    ]
+  },
+  "Ganciclovir": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Dosing: Renal Impairment: Pediatric",
+      "Renal: Increased serum creatinine",
+      "CBC with differential and platelet count at baseline and twice weekly, serum creatinine at baseline",
+      "\u2022 Renal toxicity: Increased serum creatinine levels have been reported in elderly patients and",
+      "B). Monitor renal function during therapy, especially in elderly patients and those receiving"
+    ]
+  },
+  "Lamivudine and Zidovudine": {
+    "thresholds": [
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary.",
+      "CrCl <50 mL/minute: Use is not recommended (use dose-adjusted individual components)."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary.",
+      "CrCl <50 mL/minute: Use is not recommended (use dose-adjusted individual components).",
+      "hepatomegaly), MCV, serum creatinine kinase, viral load, and CD4 count; observe for"
+    ]
+  },
+  "Ledipasvir and Sofosbuvir": {
+    "thresholds": [],
+    "notes": [
+      "Dosage Dosing: Renal Impairment:",
+      "End-stage renal disease requiring hemodialysis: No dosage adjustment necessary.",
+      "\u2212 During treatment, monitor CBC, serum creatinine, calculated GFR, hepatic function panel"
+    ]
+  },
+  "Ombitsavir": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:",
+      "No dose adjustment required for patients with mild, moderate, or severe renal impairment, or",
+      "end-stage-renal disease on dialysis",
+      "\u27a2 colchicine in patients with renal or hepatic impairment",
+      "midazolam Triazolam, Colchicine (in patients with renal or hepatic impairment )"
+    ]
+  },
+  "Oseltamivir": {
+    "thresholds": [
+      "CrCl >60 mL/minute: No dosage adjustment necessary",
+      "CrCl >30 to 60 mL/minute: 30 mg twice daily",
+      "CrCl >10 to 30 mL/minute: 30 mg once daily",
+      "CrCl >30 to 60 mL/minute: 30 mg once daily",
+      "CrCl >10 to 30 mL/minute: 30 mg every other day"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl >60 mL/minute: No dosage adjustment necessary",
+      "CrCl >30 to 60 mL/minute: 30 mg twice daily",
+      "CrCl >10 to 30 mL/minute: 30 mg once daily",
+      "CrCl >30 to 60 mL/minute: 30 mg once daily",
+      "CrCl >10 to 30 mL/minute: 30 mg every other day"
+    ]
+  },
+  "Ribavirin": {
+    "thresholds": [
+      "CrCl \u226550 mL/minute: No dosage adjustments are recommended.",
+      "CrCl <50 mL/minute: Use is contraindicated.",
+      "During therapy: Serum creatinine >2 mg/dL: Permanently discontinue treatment.",
+      "CrCl >50 mL/minute: No dosage adjustments necessary.",
+      "CrCl <30 mL/minute: 200 mg once daily.",
+      "Patients with a CrCl <50 mL/minute"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "CrCl \u226550 mL/minute: No dosage adjustments are recommended.",
+      "CrCl <50 mL/minute: Use is contraindicated.",
+      "During therapy: Serum creatinine >2 mg/dL: Permanently discontinue treatment.",
+      "CrCl >50 mL/minute: No dosage adjustments necessary.",
+      "CrCl 30 to 50 mL/minute: Alternate 200 mg and 400 mg every other day."
+    ]
+  },
+  "Simeprevir": {
+    "thresholds": [
+      "CrCl >30 mL/minute: No dosage adjustment necessary.",
+      "CrCl \u226430 mL/minute: There are no dosage adjustments data."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl >30 mL/minute: No dosage adjustment necessary.",
+      "CrCl \u226430 mL/minute: There are no dosage adjustments data.",
+      "\u2022 During treatment, monitor CBC, serum creatinine, calculated GFR, hepatic function"
+    ]
+  },
+  "Sofosbuvir": {
+    "thresholds": [
+      "eGFR \u226530 mL/minute: No dosage adjustment necessary.",
+      "eGFR <30 mL/minute: There are no dosage recommendations available. safety and"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "eGFR \u226530 mL/minute: No dosage adjustment necessary.",
+      "eGFR <30 mL/minute: There are no dosage recommendations available. safety and",
+      "20-fold) in impaired renal function.",
+      "Renal: Increased creatine phosphokinase in blood specimen",
+      "\u2022 During treatment, monitor CBC, serum creatinine, calculated GFR, hepatic"
+    ]
+  },
+  "Sofosbuvir and Velpatasvir": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Post kidney transplantation, treatment-naive or nondirect-acting antiviral-experienced",
+      "Dosing: Renal Impairment:",
+      "Note: Safety data in pediatric patients with renal impairment unavailable."
+    ]
+  },
+  "Sofosbuvir, Velpatasvir and Voxilaprevir": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Liver or kidney transplant recipients, direct-acting antiviral\u2013experienced without cirrhosis or",
+      "Dosing: Renal Impairment:",
+      "During treatment, monitor CBC, serum creatinine, calculated GFR, hepatic function panel (as"
+    ]
+  },
+  "Tenofovir Alafenamide": {
+    "thresholds": [
+      "CrCl \u226515 mL/minute: No dosage adjustment necessary.",
+      "CrCl <15 mL/minute: Use is not recommended.",
+      "\u2022 Renal impairment: Use is not recommended in patients with CrCl <15 mL/minute who are not"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl \u226515 mL/minute: No dosage adjustment necessary.",
+      "CrCl <15 mL/minute: Use is not recommended.",
+      "Serum creatinine, estimated CrCl, serum phosphorus (in patients with chronic kidney disease),",
+      "\u2022 Renal toxicity: Renal toxicity (acute renal failure, Fanconi syndrome, and/or proximal renal",
+      "tubulopathy) has been reported with use of tenofovir prodrugs; patients with impaired renal"
+    ]
+  },
+  "Valacyclovir": {
+    "thresholds": [
+      "CrCl <10 mL/minute: Oral: 500 mg every 24 hours",
+      "Recurrent episode: CrCl <29 mL/minute: Oral: 500 mg every 24 hours",
+      "Suppressive therapy: CrCl <29 mL/minute: Oral:",
+      "CrCl <10 mL/minute: Oral: 500 mg as a single dose",
+      "CrCl <10 mL/minute: 500 mg as a single dose",
+      "CrCl <10 mL/minute: 500 mg every 24 hours",
+      "Recurrent episode: CrCl \u226429 mL/minute: 500 mg every 24 hours",
+      "Suppressive therapy: CrCl \u226429 mL/minute:"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl 30 to 49 mL/minute: Oral: 1 g every 12 hours",
+      "CrCl 10 to 29 mL/minute: Oral: 1 g every 24 hours",
+      "CrCl <10 mL/minute: Oral: 500 mg every 24 hours",
+      "Recurrent episode: CrCl <29 mL/minute: Oral: 500 mg every 24 hours",
+      "Suppressive therapy: CrCl <29 mL/minute: Oral:"
+    ]
+  },
+  "Valganciclovir": {
+    "thresholds": [
+      "Renal: Increased serum creatinine (Scr >1.5 to 2.5 mg/dL: 12% to 50%; Scr >2.5: 3% to 17%)",
+      "Renal: Decreased creatinine clearance (\u22655%), renal impairment (\u22655%), renal failure (<5%)"
+    ],
+    "notes": [
+      "seropositive/recipient CMV seronegative) undergoing kidney, heart, or kidney/pancreas",
+      "Prevention of CMV in high risk pediatric patients undergoing kidney transplant (age 4 months",
+      "Heart, kidney or liver transplantation: Oral: Dosing based on BSA and CrCl calculation using",
+      "Dose (mg) = 7 x BSA x CrCl* administered once daily",
+      "*CrCl calculation (based on the modified Schwartz formula):",
+      "CrCl (mL/minute/1.73 m2) = [k x height (cm)] \u00f7 SCr (mg/dL)"
+    ]
+  },
+  "Ertapenem": {
+    "thresholds": [
+      "Adults with Clcr \u226430 mL/minute, including those with end-stage renal disease (Clcr \u226410",
+      "Renal: Increased blood urea nitrogen (<2%), increased serum creatinine (<2%), renal insufficiency"
+    ],
+    "notes": [
+      "Dosing: renal impairment: Adult",
+      "Adults with Clcr \u226430 mL/minute, including those with end-stage renal disease (Clcr \u226410",
+      "Dosing: Renal Impairment: Pediatric",
+      "Renal: Increased blood urea nitrogen (<2%), increased serum creatinine (<2%), renal insufficiency",
+      "Periodic renal, hepatic, and hematopoietic assessment during prolonged therapy; neurological",
+      "history of seizures) and adjust dose in renal impairment to avoid drug accumulation, which may"
+    ]
+  },
+  "Imipenem and Cilastatin": {
+    "thresholds": [
+      "CrCl \u226590 mL/minute: No dosage adjustment necessary.",
+      "CrCl \u226560 to <90 mL/minute: 400 mg every 6 hours",
+      "CrCl \u226530 to <60 mL/minute: 300 mg every 6 hours",
+      "CrCl \u226515 to <30 mL/minute: 200 mg every 6 hours",
+      "CrCl <15 mL/minute: Do not administer imipenem and cilastatin unless hemodialysis is",
+      "CrCl \u226560 to <90 mL/minute: 500 mg every 6 hours",
+      "CrCl \u226530 to <60 mL/minute: 500 mg every 8 hours",
+      "CrCl \u226515 to <30 mL/minute: 500 mg every 12 hours",
+      "CrCl \u226560 to <90 mL/minute: 750 mg every 8 hours",
+      "CrCl \u226530 to <60 mL/minute: 500 mg every 6 hours",
+      "Patient weight <30 kg and impaired renal function: Use not recommended",
+      "Renal: Increased serum creatinine (neonates and infants <3 months: 5%)",
+      "recommended in pediatric patients <30 kg with impaired renal function (no data"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Note: Estimation of renal function for the purpose of dosing adjustment should be done",
+      "CrCl \u226590 mL/minute: No dosage adjustment necessary.",
+      "CrCl \u226560 to <90 mL/minute: 400 mg every 6 hours",
+      "CrCl \u226530 to <60 mL/minute: 300 mg every 6 hours",
+      "CrCl \u226515 to <30 mL/minute: 200 mg every 6 hours"
+    ]
+  },
+  "Meropenem": {
+    "thresholds": [
+      "required in patients with creatinine clearance \u226450 mL/minute. Increased seizure risk and"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl (mL/minute)",
+      "Dosing: Renal Impairment: Pediatric",
+      "Data insufficient to make dosage recommendations for pediatric patients with renal",
+      "anaphylaxis during first dose. During prolonged therapy, monitor renal function, liver function,",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment; dosage adjustment"
+    ]
+  },
+  "Cefadroxil": {
+    "thresholds": [
+      "CrCl >50 mL/minute: No dosage adjustment necessary.",
+      "CrCl <10 mL/minute: 500 mg every 36 hours",
+      "CrCl \u226530 mL/minute/1.73 m2: No dosage adjustment necessary",
+      "CrCl <10 mL/minute/1.73 m2: 15 mg/kg/dose every 36 hours"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl >50 mL/minute: No dosage adjustment necessary.",
+      "CrCl 25 to 50 mL/minute: 500 mg every 12 hours.",
+      "CrCl 10 to 25 mL/minute: 500 mg every 24 hours.",
+      "CrCl <10 mL/minute: 500 mg every 36 hours",
+      "Dosing: Renal Impairment: Pediatric"
+    ]
+  },
+  "Cefazolin": {
+    "thresholds": [
+      "CrCl \u226550 mL/minute: 1 to 2 g every 8 hours.",
+      "CrCl 30 to <50 mL/minute: 1 to 2 g every 8 to 12 hours.",
+      "CrCl >10 to <30 mL/minute: 500 mg to 1 g every 12 hours (some experts give 2 g every",
+      "12 hours for severe infections in patients with CrCl 10 to <30 mL/minute).",
+      "CrCl \u226410 mL/minute or haemodialysis: 500 mg to 1 g every 24 hours.",
+      "CrCl >70 mL/minute: No dosage adjustment required"
+    ],
+    "notes": [
+      "Dosing in renal impairment: Adult",
+      "CrCl \u226550 mL/minute: 1 to 2 g every 8 hours.",
+      "CrCl 30 to <50 mL/minute: 1 to 2 g every 8 to 12 hours.",
+      "CrCl >10 to <30 mL/minute: 500 mg to 1 g every 12 hours (some experts give 2 g every",
+      "12 hours for severe infections in patients with CrCl 10 to <30 mL/minute).",
+      "CrCl \u226410 mL/minute or haemodialysis: 500 mg to 1 g every 24 hours."
+    ]
+  },
+  "Cephalexin Dosage form/ strengths Oral suspension": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl 30 to 59 mL/minute: Maximum recommended daily dose: 1,000 mg/day.",
+      "CrCl 15 to 29 mL/minute: 250 mg every 8 to 12 hours",
+      "CrCl 5 to 14 mL/minute: 250 every 24 hours",
+      "CrCl 1 to 4 mL/minute: 250 mg every 48 to 60 hours",
+      "End-stage renal disease (on intermittent hemodialysis): The following guidelines have been"
+    ]
+  },
+  "Cephradine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing in renal impairment:",
+      "Further dosage modification may be required in children with renal impairment.",
+      "Renal functions",
+      "Drug Interactions \u2022 The renal excretion of cefalexin, and many other cephalosporins, is delayed by",
+      "Use of Cephradine in patients with renal dysfunction should be monitored intensively. A",
+      "modified dosage schedule in patients with decreased renal function is necessary"
+    ]
+  },
+  "Cefaclor": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "End-stage renal disease (ESRD) on intermittent hemodialysis (IHD) (administer after",
+      "Dosing: Renal Impairment: Pediatric",
+      "End-stage renal disease (ERD) on intermittent hemodialysis (IHD) (supplemental dose",
+      "Monitor renal function. Observe for signs of anaphylaxis during first dose.",
+      "Has not been studied in the elderly. Adjust dose for renal function in elderly."
+    ]
+  },
+  "Cefoxitin": {
+    "thresholds": [
+      "CrCl <5 mL/minute: 0.5 to 1 g every 24 to 48 hours"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Loading dose: 1 to 2 g, followed by maintenance dosing according to CrCl.",
+      "CrCl 30 to 50 mL/minute: 1 to 2 g every 8 to 12 hours",
+      "CrCl 10 to 29 mL/minute: 1 to 2 g every 12 to 24 hours",
+      "CrCl 5 to 9 mL/minute: 0.5 to 1 g every 12 to 24 hours",
+      "CrCl <5 mL/minute: 0.5 to 1 g every 24 to 48 hours"
+    ]
+  },
+  "Cefprozil": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute: Reduce usual recommended dose by 50%."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute: Reduce usual recommended dose by 50%.",
+      "End-stage renal disease on hemodialysis: Give dose after dialysis on dialysis days.",
+      "Monitor renal functions specially in elderly patients.",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment; modify dosage in"
+    ]
+  },
+  "Cefuroxime": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Adults with impaired renal function: 750 mg IM or IV every 12 hours in those with Clcr 10\u201320",
+      "Children with impaired renal function: Adjust dosing frequency for IM or IV cefuroxime similar",
+      "to those recommended for adults with renal impairment.",
+      "Monitor renal, hepatic, and hematologic function periodically with prolonged therapy. Monitor",
+      "(nutritionally-deficient, prolonged treatment, renal or hepatic disease). Observe for signs and"
+    ]
+  },
+  "Cefdinir": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute: Oral: 300 mg once daily",
+      "CrCl \u226530 mL/minute/1.73 m2: No adjustment required",
+      "CrCl <30 mL/minute/1.73 m2: 7 mg/kg/dose once daily; maximum daily dose: 300 mg/day",
+      "CrCl \u226530 mL/minute: No adjustment required",
+      "CrCl <30 mL/minute: 300 mg once daily"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute: Oral: 300 mg once daily",
+      "Dosing: Renal Impairment: Pediatric",
+      "CrCl \u226530 mL/minute/1.73 m2: No adjustment required",
+      "CrCl <30 mL/minute/1.73 m2: 7 mg/kg/dose once daily; maximum daily dose: 300 mg/day"
+    ]
+  },
+  "Cefixime": {
+    "thresholds": [
+      "CrCl \u226560 mL/minute: No dosage adjustment necessary.",
+      "CrCl \u226420 mL/minute: 170-180 mg once daily",
+      "<2%: Acute renal failure, hepatitis"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult oral suspension is recommended",
+      "CrCl \u226560 mL/minute: No dosage adjustment necessary.",
+      "CrCl 21 to 59 mL/minute: 260 mg once daily",
+      "CrCl \u226420 mL/minute: 170-180 mg once daily",
+      "Dosing: Renal Impairment: Pediatric",
+      "<2%: Acute renal failure, hepatitis"
+    ]
+  },
+  "Cefpodoxime": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute: Administer usual recommended dose every 24 hours.",
+      "Dose as for CrCl \u226530 mL/minute.",
+      "CrCl <30 mL/minute: Administer every 24 hours."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute: Administer usual recommended dose every 24 hours.",
+      "Dose as for CrCl \u226530 mL/minute.",
+      "Dosing: Renal Impairment: Pediatric",
+      "CrCl <30 mL/minute: Administer every 24 hours."
+    ]
+  },
+  "Cefoperazone": {
+    "thresholds": [],
+    "notes": [
+      "There are no dosage adjustments for hepatic or renal impairment.",
+      "obstruction or 1 to 2 g daily in those with both hepatic and renal impairment; if higher",
+      "Renal Function Tests: Transient elevations of the BUN and serum creatinine have been"
+    ]
+  },
+  "Cefoperazone and Sulbactam": {
+    "thresholds": [
+      "CrCl (mL/min) 15-30 mL/min should receive a maximum of 1 g of sulbactam every 12 hours",
+      "CrCl (mL/min): <15 should receive a maximum of 500 mg of sulbactam every 12 hours (maximum"
+    ],
+    "notes": [
+      "CrCl (mL/min) 15-30 mL/min should receive a maximum of 1 g of sulbactam every 12 hours",
+      "CrCl (mL/min): <15 should receive a maximum of 500 mg of sulbactam every 12 hours (maximum",
+      "Renal and urinary disorders: Hematuria, Transient elevations in BUN and serum creatinine",
+      "Hematologic status (e.g. prothrombin time), renal, and hepatic function. Perform culture and",
+      "In patients with hepatic dysfunction and concomitant renal impairment, cefoperazone serum"
+    ]
+  },
+  "Cefotaxime": {
+    "thresholds": [
+      "CrCl <20 mL/minute/1.73 m2: Dose should be decreased by 50%.",
+      "CrCl 30 to 50 mL/min/1.73 m2: 35 to 70 mg/kg/dose IV/IM every 8 to 12 hours.",
+      "CrCl 10 to 29 mL/min/1.73 m2: 35 to 70 mg/kg/dose IV/IM every 12 hours.",
+      "CrCl less than 10 mL/min/1.73 m2: 35 to 70 mg/kg/dose IV/IM every 24 hours.",
+      "(especially with long courses [>10 days]); renal function"
+    ],
+    "notes": [
+      "\u2022 Renal impairment:",
+      "CrCl <20 mL/minute/1.73 m2: Dose should be decreased by 50%.",
+      "CrCl 30 to 50 mL/min/1.73 m2: 35 to 70 mg/kg/dose IV/IM every 8 to 12 hours.",
+      "CrCl 10 to 29 mL/min/1.73 m2: 35 to 70 mg/kg/dose IV/IM every 12 hours.",
+      "CrCl less than 10 mL/min/1.73 m2: 35 to 70 mg/kg/dose IV/IM every 24 hours.",
+      "(especially with long courses [>10 days]); renal function"
+    ]
+  },
+  "Ceftazidime": {
+    "thresholds": [
+      "CrCl 31- 50 mL/minute : 1 gm /12 hr.",
+      "Crcl 16-30 ml/min: 1gm/24hr.",
+      "Crcl >= 15 ml/min: 500mg/24 hr.",
+      "CrCl 31- 50 mL/minute : 2 gm /12 hr.",
+      "Crcl 16-30 ml/min: 2gm/24hr.",
+      "Crcl >= 15 ml/min: 1gm/24 hr."
+    ],
+    "notes": [
+      "\u2022 Renal impairment: adults dosing",
+      "CrCl 31- 50 mL/minute : 1 gm /12 hr.",
+      "Crcl 16-30 ml/min: 1gm/24hr.",
+      "Crcl >= 15 ml/min: 500mg/24 hr.",
+      "CrCl 31- 50 mL/minute : 2 gm /12 hr.",
+      "Crcl 16-30 ml/min: 2gm/24hr."
+    ]
+  },
+  "Ceftazidime and Avibactam": {
+    "thresholds": [
+      "CrCl >50 mL/minute: No dosage adjustment necessary.",
+      "CrCl \u22645 mL/minute: 0.94 g (0.75 g/0.1875 g) every 48 hours",
+      "use in patients with eGFR <50 mL/minute/1.73 m2; use with caution.",
+      "o eGFR >50 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "o eGFR \u22645 mL/minute/1.73 m2: 19 mg ceftazidime/kg/dose every 48 hours; maximum dose:",
+      "CrCl \u22645 mL/minute: 750 mg ceftazidime every 48 hours."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl >50 mL/minute: No dosage adjustment necessary.",
+      "CrCl 31 to 50 mL/minute: 1.25 g (1 g/0.25 g) every 8 hours",
+      "CrCl 16 to 30 mL/minute: 0.94 g (0.75 g/0.1875 g) every 12 hours",
+      "CrCl 6 to 15 mL/minute: 0.94 g (0.75 g/0.1875 g) every 24 hours",
+      "CrCl \u22645 mL/minute: 0.94 g (0.75 g/0.1875 g) every 48 hours"
+    ]
+  },
+  "Ceftriaxone": {
+    "thresholds": [],
+    "notes": [
+      "No dosage adjustments for renal or hepatic impairment. however, in patients with",
+      "concurrent renal and hepatic impairment, maximum daily dose should not exceed 2 g.",
+      "and kidney damage associated with calcium-ceftriaxone precipitates has been",
+      "Renal: Increased blood urea nitrogen",
+      "treatment, hepatic or renal disease.",
+      "\u2022 Renal/hepatic impairment (concurrent): Use with caution; dosage should not exceed 2"
+    ]
+  },
+  "Cefepime": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Creatinine",
+      "Dosing: Renal Impairment: pediatric",
+      "Monitor renal function. Observe for signs and symptoms of anaphylaxis during first dose.",
+      "patients, prolonged treatment, hepatic or renal disease.",
+      "be increased in the presence of renal impairment; ensure dose adjusted for renal function and"
+    ]
+  },
+  "Ceftaroline fosamil": {
+    "thresholds": [
+      "Infants, Children, and Adolescents <18 years: Note: Renal function estimated using the Schwartz",
+      "CrCl >50 mL/minute/1.73 m2: No adjustment necessary",
+      "CrCl \u226450 mL/minute/1.73 m2: data is insufficient; use with caution, dosage adjustment may",
+      "Renal: Renal failure syndrome (adults: <2%)",
+      "high doses and prolonged therapy (>14 days), patients with kidney dysfunction, and patients on",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment (CrCl \u226450 mL/minute);"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl Modification If the usual recommended",
+      "Dosing: Altered Kidney Function: Pediatric",
+      "Infants, Children, and Adolescents <18 years: Note: Renal function estimated using the Schwartz",
+      "CrCl >50 mL/minute/1.73 m2: No adjustment necessary",
+      "CrCl \u226450 mL/minute/1.73 m2: data is insufficient; use with caution, dosage adjustment may"
+    ]
+  },
+  "Ceftolozane and Tazobactam": {
+    "thresholds": [
+      "Renal: Renal failure syndrome or renal insufficiency (HAP and VAP: \u22649%; complicated intra-"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl (mL/minute) If the usual recommended",
+      "initiation) before decreasing the dose for acute kidney injury (AKI).",
+      "Renal: Renal failure syndrome or renal insufficiency (HAP and VAP: \u22649%; complicated intra-",
+      "Serum creatinine and CrCl at baseline and daily in patients with changing renal function.",
+      "\u2022 Renal impairment: Exposure to ceftolozane is increased with increasing degrees of renal"
+    ]
+  },
+  "Azithromycin": {
+    "thresholds": [
+      "Use caution in severe renal impairment (GFR <10 mL/minute) because of limited"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "Use caution in severe renal impairment (GFR <10 mL/minute) because of limited",
+      "\u2022 Renal impairment: Use with caution in patients with severe renal impairment"
+    ]
+  },
+  "Clarithromycin Dosage form/ strengths Tablets 250mg, 500mg, 500mg SR, Granules or powder for Oral Suspension 125mg/5ml, 250mg/5ml, Powder for injection 500mg": {
+    "thresholds": [
+      "creatinine clearance under 30 ml/min: reduce normal dosage by 50%"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: adults",
+      "creatinine clearance under 30 ml/min: reduce normal dosage by 50%",
+      "Dosing: Renal Impairment: pediatrics",
+      "Renally adjusted dose recommendations are based on a dose 15 mg/kg/day divided",
+      "No dosage adjustment necessary if renal function is normal; however, in patients with",
+      "hepatic impairment and concomitant severe renal impairment, a dosage reduction or"
+    ]
+  },
+  "Erythromycin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Dosing: Renal Impairment: Pediatric",
+      "Renal: Interstitial nephritis",
+      "de pointes, particularly if concurrent renal/hepatic impairment"
+    ]
+  },
+  "Roxithromycin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult"
+    ]
+  },
+  "Spiramycin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult"
+    ]
+  },
+  "Aztreonam": {
+    "thresholds": [
+      "CrCl <10 mL/minute: 25% of usual dosage at the usual interval"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl 10 to 30 mL/minute: 50% of usual dose at the usual interval",
+      "CrCl <10 mL/minute: 25% of usual dosage at the usual interval",
+      "Dosing: Renal Impairment: Pediatric",
+      "Note: Renally adjusted recommendations are based on doses of 90 to 120 mg/kg/day",
+      "Continuous renal replacement therapy (CRRT): No adjustment required."
+    ]
+  },
+  "Chloramphenicol": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment or Hepatic Impairment:",
+      "CBC with differential (baseline and every 2 days during therapy), periodic hepatic and renal",
+      "\u2022 Patients with Hepatic or Renal impairment: Use with caution; reduced dosage and serum"
+    ]
+  },
+  "Clindamycin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "and renal function tests periodically."
+    ]
+  },
+  "Colistimethate": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Loading dose: 300 mg CBA, followed by a maintenance dose based on CrCl.",
+      "CrCl 80 mL/minute or more: No dosage adjustment needed.",
+      "CrCl 50 to 79 mL/minute: 2.5 to 3.8 mg/kg/day colistin base activity IV or IM divided in 2 doses.",
+      "CrCl 30 to 49 mL/minute: 2.5 mg/kg/day colistin base activity IV or IM once daily or divided in 2",
+      "CrCl 10 to 29 mL/minute: 1.5 mg/kg colistin base activity IV or IM every 36 hours."
+    ]
+  },
+  "Dapsone": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "the kidneys.",
+      "Renal: Albuminuria, nephrotic syndrome, renal papillary necrosis"
+    ]
+  },
+  "Diloxanide": {
+    "thresholds": [],
+    "notes": [
+      "Elimination Renal (90%, rapidly excreted as glucuronide metabolite). 10% is excreted in the"
+    ]
+  },
+  "Doxycycline": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "CBC, renal and liver function tests periodically with prolonged therapy. When used as part of",
+      "does not occur with use of doxycycline in patients with renal impairment."
+    ]
+  },
+  "Fosfomycin": {
+    "thresholds": [
+      "However, elimination is significantly prolonged in patients with CrCl <50 mL/minute; monitor"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Oral: No dosage adjustment necessary for any degree of kidney dysfunction (expert opinion).",
+      "However, elimination is significantly prolonged in patients with CrCl <50 mL/minute; monitor"
+    ]
+  },
+  "Lincomycin": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:",
+      "-Baseline serum creatinine and liver function tests (LFTs)",
+      "-Periodical renal function and LFTs, complete blood cell count (CBC) with differential in case of",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment; half-life may be"
+    ]
+  },
+  "Linezolid": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "The two primary metabolites accumulate in patients with renal impairment but the clinical",
+      "Renal: Increased blood urea nitrogen, increased serum creatinine",
+      "patients with renal impairment, monitor for hematopoietic (eg, anemia, leukopenia,",
+      "Consider monitoring lactic acid in patients with renal dysfunction"
+    ]
+  },
+  "Metronidazole Dosage form/ strengths Suppository 1gm Vaginal suppository 500mg Vaginal gel 0": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "Active neurological disorders; history of blood dyscrasia; hypothyroidism; hypoadrenalism",
+      "\u2022 Renal impairment: Use with caution in patients with severe renal impairment or ESRD due to"
+    ]
+  },
+  "Nitrofurantoin": {
+    "thresholds": [
+      "CrCl \u226560 mL/minute: No dosage adjustment necessary.",
+      "CrCl <60 mL/minute: Use is contraindicated.",
+      "\u2022 Anuria, oliguria, or significant impairment of renal function (creatinine clearance [CrCl] <60",
+      "increased in patients with anemia, renal impairment (CrCl <60 mL/minute), diabetes, vitamin B",
+      "renal function. The Beers Criteria recommends avoiding use in geriatric patients \u226565 years with a",
+      "CrCl <30 mL/minute (Beers Criteria."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "Contraindicated in those with anuria, oliguria, or significant renal impairment",
+      "CrCl \u226560 mL/minute: No dosage adjustment necessary.",
+      "CrCl <60 mL/minute: Use is contraindicated.",
+      "\u2022 Anuria, oliguria, or significant impairment of renal function (creatinine clearance [CrCl] <60",
+      "mL/minute or clinically significant elevated serum creatinine)"
+    ]
+  },
+  "Oxytetracycline": {
+    "thresholds": [],
+    "notes": [
+      "Dosage -Renal impairment:",
+      "adjustment -In general, the drug contraindicated in renal impairment",
+      "- Renal or hepatic impairment",
+      "exacerbation of systemic lupus erythematosus , Renal dysfunction.",
+      "-Renal, hepatic, and hematologic function test"
+    ]
+  },
+  "Rifaximin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult"
+    ]
+  },
+  "Secnidazole": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult"
+    ]
+  },
+  "Sulfamethoxazole and Trimethoprim": {
+    "thresholds": [
+      "CrCl >30 mL/minute: No adjustment required.",
+      "CrCl <15 mL/minute: Use is not recommended."
+    ],
+    "notes": [
+      "Oral: 1 to 2 double-strength tablets every 12 to 24 hours. Note: Serum creatinine and potassium",
+      "Renal Impairment",
+      "Dosing: Renal Impairment: Pediatric",
+      "CrCl >30 mL/minute: No adjustment required.",
+      "CrCl 15 to 30 mL/minute: Administer 50% of recommended dose.",
+      "CrCl <15 mL/minute: Use is not recommended."
+    ]
+  },
+  "Tedizolid": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult"
+    ]
+  },
+  "Teicoplanin": {
+    "thresholds": [],
+    "notes": [
+      "Dosage adjustments in Renal disease:",
+      "Doses of teicoplanin should be adjusted in patients with renal impairment, though reduction is",
+      "dose is adjusted according to creatinine clearance (CrCl):",
+      "CrCl 30 to 80 mL/minute: half the maintenance dose given daily or the maintenance dose given",
+      "CrCl less than 30 mL/minute and for haemodialysed patients: one-third initial dose given daily or",
+      "Renal impairment and ototoxicity have been reported"
+    ]
+  },
+  "Tetracycline": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "CrCl more than 90 mL/minute: no dosage adjustment needed.",
+      "CrCl 51 to 90 mL/minute: extend dosing interval to every 8 to 12 hours.",
+      "CrCl 10 to 50 mL/minute: extend dosing interval to every 12 to 24 hours.",
+      "CrCl less than 10 mL/minute: extend dosing interval to every 24 hours.",
+      "Renal, hepatic, and hematologic function test, temperature, WBC, cultures and sensitivity,"
+    ]
+  },
+  "Thiamphenicol": {
+    "thresholds": [],
+    "notes": [
+      "has been suggested for elderly patients. Doses should also be reduced in patients with renal",
+      "Administration in renal impairment",
+      "Doses of thiamphenicol should be reduced in patients with renal impairment according to",
+      "creatinine clearance (CC). For the oral preparation, suggested reduced doses are:",
+      "marrow than chloramphenicol, particularly in the elderly or in those with impaired renal function,",
+      "Doses of thiamphenicol should be reduced in patients with renal impairment. It is probably not"
+    ]
+  },
+  "Tigecycline": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "No dosage adjustment necessary for any degree of kidney dysfunction",
+      "Dosing: Renal and hepatic Impairment: Pediatric",
+      "Renal: Increased blood urea nitrogen (3%), increased serum creatinine",
+      "dependent, in particular in patients with renal and hepatic impairment; discontinue use when"
+    ]
+  },
+  "Vancomycin": {
+    "thresholds": [],
+    "notes": [
+      "serum concentrations monitoring; doses require adjustment in renal impairment.",
+      "Dosing: Renal Impairment: Adult",
+      "Altered kidney function:",
+      "CrCl",
+      "IV: Note: Vancomycin levels should be monitored in patients with any renal impairment:",
+      "Note: Renally-adjusted dose recommendations are based on IV doses of 10 mg/kg/dose"
+    ]
+  },
+  "Amoxicillin": {
+    "thresholds": [
+      "Extended release: Children \u226512 years and Adolescents: CrCl <30 mL/minute: Not recommended"
+    ],
+    "notes": [
+      "Renal Impairment: Adult",
+      "Renal Impairment in pediatrics",
+      "Extended release: Children \u226512 years and Adolescents: CrCl <30 mL/minute: Not recommended",
+      "Obtain CBC with differential, renal function tests, and liver function tests periodically with",
+      "prolonged therapy. Screen patients for history of renal impairment, liver impairment, or active",
+      "renal function."
+    ]
+  },
+  "Amoxicillin and Clavulanate": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl 10 to <30 mL/minute: 250 to 500 mg every 12 hours.",
+      "CrCl <10 mL/minute; Hemodialysis, intermittent (thrice weekly):",
+      "CrCl >30 mL/minute/1.73 m2: No adjustment required.",
+      "CrCl 10-29 mL/minute/1.73 m2: 20 mg amoxicillin/kg/dose every 12 hours.",
+      "CrCl <10 mL/minute/1.73 m2: 20 mg amoxicillin/kg/dose every 24 hours.",
+      "CrCl >30 mL/minute: No dosage adjustment necessary.",
+      "CrCl <10 mL/minute: 25 mg amoxicillin/kg every 24 hours.",
+      "CrCl <10 mL/minute: 1,000 mg amoxicillin followed by 500 mg amoxicillin every 24 hours.",
+      "\u2022 Renal impairment: Dosage adjustment recommended in patients with CrCl \u226430"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Oral: Note: Renally adjusted dose recommendations are based on the amoxicillin 250",
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl 10 to <30 mL/minute: 250 to 500 mg every 12 hours.",
+      "CrCl <10 mL/minute; Hemodialysis, intermittent (thrice weekly):",
+      "CrCl 10 to 30 mL/minute: Initial: 1 g followed by 500 mg every 12 hours."
+    ]
+  },
+  "Ampicillin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment, Adult: IV:",
+      "Ampicillin Dose Adjustments in Altered Kidney Function",
+      "CrCl (mL/minute)",
+      "Dosing: Renal Impairment: Pediatric",
+      "Note: Renally adjusted dose recommendations are based on IM, IV doses of 100 to 200",
+      "Continuous renal replacement therapy (CRRT): 35 to 50 mg/kg/dose every 6 hours"
+    ]
+  },
+  "Ampicillin and Sulbactam": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl \u226530 mL/minute/1.73 m2: No dosage adjustment required."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Note: Renally adjusted dose recommendations are based on a usual recommended dose of 1.5 to",
+      "Altered kidney function: IV:",
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl 15 to 29 mL/minute: 1.5 to 3 g every 12 hours.",
+      "CrCl 5 to 14 mL/minute: 1.5 to 3 g every 24 hours."
+    ]
+  },
+  "Benzylpenicillin": {
+    "thresholds": [
+      "Uremic patients with CrCl >10 mL/minute/1.73 m2: Administer a usual recommended dose",
+      "CrCl <10 mL/minute/1.73 m2: Administer a normal dose followed by 50% of the normal dose"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "Uremic patients with CrCl >10 mL/minute/1.73 m2: Administer a usual recommended dose",
+      "CrCl <10 mL/minute/1.73 m2: Administer a normal dose followed by 50% of the normal dose",
+      "Renal: Acute interstitial nephritis (high doses), renal tubular disease (high doses)",
+      "Periodic electrolyte, hepatic, renal, cardiac and hematologic function tests during",
+      "dose. In older adults, especially those with decreased renal function, monitor for seizure"
+    ]
+  },
+  "Cloxacillin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Central nervous system: Confusion, lethargy, myoclonus, seizure (high doses and/or renal",
+      "Renal: Interstitial nephritis, renal insufficiency, renal tubular disease",
+      "(prior to initiating therapy and weekly thereafter), periodic urinalysis, BUN, creatinine,",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment; rate of",
+      "serum levels, particularly in the presence of renal impairment, may increase risk for"
+    ]
+  },
+  "Flucloxacillin": {
+    "thresholds": [
+      "In children with severe renal impairment (creatinine clearance less than 10 mL/min), the"
+    ],
+    "notes": [
+      "weighing more. In severe renal impairment a reduction in dosage may be necessary.",
+      "In children with severe renal impairment (creatinine clearance less than 10 mL/min), the"
+    ]
+  },
+  "Penicillin G Benzathine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "Penicillin G is rapidly eliminated via renal tubular excretion and clearance is significantly",
+      "delayed in patients with decreased renal function. Specific dosage adjustment",
+      "hepatic and renal impairment may need dosage adjustment.",
+      "renal function or age is necessary.",
+      "Renal: Increased blood urea nitrogen, increased serum creatinine, myoglobinuria, renal"
+    ]
+  },
+  "Phenoxymethylpenicillin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Use with caution; excretion is prolonged in patients with renal impairment. No dosage",
+      "Periodic renal and hematologic function tests during prolonged therapy; monitor for signs",
+      "\u2022 Renal impairment: Use with caution in patients with severe renal impairment.",
+      "levels, particularly in the presence of renal impairment, may increase risk of seizures."
+    ]
+  },
+  "Piperacillin and Tazobactam": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl (mL/minute) If the usual",
+      "Dosing: Renal Impairment: Pediatric",
+      "Continuous renal replacement therapy (CRRT): 35 to 50 mg piperacillin/kg/dose every 8 hours",
+      "Creatinine, BUN, CBC with differential, PT, PTT, serum electrolytes, LFTs, urinalysis; signs of",
+      "doses, particularly in the presence of renal impairment and in patients with seizure"
+    ]
+  },
+  "Sultamicillin": {
+    "thresholds": [
+      "Severe impairment of renal function (creatinine clearance \u226430 ml/min): The dose of sultamicillin"
+    ],
+    "notes": [
+      "Renal impairment:",
+      "Severe impairment of renal function (creatinine clearance \u226430 ml/min): The dose of sultamicillin",
+      "anaphylactic reactions require immediate emergency treatment with adrenaline. Oxygen,"
+    ]
+  },
+  "Ciprofloxacin Dosage form/ strengths Tablets 250mg, 500mg, 750mg Extended Release Tablets": {
+    "thresholds": [
+      "CrCl >50 to <130 500-750/12hr 1 g every 24",
+      "CrCl <30 500 mg every 24",
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary",
+      "CrCl <30 mL/minute: 500 mg every 24 hours"
+    ],
+    "notes": [
+      "Renal impairment systemic dosing",
+      "CrCl (mL/minute) Oral, immediate",
+      "CrCl >50 to <130 500-750/12hr 1 g every 24",
+      "CrCl 30 to 50 250 to 500 mg every",
+      "CrCl <30 500 mg every 24",
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary"
+    ]
+  },
+  "Gatifloxacin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:"
+    ]
+  },
+  "Levofloxacin": {
+    "thresholds": [
+      "Clcr (mL/min) Dosage for Renal Impairment"
+    ],
+    "notes": [
+      "Renal impairment: Adult",
+      "Normal Renal",
+      "Clcr (mL/min) Dosage for Renal Impairment",
+      "Dosing: Renal Impairment: Pediatric",
+      "recommended. Note: Renally adjusted dose recommendations are based on doses of 5 to 10",
+      "Continuous renal replacement therapy (CRRT): 10 mg/kg/dose every 24 hours"
+    ]
+  },
+  "Lomefloxacin": {
+    "thresholds": [
+      "-Creatinine clearance > 10 mL/min/1.73 m2 but < 40 mL/min/1.73 m2:"
+    ],
+    "notes": [
+      "-Renal impairment:",
+      "-Creatinine clearance > 10 mL/min/1.73 m2 but < 40 mL/min/1.73 m2:"
+    ]
+  },
+  "Moxifloxacin": {
+    "thresholds": [
+      "Renal: Increased ionized serum calcium (\u22652%)"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "Renal: Increased ionized serum calcium (\u22652%)",
+      "epidermal necrolysis), vascular (eg, vasculitis), pulmonary (eg, pneumonitis), renal (eg,"
+    ]
+  },
+  "Norfloxacin": {
+    "thresholds": [
+      "CrCl \u226430 mL/minute/1.73 m2: 400 mg once daily"
+    ],
+    "notes": [
+      "-Renal Impairment:",
+      "CrCl \u226430 mL/minute/1.73 m2: 400 mg once daily",
+      "- Norfloxacin is eliminated primarily through biliary and renal excretion and is only moderately",
+      "-CBC, Renal and hepatic function",
+      "-use with caution in patients with renal or hepatic impairment"
+    ]
+  },
+  "Ofloxacin": {
+    "thresholds": [
+      "CrCl >50 mL/minute: No dosage adjustment necessary.",
+      "CrCl <20 mL/minute: Administer half the usual recommended dose every 24 hours."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl >50 mL/minute: No dosage adjustment necessary.",
+      "CrCl 20 to 50 mL/minute: Administer usual recommended dose every 24 hours.",
+      "CrCl <20 mL/minute: Administer half the usual recommended dose every 24 hours.",
+      "Continuous renal replacement therapy (CRRT): 300 mg every 24 hours",
+      "Dosing: Renal Impairment: Pediatric"
+    ]
+  },
+  "Benzyl Benzoate": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:"
+    ]
+  },
+  "Clotrimazole": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult"
+    ]
+  },
+  "Econazole": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:"
+    ]
+  },
+  "Erythromycin and Zinc Acetate": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult"
+    ]
+  },
+  "Isoconazole": {
+    "thresholds": [],
+    "notes": [
+      "depression of the hypothalmus-pituitary adrenal axis especially in children."
+    ]
+  },
+  "Miconazole": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:"
+    ]
+  },
+  "Mupirocin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "\u2022 Renal impairment: Topical ointment and intranasal: Use with caution in patients with",
+      "renal impairment (has not been studied).",
+      "severe renal impairment."
+    ]
+  },
+  "Neomycin, Polymyxin B, and Dexamethasone": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:"
+    ]
+  },
+  "Natamycin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney or Hepatic Functions:"
+    ]
+  },
+  "Terbinafine": {
+    "thresholds": [
+      "CrCl <20 mL/minute: Use of alternative agent may be preferred",
+      "\u2022 Renal impairment: Use with caution in patients with renal dysfunction (CrCl \u226450 mL/minute);"
+    ],
+    "notes": [
+      "CrCl 20 to 50 mL/minute: Administer 50% of the usual dose.",
+      "CrCl <20 mL/minute: Use of alternative agent may be preferred",
+      "\u2022 Renal impairment: Use with caution in patients with renal dysfunction (CrCl \u226450 mL/minute);"
+    ]
+  },
+  "Silver Sulfadiazine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "Sulfadiazine may accumulate with renal impairment. Accumulation will depend on the body",
+      "Renal: Interstitial nephritis",
+      "Serum electrolytes, urinalysis, renal function tests, CBC in patients with extensive burns on",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment; sulfadiazine may"
+    ]
+  },
+  "Sodium Fusidate/ Fusidic acid": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment:"
+    ]
+  },
+  "Permethrin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:"
+    ]
+  },
+  "Alfuzosin": {
+    "thresholds": [
+      "Modified release: Avoid in severe renal impairment (CrCl <30 mL/minute).",
+      "patients with severe renal impairment (CrCl <30 mL/minute)."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Modified release: Avoid in severe renal impairment (CrCl <30 mL/minute).",
+      "\u2022 Hepatic or renal impairment: Use with caution in patients with mild hepatic",
+      "patients with severe renal impairment (CrCl <30 mL/minute)."
+    ]
+  },
+  "Doxazosin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Renal: Polyuria (2%)"
+    ]
+  },
+  "Silodosin": {
+    "thresholds": [
+      "CrCl >50 mL/minute: No dosage adjustment necessary.",
+      "CrCl 30-50 mL/minute: 4 mg once daily.",
+      "CrCl <30 mL/minute: Use is contraindicated."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl >50 mL/minute: No dosage adjustment necessary.",
+      "CrCl 30-50 mL/minute: 4 mg once daily.",
+      "CrCl <30 mL/minute: Use is contraindicated.",
+      "\u2022 Severe renal or hepatic impairment.",
+      "\u2022 Hepatic or renal impairment: Use with caution in patients with mild-to-"
+    ]
+  },
+  "Tamsulosin": {
+    "thresholds": [
+      "CrCl \u226510 mL/minute: No dosage adjustment necessary.",
+      "CrCl <10 mL/minute: Has not been studied; use with caution."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl \u226510 mL/minute: No dosage adjustment necessary.",
+      "CrCl <10 mL/minute: Has not been studied; use with caution.",
+      "\u2022 Hepatic or renal impairment: Use with caution in patients with severe renal"
+    ]
+  },
+  "Terazosin": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:"
+    ]
+  },
+  "Carvedilol": {
+    "thresholds": [
+      "Renal: Increased blood urea nitrogen (\u22646%), increased serum creatinine (2%), renal"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "Renal: Increased blood urea nitrogen (\u22646%), increased serum creatinine (2%), renal",
+      "\u2022 Kidney function; liver function",
+      "of renal function"
+    ]
+  },
+  "Candesartan": {
+    "thresholds": [
+      "CrCl >30 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "CrCl \u226430 mL/minute/1.73 m2: Start with a lower initial dose (eg. 4 mg once daily)."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl >30 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "CrCl \u226430 mL/minute/1.73 m2: Start with a lower initial dose (eg. 4 mg once daily).",
+      "moderate to severe Kidney impairment.",
+      "Renal: Renal function abnormality (13%)",
+      "Renal: Exacerbation of renal disease (children and adolescents), increased serum"
+    ]
+  },
+  "Irbesartan": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Renal disease in hypertensive type 2 diabetes mellitus.",
+      "Renal disease in hypertensive type 2 diabetes mellitus",
+      "Dosing: Altered Kidney Function: Adult",
+      "No dosage adjustment necessary for kidney dysfunction unless the patient is also",
+      "moderate to severe renal impairment",
+      "\u2022 Kidney function"
+    ]
+  },
+  "Losartan": {
+    "thresholds": [
+      "CrCl <30 mL/minute/1.73 m2: Not recommended for use."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "CrCl <30 mL/minute/1.73 m2: Not recommended for use.",
+      "\u2022 Concomitant use with Aliskiren in patients with diabetes mellitus or renal",
+      "Orthostatic hypotension, vertigo, dizziness, anemia, renal impairment, renal failure,",
+      "asthenia, fatigue, increase in blood urea, serum creatinine, and serum potassium,",
+      "\u2022 Kidney function"
+    ]
+  },
+  "Olmesartan": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl 20\u201360 mL/minute: Maximum 20 mg daily.",
+      "CrCl less than 20 mL/minute: Avoid",
+      "to severe renal impairment.",
+      "\u2022 Kidney function",
+      "\u2022 Hyperkalemia: May occur; risk factors include diabetes mellitus, renal"
+    ]
+  },
+  "Sacubitril and Valsartan": {
+    "thresholds": [
+      "Renal: Acute kidney injury (\u22645%), renal failure syndrome (\u22645%)"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 Concomitant use of Aliskiren in patients with diabetes or renal disease.",
+      "\u2022 Acute kidney injury",
+      "Renal: Increased serum creatinine (17%)",
+      "Renal: Acute kidney injury (\u22645%), renal failure syndrome (\u22645%)",
+      "\u2022 Kidney function"
+    ]
+  },
+  "Telmisartan": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:",
+      "- Concurrent use of aliskiren in patients with diabetes or renal impairment.",
+      "- Kidney functions",
+      "\u2022 Hyperkalemia: May occur; risk factors include diabetes mellitus, renal",
+      "hypotension, hyperkalemia, and renal function disorders, including acute renal",
+      "failure, compared to monotherapy. Closely monitor blood pressure, renal function,"
+    ]
+  },
+  "Valsartan": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute/1.73 m2: Has not been studied; use with caution; monitor",
+      "Renal: Increased blood urea nitrogen (>50% increase: 17%)",
+      "Renal: Increased serum creatinine (4%), renal insufficiency (>1%)"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "CrCl \u226530 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute/1.73 m2: Has not been studied; use with caution; monitor",
+      "kidney function and potassium more closely.",
+      "\u2022 Concomitant use with Aliskiren in patients with diabetes mellitus or renal",
+      "Renal: Increased blood urea nitrogen (>50% increase: 17%)"
+    ]
+  },
+  "Benazepril Hydrochloride": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute/1.73m2: No dose adjustment necessary.",
+      "CrCl <30 mL/minute/1.73m2: Initial at lower dose 5 mg once daily. Pediatric use is"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "CrCl \u226530 mL/minute/1.73m2: No dose adjustment necessary.",
+      "CrCl <30 mL/minute/1.73m2: Initial at lower dose 5 mg once daily. Pediatric use is",
+      "severe kidney impairment; coadministration with or within 36 hours of switching",
+      "Acute kidney injury",
+      "\u2022 In case of patient has collagen vascular disease and/or kidney impairment,"
+    ]
+  },
+  "Captopril": {
+    "thresholds": [],
+    "notes": [
+      "Proteinuric chronic kidney disease, diabetic: Treatment of diabetic nephropathy",
+      "Proteinuric chronic kidney disease (in diabetic patients):",
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl 20\u201340 mL/minute: Initial dose not to exceed 25 mg daily, maintenance not",
+      "CrCl 10\u201320 mL/minute: Initial dose not to exceed 12.5 mg daily, maintenance not",
+      "CrCl less than 10 mL/minute: Initial dose not to exceed 6.25 mg daily, maintenance"
+    ]
+  },
+  "Enalapril": {
+    "thresholds": [
+      "CrCl >30 mL/minute: No dose adjustment necessary.",
+      "CrCl <10 mL/minute: Consider alternative therapy; risk of adverse effects or"
+    ],
+    "notes": [
+      "severe CHF, decreased renal function, or in those receiving diuretics.",
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl >30 mL/minute: No dose adjustment necessary.",
+      "CrCl 10 to 30 mL/minute: Initial dose: 2.5 mg once daily; Maximum recommended",
+      "CrCl <10 mL/minute: Consider alternative therapy; risk of adverse effects or",
+      "complications (eg, hyperkalemia, kidney failure). Initial: 2.5 mg every other day;"
+    ]
+  },
+  "Lisinopril": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl 10 to <30 mL/minute: Reduce initial recommended dose by 50% for adults (i.e.,",
+      "CrCl <10 mL/minute: Consider alternative therapy; risk of adverse effects or"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl 10 to <30 mL/minute: Reduce initial recommended dose by 50% for adults (i.e.,",
+      "CrCl <10 mL/minute: Consider alternative therapy; risk of adverse effects or",
+      "complications (eg, hyperkalemia, kidney failure) is increased. If necessary, begin 2.5",
+      "severe kidney impairment; coadministration with or within 36 hours of switching"
+    ]
+  },
+  "Perindopril": {
+    "thresholds": [
+      "CrCl >80 mL/minute: No dose adjustment necessary.",
+      "CrCl \u226530 to \u226480 mL/minute: Initial: 2 mg/day; maximum maintenance dose: 8",
+      "CrCl <30 mL/minute: Use is not recommended; however, an initial dose of 2 mg",
+      "CrCl \u226560 mL/minute: No dosage adjustment necessary."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Altered kidney function: Oral:",
+      "CrCl >80 mL/minute: No dose adjustment necessary.",
+      "CrCl \u226530 to \u226480 mL/minute: Initial: 2 mg/day; maximum maintenance dose: 8",
+      "CrCl <30 mL/minute: Use is not recommended; however, an initial dose of 2 mg",
+      "CrCl \u226560 mL/minute: No dosage adjustment necessary."
+    ]
+  },
+  "Trimetazidine": {
+    "thresholds": [
+      "CrCl 30-60 mL/minute:",
+      "CrCl <30 mL/minute: Use is contraindicated",
+      "\u2022 Severe reduced kidney function (creatinine clearance < 30ml/min).."
+    ],
+    "notes": [
+      "Renal impairment functions:",
+      "CrCl 30-60 mL/minute:",
+      "CrCl <30 mL/minute: Use is contraindicated",
+      "\u2022 Severe reduced kidney function (creatinine clearance < 30ml/min)..",
+      "\u2022 Kidney disease."
+    ]
+  },
+  "Isosorbide dinitrate": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult"
+    ]
+  },
+  "Isosorbide Mononitrate": {
+    "thresholds": [
+      "Renal: Nephrolithiasis (\u22645%), polyuria (\u22645%)"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Renal: Nephrolithiasis (\u22645%), polyuria (\u22645%)"
+    ]
+  },
+  "Nicorandil": {
+    "thresholds": [],
+    "notes": [
+      "Adjustment No dose adjustments required in liver or renal impairment",
+      "increasing medicines especially in moderate to severe kidney impairment."
+    ]
+  },
+  "Nitroglycerin (Glyceryl Trinitrate)": {
+    "thresholds": [],
+    "notes": [
+      "adjustment No dose adjustment required for renal or hepatic patients"
+    ]
+  },
+  "Amiodarone": {
+    "thresholds": [
+      "Renal: Renal insufficiency (IV: <2%)"
+    ],
+    "notes": [
+      "-Renal Impairment:",
+      "Renal: Renal insufficiency (IV: <2%)"
+    ]
+  },
+  "Lidocaine": {
+    "thresholds": [
+      "eGFR <30 mL/minute/1.73 m2: Administer lower maintenance infusion rate with"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "eGFR <30 mL/minute/1.73 m2: Administer lower maintenance infusion rate with",
+      "deterioration, and renal and hepatic failure."
+    ]
+  },
+  "Propafenone": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 Renal impairment: Use with caution in patients with renal impairment."
+    ]
+  },
+  "Clonidine": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:",
+      "Clonidine is excreted primarily through the kidneys as unchanged drug (40% to",
+      "monitoring of response in patients with significant kidney impairment",
+      "-Chronic renal impairment. The hemodynamic effects may be prolonged in those",
+      "with renal impairment; elimination half-life significantly prolonged (up to 41 hours)",
+      "in patients with severe renal impairment."
+    ]
+  },
+  "Methyldopa": {
+    "thresholds": [
+      "-CrCl > 50 ml/min: No dosage adjustment is needed.",
+      "-CrCl 10\u201450 ml/min: Administer the indicated dosage every 8\u201412 hours.",
+      "-CrCl < 10 ml/min: Administer the indicated dosage every 12\u201424 hours."
+    ],
+    "notes": [
+      "-Renal Impairment:",
+      "-CrCl > 50 ml/min: No dosage adjustment is needed.",
+      "-CrCl 10\u201450 ml/min: Administer the indicated dosage every 8\u201412 hours.",
+      "-CrCl < 10 ml/min: Administer the indicated dosage every 12\u201424 hours.",
+      "-Renal: Increased blood urea nitrogen",
+      "-Renal impairment; may respond to smaller doses. The active metabolites of"
+    ]
+  },
+  "Ambrisentan": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Use with caution if creatinine clearance less than 30 mL/minute."
+    ]
+  },
+  "Bosentan": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:"
+    ]
+  },
+  "Hydralazine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "\u2022 Kidney impairment: Use with caution in patients with advanced kidney"
+    ]
+  },
+  "Macitentan": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult"
+    ]
+  },
+  "Nitroprusside Sodium": {
+    "thresholds": [
+      "eGFR <30 mL/minute/1.73 m2: Limit mean infusion rate to <3 mcg/kg/minute."
+    ],
+    "notes": [
+      "duration of use, especially in patients with kidney or hepatic impairment. Invasive",
+      "Dosing: Altered Kidney Function: Adult",
+      "Use in patients with kidney impairment may lead to the accumulation of",
+      "eGFR <30 mL/minute/1.73 m2: Limit mean infusion rate to <3 mcg/kg/minute.",
+      "mcg/kg/minute or patient has kidney dysfunction",
+      "\u2022 Thiocyanate toxicity: Can occur in patients with kidney impairment or those on"
+    ]
+  },
+  "Acetylsalicylic acid": {
+    "thresholds": [
+      "CrCl >10 mL/minute: Caution. High doses have been associated with acute kidney",
+      "CrCl <10 mL/minute: Avoid use. May exacerbate uremic gastrointestinal and"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "CrCl >10 mL/minute: Caution. High doses have been associated with acute kidney",
+      "CrCl <10 mL/minute: Avoid use. May exacerbate uremic gastrointestinal and",
+      "Dosing: Renal Impairment: pediatrics",
+      "Renal: Increased blood urea nitrogen, increased serum creatinine, interstitial",
+      "nephritis, renal failure syndrome, renal insufficiency, renal papillary necrosis"
+    ]
+  },
+  "Cilostazol": {
+    "thresholds": [
+      "-Renal: Increased serum creatinine (<2%)"
+    ],
+    "notes": [
+      "-Renal Impairment:",
+      "-Mild to moderate renal impairment: No dosage adjustment necessary",
+      "-Severe renal impairment: use with caution as increases metabolite concentrations",
+      "-Renal: Increased serum creatinine (<2%)",
+      "severe renal impairment."
+    ]
+  },
+  "Clopidogrel": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "\u2022 Renal impairment: Use with caution in patients with kidney impairment."
+    ]
+  },
+  "Ticagrelor": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Renal: Increased serum creatinine (4% to 7%; transient)",
+      "\u2022 Renal function",
+      "\u2022 Renal impairment: Creatinine levels may rise during therapy; monitor renal"
+    ]
+  },
+  "Atenolol": {
+    "thresholds": [
+      "CrCl >30 mL/minute: No dosage adjustment necessary.",
+      "CrCl <10 mL/minute: Maximum dose: 25 mg daily."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl >30 mL/minute: No dosage adjustment necessary.",
+      "CrCl 10 to 30 mL/minute: Maximum dose: 50 mg daily.",
+      "CrCl <10 mL/minute: Maximum dose: 25 mg daily.",
+      "Dosing: Altered Kidney Function: Pediatric: Infants, Children, and Adolescents:",
+      "infants and neonates particularly in premature or impaired renal function infants. Use"
+    ]
+  },
+  "Bisoprolol": {
+    "thresholds": [
+      "CrCl \u2265 40 mL/minute: No dose adjustments needed.",
+      "CrCl <40 mL/minute: Initial: 2.5 mg daily; increase cautiously."
+    ],
+    "notes": [
+      "Renal Impairment:",
+      "CrCl \u2265 40 mL/minute: No dose adjustments needed.",
+      "CrCl <40 mL/minute: Initial: 2.5 mg daily; increase cautiously.",
+      "\u2022 Kidney impairment: Use with caution; dosage adjustment may be required."
+    ]
+  },
+  "Metoprolol": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:"
+    ]
+  },
+  "Nebivolol": {
+    "thresholds": [
+      "CrCl <30 mL/minute: Initial: 2.5 mg once daily; if initial response is inadequate,"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl <30 mL/minute: Initial: 2.5 mg once daily; if initial response is inadequate,",
+      "Renal: Increased blood urea nitrogen",
+      "\u2022 Kidney and liver functions"
+    ]
+  },
+  "Propranolol": {
+    "thresholds": [],
+    "notes": [
+      "Dosing Altered Kidney Function"
+    ]
+  },
+  "Amlodipine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "Altered kidney function: Mild to severe impairment: No dosage adjustment"
+    ]
+  },
+  "Felodipine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:"
+    ]
+  },
+  "Nifedipine": {
+    "thresholds": [
+      "and more frequent monitoring is recommended in severe impairment (eg, CrCl <30",
+      "-Renal: Polyuria (ER: <3%; IR: <1%)"
+    ],
+    "notes": [
+      "-Renal impairment:",
+      "and more frequent monitoring is recommended in severe impairment (eg, CrCl <30",
+      "-Renal: Polyuria (ER: <3%; IR: <1%)"
+    ]
+  },
+  "Diltiazem": {
+    "thresholds": [],
+    "notes": [
+      "Kidney impairment: lower initial doses. Use with caution.",
+      "Kidney and liver functions.",
+      "time during therapy. Risk factors: elderly, renal impairment, concomitant use of"
+    ]
+  },
+  "Verapamil": {
+    "thresholds": [
+      "Renal: Polyuria (\u22641%)"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function",
+      "patients with renal failure may lead to accumulation. If repeated injections are",
+      "Renal: Polyuria (\u22641%)",
+      "\u2022 ECG, especially with renal and/or hepatic impairment.",
+      "Hepatic or Renal impairment: Use with caution; dosage reduction may be required;"
+    ]
+  },
+  "Digoxin": {
+    "thresholds": [
+      "CrCl >15 mL/minute: No dosage adjustment necessary.",
+      "CrCl \u226415 mL/minute: Administer 50% of usual dose",
+      "CrCl \u226560 mL/minute: No dosage adjustment necessary.",
+      "CrCl 45 to <60 mL/minute: 0.0625 to 0.125 mg once daily .",
+      "CrCl 30 to <45 mL/minute: 0.0625 mg once daily .",
+      "CrCl <30 mL/minute: 0.0625 mg every 48 hours or consider alternative agent ."
+    ],
+    "notes": [
+      "Renal Impairment for adults:",
+      "CrCl >15 mL/minute: No dosage adjustment necessary.",
+      "CrCl \u226415 mL/minute: Administer 50% of usual dose",
+      "CrCl \u226560 mL/minute: No dosage adjustment necessary.",
+      "CrCl 45 to <60 mL/minute: 0.0625 to 0.125 mg once daily .",
+      "CrCl 30 to <45 mL/minute: 0.0625 mg once daily ."
+    ]
+  },
+  "Bumetanide": {
+    "thresholds": [
+      "eGFR <30 mL/minute/1.73 m2: Higher doses may be required to achieve desired"
+    ],
+    "notes": [
+      "Indications Edema in heart failure, kidney disease, and hepatic disease and Pulmonary edema",
+      "Dosing: Altered Kidney Function:",
+      "eGFR <30 mL/minute/1.73 m2: Higher doses may be required to achieve desired",
+      "May lead to acute kidney injury, Fluid/electrolyte loss eg, hypocalcemia,",
+      "Renal: Increased serum creatinine (7%)",
+      "\u2022 Kidney function"
+    ]
+  },
+  "Furosemide": {
+    "thresholds": [
+      "eGFR >30 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "eGFR \u226430 mL/minute/1.73 m2: Higher doses is needed. However, single doses >160"
+    ],
+    "notes": [
+      "cirrhosis of the liver (ie, ascites), or kidney disease (including nephrotic syndrome);",
+      "maximum effective single dose: 80 to 200 mg depending on kidney function,",
+      "Dosing: Altered Kidney Function: Adult",
+      "Altered kidney function: IV, Oral:",
+      "eGFR >30 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "eGFR \u226430 mL/minute/1.73 m2: Higher doses is needed. However, single doses >160"
+    ]
+  },
+  "Torsemide (Torasemide)": {
+    "thresholds": [
+      "eGFR >30 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "eGFR \u226430 mL/minute/1.73 m2: Higher doses may be required to achieve desired"
+    ],
+    "notes": [
+      "Patients with nephrotic syndrome or kidney failure need higher doses.",
+      "Altered kidney function:",
+      "eGFR >30 mL/minute/1.73 m2: No dosage adjustment necessary.",
+      "eGFR \u226430 mL/minute/1.73 m2: Higher doses may be required to achieve desired",
+      "\u2022 Kidney function",
+      "\u2022 worsening renal function: particularly in salt depleted patients and in case of"
+    ]
+  },
+  "Mannitol": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:",
+      "-Contraindicated in severe kidney impairment.",
+      "- Use caution in patients with underlying kidney disease. May be used to reduce the",
+      "incidence of acute kidney injury when administered prior to revascularization during",
+      "kidney transplantation.",
+      "-Renal: Polyuria"
+    ]
+  },
+  "Eplerenone": {
+    "thresholds": [
+      "If CrCl \u2264 than 30 mL/minute: Avoid use",
+      "\u2022 CrCl \u226430 mL/minute"
+    ],
+    "notes": [
+      "Renal impairment dosing:",
+      "If CrCl \u2264 than 30 mL/minute: Avoid use",
+      "\u2022 CrCl \u226430 mL/minute",
+      "pain, renal impairment, skin reactions, syncope, vomiting.",
+      "- Check serum potassium and serum creatinine within a week of a initating a",
+      "patients with renal insufficiency and patients with diabetes."
+    ]
+  },
+  "Spironolactone": {
+    "thresholds": [
+      "-eGFR >50 mL/minute/1.73 m2: No initial dosage adjustment necessary.",
+      "-eGFR <30 mL/minute/1.73 m2: Use not recommended.",
+      "be >30 mL/minute/1.73 m2 or creatinine should be \u22642.5 mg/dL (men) or \u22642 mg/dL",
+      "<5.5 mEq/L or if kidney function worsens. Consider the entire medical regimen and"
+    ],
+    "notes": [
+      "kidney function are stable, Maximum dose of 50 mg/day in 1 to 2 divided doses.",
+      "3-Primary aldosteronism (caused by adrenal hyperplasia), treatment:",
+      "-Renal Impairment:",
+      "-eGFR >50 mL/minute/1.73 m2: No initial dosage adjustment necessary.",
+      "-eGFR 30 to 50 mL/minute/1.73 m2: Initial: 12.5 mg once daily or every other day;",
+      "mEq/L and kidney function is stable."
+    ]
+  },
+  "Chlorthalidone": {
+    "thresholds": [
+      "CrCl <10 mL/minute: Use not recommended due to lack of efficacy."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl <10 mL/minute: Use not recommended due to lack of efficacy.",
+      "\u2022 Kidney function",
+      "\u2022 Adrenal insufficiency: Avoid use of diuretics for treatment of hypertension in",
+      "patients with primary adrenal insufficiency (Addison disease).",
+      "\u2022 Renal impairment: Cumulative effect. Avoid in severe renal disease (ineffective)."
+    ]
+  },
+  "Hydrochlorothiazide": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute: Use not recommended due to lack of efficacy."
+    ],
+    "notes": [
+      "various forms of renal dysfunction or corticosteroid or estrogen therapy.",
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "CrCl <30 mL/minute: Use not recommended due to lack of efficacy.",
+      "Renal: Acute kidney injury",
+      "\u2022 Kidney functions"
+    ]
+  },
+  "Indapamide": {
+    "thresholds": [
+      "CrCl \u2265 30 mL/min: No dosage adjustment needed.",
+      "CrCl < 30 mL/min: Do not use, indapamide is less effective as renal function",
+      "Renal: Increased blood urea nitrogen (<5%), increased serum creatinine (<5%),"
+    ],
+    "notes": [
+      "Patients with Renal Impairment Dosing",
+      "CrCl \u2265 30 mL/min: No dosage adjustment needed.",
+      "CrCl < 30 mL/min: Do not use, indapamide is less effective as renal function",
+      "Renal: Increased blood urea nitrogen (<5%), increased serum creatinine (<5%),",
+      "\u2022 Kidney functions",
+      "\u2022 Adrenal insufficiency: Avoid use of diuretics for treatment of elevated blood"
+    ]
+  },
+  "Alteplase": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult"
+    ]
+  },
+  "Streptokinase": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "\u2022 Severe renal impairment; severe hepatic impairment."
+    ]
+  },
+  "Cholestyramine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "There are no dosage adjustments needed; however, use with caution in renal",
+      "\u2022 Renal impairment: Use caution in patients with renal impairment."
+    ]
+  },
+  "Colesevelam": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:"
+    ]
+  },
+  "Ezetimibe": {
+    "thresholds": [
+      "- In patients with severe kidney impairment (CrCl \u226430 mL/minute/1.73 m2) systemic"
+    ],
+    "notes": [
+      "-Renal Impairment:",
+      "- In patients with severe kidney impairment (CrCl \u226430 mL/minute/1.73 m2) systemic"
+    ]
+  },
+  "Fenofibrate": {
+    "thresholds": [
+      "CrCl \u226430 mL/minute: Use contraindicated."
+    ],
+    "notes": [
+      "Dosing: Altered kidney function:",
+      "CrCl \u226430 mL/minute: Use contraindicated.",
+      "\u2022 Severe kidney impairment or end-stage kidney disease, including those",
+      "Renal effects",
+      "\u2022 Monitor kidney function in patients with kidney impairment or in those at",
+      "increased risk for developing kidney impairment."
+    ]
+  },
+  "Atorvastatin": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment dosing:"
+    ]
+  },
+  "Pitavastatin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "Moderate to Severe renal impairment: Maximum dose is 2 mg with close",
+      "\u2022 Renal and hepatic functions",
+      "renal impairment. immune mediated necrotizing myopathy occurred rarely"
+    ]
+  },
+  "Rosuvastatin": {
+    "thresholds": [
+      "CrCl 30-60 mL/minute/1.73 m2: initial 5mg, avoid high doses.",
+      "CrCl\u226430 mL/minute/1.73 m2: Avoid use"
+    ],
+    "notes": [
+      "Altered kidney function:",
+      "CrCl 30-60 mL/minute/1.73 m2: initial 5mg, avoid high doses.",
+      "CrCl\u226430 mL/minute/1.73 m2: Avoid use",
+      "\u2022 Severe renal impairment",
+      "Delayed after few months. Risk factors: Hypothyroidism, Kidney impairment,",
+      "\u2022 Renal and hepatic functions"
+    ]
+  },
+  "Simvastatin": {
+    "thresholds": [
+      "CrCl \u2264 30 mL/minute: Use with caution."
+    ],
+    "notes": [
+      "Dosing: Renal Impairment:",
+      "Initial: No dosage adjustment necessary for any degree of kidney dysfunction.",
+      "CrCl \u2264 30 mL/minute: Use with caution.",
+      "creatinine, and urinalysis for myoglobinuria",
+      "symptoms (eg, hypothyroidism, reduced renal or hepatic function, rheumatologic",
+      "\u2022 Renal impairment: use with caution in patients with severe renal"
+    ]
+  },
+  "Ivabradine": {
+    "thresholds": [
+      "-CrCl \u226515 mL/minute: No dosage adjustment necessary.",
+      "-CrCl <15 mL/minute: There are no dosage adjustments provided in the"
+    ],
+    "notes": [
+      "-Renal Impairment:",
+      "-CrCl \u226515 mL/minute: No dosage adjustment necessary.",
+      "-CrCl <15 mL/minute: There are no dosage adjustments provided in the"
+    ]
+  },
+  "Dapagliflozin": {
+    "thresholds": [
+      "\u2022 eGFR 25-45: hypoglycemic effect is reduced, not recommended for this use."
+    ],
+    "notes": [
+      "\u2022 Chronic kidney disease.",
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 eGFR more than 45 mL/minute/1.73 m2: No adjustments required.",
+      "\u2022 eGFR 25-45: hypoglycemic effect is reduced, not recommended for this use.",
+      "\u2022 eGFR less than 25 mL/minute/1.73 m2: Do not initiate therapy; may continue if",
+      "acute transient changes in creatinine (severe acute kidney injury have been"
+    ]
+  },
+  "Empagliflozin": {
+    "thresholds": [
+      "eGFR < 60 L/minute/1.73m2: Avoid initiation",
+      "eGFR is persistently < 45 mL/minute/1.73m2: Avoid use.",
+      "eGFR < 20 L/minute/1.73m2: Avoid use."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "eGFR < 60 L/minute/1.73m2: Avoid initiation",
+      "eGFR is persistently < 45 mL/minute/1.73m2: Avoid use.",
+      "eGFR < 20 L/minute/1.73m2: Avoid use.",
+      "\u2022 End-stage renal disease, patients on dialysis.",
+      "acute transient changes in creatinine (severe acute kidney injury have been"
+    ]
+  },
+  "Adrenaline (Epinephrine)": {
+    "thresholds": [],
+    "notes": [
+      "Generic Name Adrenaline (Epinephrine)",
+      "Child up to 6 months: 100\u2013150 micrograms, using adrenaline (1 mg/mL) injection",
+      "Child 6 months\u20135 years: 150 micrograms, using adrenaline (1 mg/mL) injection",
+      "Child 6\u201311 years: 300 micrograms, using adrenaline (1 mg/mL) injection",
+      "Child 12\u201317 years: 500 micrograms, using adrenaline (1 mg/mL) injection.",
+      "Dosing: Altered Kidney Function:"
+    ]
+  },
+  "Dobutamine": {
+    "thresholds": [],
+    "notes": [
+      "-Renal Impairment:",
+      "- Kidney function."
+    ]
+  },
+  "Dopamine": {
+    "thresholds": [],
+    "notes": [
+      "Patients with Renal Impairment Dosing",
+      "2 Adrenaline (Epinephrine) 215 39 Irbesartan 22"
+    ]
+  },
+  "Busulfan Dosage Forms/ Strengths Enteric-coated tablets": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Altered Kidney Function: Adult and pediatric:",
+      "Specific guidelines for dosage adjustments in renal impairment are not"
+    ]
+  },
+  "Bendamustine Dosage Forms/ Strengths Powder for concentrate for solution for infusion": {
+    "thresholds": [
+      "\u2022 Creatinine clearance of < 30 ml/min: Not recommended. No sufficient data."
+    ],
+    "notes": [
+      "Renal impairment:",
+      "\u2022 Creatinine clearance of < 30 ml/min: Not recommended. No sufficient data.",
+      "Renal: Increased serum creatinine (grades 3/4: 2%).",
+      "\u2022 Liver and Kidney functions (before and during treatment)."
+    ]
+  },
+  "Chlorambucil Dosage Forms/ Strengths Tablet": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Caution. Monitor renal and hepatic functions. Initiate therapy at the low end of",
+      "Pregnancy: Mutagenic and teratogenic in humans. Adverse renal effects"
+    ]
+  },
+  "Cyclophosphamide Dosage Form/ Strengths": {
+    "thresholds": [
+      "CrCl <10 mL/minute: Administer 50% of the normal dose."
+    ],
+    "notes": [
+      "\u2022 Altered kidney function:",
+      "CrCl 10 to 24 mL/minute: Monitor for signs and symptoms of toxicity.",
+      "CrCl <10 mL/minute: Administer 50% of the normal dose.",
+      "\u2022 Kidney function test",
+      "Urinary Tract and Renal Toxicity:",
+      "associated with nephrotoxicity, including renal tubular necrosis. Hyponatremia"
+    ]
+  },
+  "Ifosfamide": {
+    "thresholds": [
+      "CrCl <30 mL/minute: Administer 70% of the dose."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult and pediatric:",
+      "Consider dose adjustment and reduction in patients with kidney dysfunction.",
+      "CrCl 46 to 60 mL/minute: Administer 80% of the dose.",
+      "CrCl 31 to 45 mL/minute: Administer 75% of the dose.",
+      "CrCl <30 mL/minute: Administer 70% of the dose.",
+      "\u2022 Severe renal or hepatic impairment"
+    ]
+  },
+  "Melphalan Dosage Form/ Strengths Tablet": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Dosing: Altered Kidney Function: Adult",
+      "Oral: Moderate to severe renal impairment: Consider a reduced dose",
+      "\u2022 Renal function test.",
+      "renal function (consider dose reduction), or who have received prior (or"
+    ]
+  },
+  "Lomustine": {
+    "thresholds": [],
+    "notes": [
+      "myelomatosis, gastrointestinal tumors, carcinoma of the kidney, the testis,",
+      "\u2022 Dosing: Altered Kidney Function:",
+      "severe renal impairment.",
+      "\u2022 Severe renal impairment.",
+      "\u2022 Renal: Nephron atrophy, renal failure syndrome.",
+      "\u2022 Renal function test."
+    ]
+  },
+  "Temozolomide Dosage Form/ Strengths Capsules 5mg, 20mg, 100mg, 250mg": {
+    "thresholds": [
+      "CrCl \u226536 mL/minute/m 2: No dosage adjustment necessary.",
+      "CrCl <36 mL/minute/m 2: There are no dosage adjustments available (has not"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl \u226536 mL/minute/m 2: No dosage adjustment necessary.",
+      "CrCl <36 mL/minute/m 2: There are no dosage adjustments available (has not",
+      "\u2022 Renal impairment: Use with caution in patients with severe renal"
+    ]
+  },
+  "Carboplatin Dosage Form/ Strengths Solution For I": {
+    "thresholds": [],
+    "notes": [
+      "with normal kidney functions, given as a single intravenous infusion over 15",
+      "Dose adjustments in renal impairment:",
+      "Baseline Creatinine",
+      "\u2022 Patients with pre-existing severe renal impairment unless benefits outweigh",
+      "Renal: Decreased creatinine clearance (27%), increased blood urea nitrogen",
+      "Renal: Increased serum creatinine (6% to 10%)."
+    ]
+  },
+  "Cisplatin": {
+    "thresholds": [
+      "- CrCl \u226560 mL/minute: IV: No dosage adjustment necessary.",
+      "- CrCl 50 to <60 mL/minute: IV: Administer 75% of the usual",
+      "- CrCl 40 to <50 mL/minute: IV: Administer 50% of the usual",
+      "- CrCl <40 mL/minute: Use is not recommended.",
+      "- CrCl <50 mL/minute: Use is not recommended."
+    ],
+    "notes": [
+      "\u2022 Dosing: Altered Kidney Function:",
+      "with baseline kidney impairment when clinically appropriate, or a dose",
+      "- CrCl \u226560 mL/minute: IV: No dosage adjustment necessary.",
+      "- CrCl 50 to <60 mL/minute: IV: Administer 75% of the usual",
+      "- CrCl 40 to <50 mL/minute: IV: Administer 50% of the usual",
+      "- CrCl <40 mL/minute: Use is not recommended."
+    ]
+  },
+  "Oxaliplatin": {
+    "thresholds": [
+      "- CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "- CrCl <30 mL/minute: Not recommended."
+    ],
+    "notes": [
+      "\u2022 Altered Kidney Function: Adult",
+      "- CrCl \u226530 mL/minute: No dosage adjustment necessary.",
+      "- CrCl <30 mL/minute: Not recommended.",
+      "\u2022 Severely impaired renal function.",
+      "Renal: Increased serum creatinine (5% to 10%).",
+      "Renal impairment Patients with mild to moderate renal impairment should"
+    ]
+  },
+  "Dacarbazine": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <30 mL/minute: Consider reducing the dose to 70% of the usual dose."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl \u226530 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <30 mL/minute: Consider reducing the dose to 70% of the usual dose.",
+      "\u2022 Renal function test."
+    ]
+  },
+  "Methotrexate Dosage Forms/ Strengths": {
+    "thresholds": [
+      "\u2022 CrCl >60 mL/minute: No dose adjustment necessary.",
+      "\u2022 CrCl <30 mL/minute: Avoid use.",
+      "\u2022 CrCl >80 mL/minute: No dose adjustment necessary.",
+      "\u2022 CrCl 60 to 80 mL/minute: Administer 60-75% of dose.",
+      "\u2022 CrCl <60 mL/minute: Avoid use."
+    ],
+    "notes": [
+      "\u2022 Dosing: Altered Kidney Function: Adult and pediatric:",
+      "\u2022 CrCl >60 mL/minute: No dose adjustment necessary.",
+      "\u2022 CrCl 30 to 59 mL/minute: Administer 50% of the dose.",
+      "\u2022 CrCl <30 mL/minute: Avoid use.",
+      "\u2022 CrCl >80 mL/minute: No dose adjustment necessary.",
+      "\u2022 CrCl 60 to 80 mL/minute: Administer 60-75% of dose."
+    ]
+  },
+  "Pemetrexed Dosage Forms/Strengths Concentrate for solution for I": {
+    "thresholds": [
+      "\u2022 CrCl \u226545 mL/minute: No dosage adjustment necessary.",
+      "\u2022 CrCl <45 mL/minute: Use is not recommended.",
+      "\u2022 Mild to moderate renal insufficiency patients (45 to 79 ml/min) : Avoid"
+    ],
+    "notes": [
+      "lung cancer, with no EGFR or ALK genomic tumor aberrations.",
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 CrCl \u226545 mL/minute: No dosage adjustment necessary.",
+      "\u2022 CrCl <45 mL/minute: Use is not recommended.",
+      "\u2022 Renal and hepatic function.",
+      "\u2022 Mild to moderate renal insufficiency patients (45 to 79 ml/min) : Avoid"
+    ]
+  },
+  "Fludarabine": {
+    "thresholds": [
+      "\u2022 CrCl <30 mL/minute: Use is contraindicated.",
+      "Renal: Renal failure (\u22641%), renal function test abnormality (\u22641%)."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 CrCl 50 to 79 mL/minute: Reduce dose to 20 mg/m2.",
+      "\u2022 CrCl 30 to 49 mL/minute: Reduce dose to 15 mg/m2.",
+      "\u2022 CrCl <30 mL/minute: Use is contraindicated.",
+      "\u2022 CrCl 30 to 70 mL/minute: Reduce dose by up to 50%.",
+      "\u2022 Renal impaired patients with a creatinine clearance of less than 30"
+    ]
+  },
+  "Mercaptopurine": {
+    "thresholds": [
+      "\u2500 CrCl \u226550 mL/minute: There are no dosage adjustments needed.",
+      "\u2500 CrCl <50 mL/minute: Initiate with the lowest recommended starting",
+      "impairment (CrCl <50 mL/minute)."
+    ],
+    "notes": [
+      "\u2022 Dosing: Altered Kidney Function: Adult and pediatrics",
+      "\u2500 CrCl \u226550 mL/minute: There are no dosage adjustments needed.",
+      "\u2500 CrCl <50 mL/minute: Initiate with the lowest recommended starting",
+      "Genitourinary: Oligospermia, renal toxicity.",
+      "\u2022 Renal function test.",
+      "Renal impairment:"
+    ]
+  },
+  "Thioguanine (Tioguanine) Dosage Form/ Strengths Tablet": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Dosing: Altered Kidney Function: Adult and pediatric"
+    ]
+  },
+  "Azacitidine Dosage Form/ Strengths Lyophilized powder for suspension for SC injection": {
+    "thresholds": [
+      "\u2022 BUN or serum creatinine, unexplained elevations to \u2265 2-fold: Delay next cycle",
+      "Renal: Flank pain (<5%), renal failure syndrome (<5%)",
+      "potassium <3 mEq/L), and kidney failure (some fatal) have been reported."
+    ],
+    "notes": [
+      "Dosage: Renal Impairment",
+      "excreted by the kidneys.",
+      "\u2022 BUN or serum creatinine, unexplained elevations to \u2265 2-fold: Delay next cycle",
+      "Renal: Flank pain (<5%), renal failure syndrome (<5%)",
+      "\u2022 Renal function at baseline and before each cycle.",
+      "Renal Toxicity:"
+    ]
+  },
+  "Capecitabine Dosage Form/ Strengths Tablets": {
+    "thresholds": [
+      "- Mild renal dysfunction (CrCl 50-80 mL/min): No dose adjustments are",
+      "- Moderate renal dysfunction (CrCl 30-50 mL/min): Reduce the starting",
+      "- Severe renal dysfunction (CrCl < 30 ml/min): Contraindicated,",
+      "\u2022 Severe hepatic or renal impairment (CrCl <30 mL/min)."
+    ],
+    "notes": [
+      "\u2022 Dosage in renal impairment:",
+      "kidneys.",
+      "- Mild renal dysfunction (CrCl 50-80 mL/min): No dose adjustments are",
+      "- Moderate renal dysfunction (CrCl 30-50 mL/min): Reduce the starting",
+      "- Severe renal dysfunction (CrCl < 30 ml/min): Contraindicated,",
+      "\u2022 Severe hepatic or renal impairment (CrCl <30 mL/min)."
+    ]
+  },
+  "Cytarabine Dosage Form/ Strengths": {
+    "thresholds": [],
+    "notes": [
+      "Patients with Renal Impairment Dosing:",
+      "CrCl 60 mL/minute or greater: No dosage adjustment is needed.",
+      "CrCl 40 to 60 mL/minute:",
+      "CrCl less than 40 mL/minute: For doses more than 750 mg/m2 per dose, give a",
+      "\u2022 Kidney and Liver function tests (periodic)."
+    ]
+  },
+  "Fluorouracil Dosage Form/ Strengths": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Mild or moderate impairment (without concomitant renal impairment): Consider",
+      "\u2022 Liver and kidney function test."
+    ]
+  },
+  "Gemcitabine Dosage Forms/ Strengths Powder for Solution for I": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Altered Kidney Function:",
+      "used in patients with renal dysfunction.",
+      "Renal: Increased blood urea nitrogen (16%)",
+      "Renal: Increased serum creatinine (8%)",
+      "\u2022 Renal function test.",
+      "\u2022 Hemolytic uremic syndrome (HUS), including fatalities from renal failure"
+    ]
+  },
+  "Docetaxel Dosage Form/ Strengths Concentrate for Solution For I": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 Kidney function",
+      "myelodysplastic syndrome (MDS), non-Hodgkin's lymphoma (NHL), and renal",
+      "Patients at risk of tumor lysis syndrome (e.g., with renal impairment,"
+    ]
+  },
+  "Paclitaxel Dosage Form/ Strengths Concentrate for solution for Infusion (6mg/ml)": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Dosing: Altered Kidney Function: Adult:",
+      "No dosage adjustment likely to be necessary for any degree of kidney",
+      "\u2022 Liver and kidney function."
+    ]
+  },
+  "Vinblastine Dosage Form/ Strengths Solution for IV injection or infusion": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Renal cell carcinoma",
+      "Dosing: Altered Kidney Function."
+    ]
+  },
+  "Vincristine Dosage Form/ Strengths Solution for injection 1mg/ml, 2mg/2ml Lyophilized Powder 1mg": {
+    "thresholds": [],
+    "notes": [
+      "- Dosing: Altered Kidney Function: Adult"
+    ]
+  },
+  "Vinorelbine Dosage Form/ Strengths Concentrate for Solution For I": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Renal: Increased serum creatinine (13%)."
+    ]
+  },
+  "Daunorubicin Dosage Form/ Strengths Lyophilized Powder for IV injection": {
+    "thresholds": [
+      "CrCl <30 mL/minute: Administer 50% of the dose."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult and Pediatric",
+      "CrCl <30 mL/minute: Administer 50% of the dose.",
+      "\u2022 Liver and renal function test",
+      "\u2022 Renal impairment: Dosage reductions are recommended in patients with renal",
+      "impairment; significant renal impairment may result in increased toxicities.",
+      "with caution in patients with impaired renal function and/or poor marrow reserve"
+    ]
+  },
+  "Doxorubicin": {
+    "thresholds": [],
+    "notes": [
+      "Patients with Renal Impairment",
+      "Renal and urinary disorders: Local reactions (chemical cystitis) might occur at",
+      "\u2022 Liver and kidney function test",
+      "phosphate, and creatinine after initial treatment. Hydration, urine alkalinization,"
+    ]
+  },
+  "Epirubicin Dosage Forms/ Strengths Solution for IV injection": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 Mild to moderate renal impairment (SCr less than 5 mg/dL): No dosage",
+      "\u2022 Severe renal impairment (SCr greater than 5 mg/dL): Consider lower doses",
+      "calcium, phosphate, and serum creatinine after initial dose."
+    ]
+  },
+  "Mitoxantrone Dosage Forms/ Strengths Solution for IV injection": {
+    "thresholds": [
+      "Renal: Increased blood urea nitrogen (\u226422%), increased serum creatinine",
+      "Renal: Renal failure (\u22648%)"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "The safety of Mitoxantrone in patients with renal impairment is not",
+      "Renal: Increased blood urea nitrogen (\u226422%), increased serum creatinine",
+      "Renal: Renal failure (\u22648%)"
+    ]
+  },
+  "Bleomycin Dosage Form/ Strengths 15": {
+    "thresholds": [
+      "CrCl \u226550 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <50 mL/minute: Reduction of dose is necessary (may reduce to 30-70% of"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl \u226550 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <50 mL/minute: Reduction of dose is necessary (may reduce to 30-70% of",
+      "dose according to renal impairment)",
+      "\u2022 Renal and hepatic function test.",
+      "phosphate, and creatinine after initial treatment. Hydration, urine alkalinization,"
+    ]
+  },
+  "Dactinomycin Dosage Forms/ Strengths Lyophilized Powder for Injection": {
+    "thresholds": [],
+    "notes": [
+      "Patients with Renal Impairment Dosing",
+      "Renal: Renal function abnormality, renal failure syndrome, renal insufficiency.",
+      "\u2022 Renal function tests, and electrolytes.",
+      "\u2022 Nephrotoxicity: Renal function abnormalities may occur with",
+      "dactinomycin; Monitor creatinine and electrolytes frequently during treatment.",
+      "\u2022 Liver, renal, and dermal toxicities may occur. Monitor for signs. Call doctor."
+    ]
+  },
+  "Abiraterone Acetate Dosage Form/ Strengths Tablets 250mg, 500mg": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function",
+      "reaction, UTI infection or a weak adrenal gland. Monitor for symptoms. Refer"
+    ]
+  },
+  "Bicalutamide": {
+    "thresholds": [
+      "Renal: Polyuria (6%), hydronephrosis (<5%), increased blood urea nitrogen",
+      "(<5%), increased serum creatinine (<5%)."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function",
+      "Renal: Polyuria (6%), hydronephrosis (<5%), increased blood urea nitrogen",
+      "(<5%), increased serum creatinine (<5%)."
+    ]
+  },
+  "Flutamide Dosage Forms/ strengths Tablets": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "No dosage adjustment is necessary in patients with chronic renal insufficiency."
+    ]
+  },
+  "Fulvestrant Dosage Form/ Strengths": {
+    "thresholds": [
+      "- Mild to moderate renal impairment (creatinine clearance \u226530 ml/min): No"
+    ],
+    "notes": [
+      "\u2022 Dosage in renal failure",
+      "- Mild to moderate renal impairment (creatinine clearance \u226530 ml/min): No",
+      "- Severe renal impairment: Not studied. Caution."
+    ]
+  },
+  "Anastrozole Dosage Forms/ Strengths Tablets 1 mg": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Caution if eGFR less than 30 mL/minute/1.73m2"
+    ]
+  },
+  "Exemestane Dosage Form/ Strengths Tablets": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Renal: Increased serum creatinine (6%).",
+      "phosphatase, and serum creatinine were more common with exemestane"
+    ]
+  },
+  "Letrozole Dosage Forms/ Strengths 2": {
+    "thresholds": [
+      "Creatinine clearance is \u226510 mL/min.: No dosage adjustment necessary."
+    ],
+    "notes": [
+      "Dosage in renal failure",
+      "Creatinine clearance is \u226510 mL/min.: No dosage adjustment necessary.",
+      "Severe renal impairment: Not recommended due to insufficient data.",
+      "Renal: Renal disease (5%)."
+    ]
+  },
+  "Tamoxifen Dosage Forms/ Strengths Tablets": {
+    "thresholds": [],
+    "notes": [
+      "Dosage in Altered Kidney Function"
+    ]
+  },
+  "Goserelin Dosage Form/ Strengths Prefilled syringe for S": {
+    "thresholds": [],
+    "notes": [
+      "Altered Kidney function",
+      "Renal: Renal insufficiency (males: 1% to 5%)."
+    ]
+  },
+  "Leuprolide (Leuprorelin Acetate)": {
+    "thresholds": [
+      "Renal: Decreased urine specific gravity (\u22655%), increased blood urea nitrogen,",
+      "increased serum creatinine, increased urine specific gravity (\u22655%)."
+    ],
+    "notes": [
+      "Altered Kidney Function: Adult",
+      "increased creatinine phosphokinase in blood specimen, musculoskeletal pain",
+      "Renal: Decreased urine specific gravity (\u22655%), increased blood urea nitrogen,",
+      "increased serum creatinine, increased urine specific gravity (\u22655%)."
+    ]
+  },
+  "Lenalidomide Dosage Form/ Strengths Capsules": {
+    "thresholds": [],
+    "notes": [
+      "Dosage: Renal impairment",
+      "Renal",
+      "Crcl 30 to",
+      "Crcl below",
+      "Renal: Renal failure syndrome (MCL: 4%).",
+      "\u2022 Renal and liver functions."
+    ]
+  },
+  "Hydroxyurea Dosage Form/ Strengths Capsule": {
+    "thresholds": [
+      "CrCl \u226560 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <60 mL/minute: Initial: Administer 50% of the usual indication-specific dose;",
+      "Renal: Renal disease (\u22642%)."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "CrCl \u226560 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <60 mL/minute: Initial: Administer 50% of the usual indication-specific dose;",
+      "Renal: Renal disease (\u22642%).",
+      "\u2022 Kidney function test.",
+      "first one to two weeks of treatment. This helps prevent kidney problems."
+    ]
+  },
+  "Tretinoin (All trans Retinoic Acid) Dosage Form/ Strengths Capsule 10 mg": {
+    "thresholds": [],
+    "notes": [
+      "Altered Kidney Function: Adult and pediatric:",
+      "Renal: Renal insufficiency (11%).",
+      "Renal: Acute kidney injury (3%), flank pain (9%), renal tubular necrosis (3%).",
+      "\u2022 Serum creatinine.",
+      "weight gain, and may progress to pulmonary, hepatic, renal and multi-organ"
+    ]
+  },
+  "Epoetin Alfa Dosage Form /Strengths Solution for injection in Pre-filled Syringe": {
+    "thresholds": [],
+    "notes": [
+      "o Chronic Kidney Disease (CKD) in patients on dialysis and not on dialysis",
+      "\u2022 Altered Kidney Function:",
+      "No dosage adjustment necessary for any degree of kidney impairment.",
+      "\u2022 Serum electrolytes should be monitored in chronic renal failure patients.",
+      "\u2022 Chronic renal failure patients: When used for treatment of symptomatic",
+      "\u2022 Hyperkalaemia: Serum electrolytes should be monitored in chronic renal"
+    ]
+  },
+  "Filgrastim Dosage Forms/ Strengths": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Altered Kidney Function."
+    ]
+  },
+  "Pegfilgrastim Dosage Forms/ Strengths Solution for injection in pre-filled syringes": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "No dose adjustments needed in any degree of kidney impairment.",
+      "Renal: Glomerulonephritis."
+    ]
+  },
+  "Calcium folinate (Calcium Leucovorin) Dosage Forms/ Strengths Solution for injection": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Dosing: Altered Kidney Function:",
+      "\u2022 Renal function."
+    ]
+  },
+  "Mesna Dosage Forms/ Strengths": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Dosing: Altered Kidney Function: Adult and pediatric",
+      "hemorrhage, hematological abnormalities, skin breakdown, hepatic and renal"
+    ]
+  },
+  "Zoledronic acid": {
+    "thresholds": [
+      "o Severe impairment (serum creatinine > 400 \u03bcmol/L or >4.5 mg/dl): Not",
+      "Renal: Increased serum creatinine (grades 3/4: \u22642%)."
+    ],
+    "notes": [
+      "Altered kidney function:",
+      "Baseline creatinine",
+      "o Severe impairment (serum creatinine > 400 \u03bcmol/L or >4.5 mg/dl): Not",
+      "Withhold treatment if renal function deteriorated as follows:",
+      "- For patients with normal baseline serum creatinine: an increase of 0.5",
+      "- For patients with abnormal baseline creatinine: an increase of 1.0"
+    ]
+  },
+  "Asparaginase Dosage Form/ Strengths 10,000 IU as lyophilized powder in single-use vials": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function",
+      "No dose adjustment is necessary in patients with renal impairment."
+    ]
+  },
+  "Etoposide Dosage Forms/ Strengths Concentrate for Solution for I": {
+    "thresholds": [
+      "CrCl >50 mL/minute: No adjustment required.",
+      "CrCl <15 mL minute: Data not available; consider further dose reductions."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "CrCl >50 mL/minute: No adjustment required.",
+      "CrCl 15 to 50 mL/minute: Administer 75% of dose.",
+      "CrCl <15 mL minute: Data not available; consider further dose reductions.",
+      "\u2022 Severe hepatic impairment; severe renal impairment",
+      "\u2022 Kidney function test"
+    ]
+  },
+  "Irinotecan Dosage Form/ Strengths Concentrate for Solution For I": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 Renal Impairment or Failure: Usually in patients who became volume"
+    ]
+  },
+  "Topotecan Dosage Form/ Strengths Lyophilized powder for I": {
+    "thresholds": [
+      "\u2022 CrCl \u226540 mL/minute: No dosage adjustment necessary.",
+      "\u2022 CrCl <20 mL/minute: the dose is not recommended."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 CrCl \u226540 mL/minute: No dosage adjustment necessary.",
+      "\u2022 CrCl 20 to 39 mL/minute: Reduce dose to 0.75 mg/m2/dose",
+      "\u2022 CrCl <20 mL/minute: the dose is not recommended.",
+      "\u2022 Renal and liver function test (bilirubin test) may be assessed."
+    ]
+  },
+  "Finasteride": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult"
+    ]
+  },
+  "Danazol": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "markedly impaired renal function.",
+      "\u2022 Markedly impaired hepatic, renal, or cardiac function.",
+      "\u2022 Liver and renal function tests (periodically)",
+      "Caution in patients with hepatic or renal disease, hypertension or other"
+    ]
+  },
+  "Testosterone": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "formation. Contraindicated in serious renal disease.",
+      "\u2022 Marked cardiac, hepatic, or renal disease.",
+      "\u2022 Renal: Polyuria.",
+      "cardiac, renal or hepatic disease.",
+      "\u2022 In patients suffering from severe cardiac, hepatic, or renal"
+    ]
+  },
+  "Acarbose": {
+    "thresholds": [
+      "\u2022 CrCl \u226525 mL/ minute/1.73 m 2: There are no dosage adjustments available",
+      "\u2022 CrCl <25 ml/minute/1.73 m 2: Use is not recommended as systemic",
+      "impairment (serum creatinine >2 mg/dL or CrCl <25 mL/minute/1.73 m 2)."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 CrCl \u226525 mL/ minute/1.73 m 2: There are no dosage adjustments available",
+      "\u2022 CrCl <25 ml/minute/1.73 m 2: Use is not recommended as systemic",
+      "\u2022 Hepatic or renal severe impairment.",
+      "\u2022 Liver and kidney function every 3 months during the first year of",
+      "\u2022 Renal impairment: Not recommended in patients with significant"
+    ]
+  },
+  "Metformin": {
+    "thresholds": [
+      "eGFR \u226560 mL/min.: No dose adjustments are needed.",
+      "eGFR between 45-60 mL/min maximum dose 2g divided by 2-3 times. Start at",
+      "eGFR between 30-45 mL/min: 1gm daily divided 2-3 times. Start at 500mg",
+      "eGFR <30 mL/minute/1.73 m2: Use is contraindicated.",
+      "administration. Reassess kidney function \u226548 hours after contrast"
+    ],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "eGFR \u226560 mL/min.: No dose adjustments are needed.",
+      "eGFR between 45-60 mL/min maximum dose 2g divided by 2-3 times. Start at",
+      "eGFR between 30-45 mL/min: 1gm daily divided 2-3 times. Start at 500mg",
+      "if the patient was on metformin before the deterioration of kidney function,",
+      "eGFR <30 mL/minute/1.73 m2: Use is contraindicated."
+    ]
+  },
+  "Alogliptin": {
+    "thresholds": [
+      "\u2022 Moderate (CrCl \u2265 30 to \u2264 50 mL/min): 12.5mg once daily.",
+      "\u2022 Severe (CrCl < 30 mL/min): 6.25 mg once daily."
+    ],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Moderate (CrCl \u2265 30 to \u2264 50 mL/min): 12.5mg once daily.",
+      "\u2022 Severe (CrCl < 30 mL/min): 6.25 mg once daily.",
+      "\u2022 Renal dialysis or peritoneal dialysis: Not studied.",
+      "\u2022 Renal: Decreased creatinine clearance (2%), renal function abnormality",
+      "\u2022 Renal function prior to therapy and periodically thereafter."
+    ]
+  },
+  "Linagliptin": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "a prior history of heart failure and a history of renal impairment."
+    ]
+  },
+  "Saxagliptin": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Mild renal impairment: No dose adjustment is required.",
+      "\u2022 Moderate to severe renal impairment: 2.5 mg once daily.",
+      "\u2022 End-stage renal disease requiring hemodialysis: Use is not",
+      "\u2022 Renal function prior to initiation and periodically thereafter.",
+      "a prior history of heart failure and a history of renal impairment."
+    ]
+  },
+  "Sitagliptin": {
+    "thresholds": [
+      "\u2022 Moderate renal impairment (GFR 30 to < 45 mL/min): 50 mg once daily.",
+      "\u2022 Severe renal impairment (eGFR less than 30 mL/min), or with end-stage"
+    ],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Moderate renal impairment (GFR 30 to < 45 mL/min): 50 mg once daily.",
+      "\u2022 Severe renal impairment (eGFR less than 30 mL/min), or with end-stage",
+      "renal disease including those requiring hemodialysis or peritoneal",
+      "\u2022 Renal function prior to therapy and in and periodically thereafter.",
+      "a prior history of heart failure and a history of renal impairment."
+    ]
+  },
+  "Vildagliptin": {
+    "thresholds": [
+      "\u2022 Mild renal impairment (Crcl \u2265 50 ml/min): No dose adjustment is"
+    ],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Mild renal impairment (Crcl \u2265 50 ml/min): No dose adjustment is",
+      "\u2022 Moderate or severe renal impairment or with end-stage renal disease",
+      "\u2022 Renal function test prior to therapy and in and periodically thereafter.",
+      "a prior history of heart failure and a history of renal impairment."
+    ]
+  },
+  "Dulaglutide": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered kidney function: Adult",
+      "\u2022 Renal function (in patients reporting severe GI reactions).",
+      "\u2022 Acute kidney injury: may cause loss of fluids (dehydration) which may",
+      "cause kidney problems to get worse. Monitor renal function in patients",
+      "with renal impairment reporting severe adverse gastrointestinal",
+      "\u2022 Severe renal impairment: Not recommended for use in patients with"
+    ]
+  },
+  "Exenatide": {
+    "thresholds": [
+      "CrCl <30 mL/minute: Use is not recommended.",
+      "\u2022 Severe renal impairment (GFR < 30mL/min).",
+      "\u2022 Renal impairment: Use is not recommended in patients with a CrCl <30"
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult or pediatric",
+      "CrCl 30 to 50 mL/minute: No dosage adjustment necessary; use caution, and",
+      "CrCl <30 mL/minute: Use is not recommended.",
+      "\u2022 Severe renal impairment (GFR < 30mL/min).",
+      "\u2022 Kidney function, volume status, weight.",
+      "\u2022 Renal impairment: Use is not recommended in patients with a CrCl <30"
+    ]
+  },
+  "Liraglutide": {
+    "thresholds": [
+      "CrCl \u2264 30 mL/minute: Use is not recommended."
+    ],
+    "notes": [
+      "Dosing: Altered kidney function",
+      "CrCl \u2264 30 mL/minute: Use is not recommended.",
+      "\u2022 Renal function (in patients reporting severe GI reactions).",
+      "\u2022 Acute kidney injury: May cause loss of fluids (dehydration) which may cause kidney",
+      "problems to get worse. Monitor renal function in patients with renal impairment",
+      "\u2022 Hepatic impairment and renal impairment: Use with caution due to limited"
+    ]
+  },
+  "Semaglutide": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 Renal function (in patients reporting severe GI reactions).",
+      "\u2022 Acute kidney injury: may cause loss of fluids (dehydration) which may",
+      "cause kidney problems to get worse. Monitor renal function in patients",
+      "with renal impairment reporting severe adverse gastrointestinal",
+      "\u2022 Severe hepatic impairment and renal impairment: Use with caution due"
+    ]
+  },
+  "Repaglinide": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "Severe renal impairment: start with 0.5 mg and carefully titrate dose."
+    ]
+  },
+  "Canagliflozin": {
+    "thresholds": [
+      "Dose can be increased to 300 mg once daily in patients with CrCl \u2265 60",
+      "CrCl \u2265 60 (mL/min): Initiate with 100 mg. Dose can be increased to 300 mg",
+      "CrCl 30 to < 60 (mL/min): Use 100 mg.",
+      "CrCl < 30 (mL/min): Continue 100 mg for patients already taking",
+      "increased serum potassium (eGFR 45 to <60 mL/minute/1.73 m2: >5.4"
+    ],
+    "notes": [
+      "\u2022 To reduce the risk of end-stage kidney disease, doubling of serum",
+      "creatinine, cardiovascular death, and hospitalization for heart failure in",
+      "Dose can be increased to 300 mg once daily in patients with CrCl \u2265 60",
+      "Renal Impairment",
+      "CrCl \u2265 60 (mL/min): Initiate with 100 mg. Dose can be increased to 300 mg",
+      "CrCl 30 to < 60 (mL/min): Use 100 mg."
+    ]
+  },
+  "Glibenclamide": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 Severe impairment of renal, hepatic.",
+      "\u2022 Renal and hepatic functions (baseline for all patients, then periodically in",
+      "debilitated patients, and in patients with severe renal and hepatic",
+      "impairment, adrenal and/or pituitary insufficiency; use with caution.",
+      "\u2022 Renal impairment: The metabolism and excretion may be slowed and"
+    ]
+  },
+  "Gliclazide": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 Severe renal or hepatic impairment.",
+      "\u2022 Renal and hepatic functions (baseline for all patients, then periodically in",
+      "debilitated patients, and in patients with severe renal and hepatic",
+      "impairment, adrenal and/or pituitary insufficiency; use with caution.",
+      "\u2022 Renal impairment: The metabolism and excretion may be slowed and may"
+    ]
+  },
+  "Glimepiride": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult",
+      "conservative to avoid hypoglycemia. Consider alternative therapy if eGFR",
+      "\u2022 Severe renal or hepatic impairment.",
+      "\u2022 Renal and hepatic functions (baseline for all patients, then periodically",
+      "debilitated patients, and in patients with severe renal and hepatic",
+      "impairment, adrenal and/or pituitary insufficiency; use with caution."
+    ]
+  },
+  "Glipizide": {
+    "thresholds": [],
+    "notes": [
+      "Mild diabetics, elderly, renal or liver disease patients may start at 2.5 mg.",
+      "Renal Impairment",
+      "\u2022 Severe renal, hepatic or thyroid impairment.",
+      "Renal: Increased blood urea nitrogen, increased serum creatinine.",
+      "\u2022 Renal and hepatic functions (baseline for all patients, then periodically",
+      "debilitated patients, and in patients with severe renal and hepatic"
+    ]
+  },
+  "Pioglitazone": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Carbimazole": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment",
+      "reactions such as cutaneous vasculitis, liver, lung and renal effects occur.",
+      "\u2022 Hepatic or renal impairment patients: Use caution in patients with mild to",
+      "moderate hepatic or renal impairment (half-life may be prolonged); use is"
+    ]
+  },
+  "Propylthiouracil": {
+    "thresholds": [
+      "eGFR between 10-50 mL/min: decrease dose by 25%.",
+      "eGFR < 10 mL/min: decrease dose by 50%."
+    ],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "eGFR between 10-50 mL/min: decrease dose by 25%.",
+      "eGFR < 10 mL/min: decrease dose by 50%."
+    ]
+  },
+  "Ethinyl Estradiol and Etonogestrel": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment adjustment"
+    ]
+  },
+  "Ethinyl estradiol and Levonorgestrel": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Levonorgestrel-releasing intrauterine device": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment"
+    ]
+  },
+  "Ulipristal": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "be necessary since renal elimination of ulipristal is minimal.",
+      "Severe renal impairment: Close monitoring due to lack of data."
+    ]
+  },
+  "Etonogestrel-releasing implant": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "diseases or renal disease should be discouraged from using hormonal"
+    ]
+  },
+  "Levonorgestrel": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult"
+    ]
+  },
+  "Medroxyprogesterone Acetate": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "exacerbated by fluid retention including cardiac or renal dysfunction.",
+      "\u2022 Adrenal suppression: May cause suppression of HPA axis, resulting in",
+      "regimen. The effects of long-term use on adrenal, hepatic, ovarian,"
+    ]
+  },
+  "Norethisterone (Norethindrone)": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "be exacerbated by fluid retention including cardiac or renal"
+    ]
+  },
+  "Progesterone": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "exacerbated by fluid retention including cardiac or renal dysfunction."
+    ]
+  },
+  "Betamethasone": {
+    "thresholds": [],
+    "notes": [
+      "Congenital adrenal hyperplasia and Suppression of inflammatory and",
+      "Dosing: Altered Kidney Function",
+      "\u2022 HPA axis suppression, adrenal insufficiency or hypercortisolism.",
+      "\u2022 Renal insufficiency.",
+      "signs of hypoadrenalism.",
+      "hypothalamic-pituitary-adrenal (HPA) suppression with the potential for"
+    ]
+  },
+  "Budesonide": {
+    "thresholds": [],
+    "notes": [
+      "Dosing Altered Kidney Function",
+      "\u2022 HPA axis suppression, adrenal insufficiency or hypercortisolism.",
+      "\u2022 Renal insufficiency.",
+      "hypothalamic-pituitary-adrenal (HPA) suppression with the potential for",
+      "suppression may lead to adrenal crisis. Pediatrics and patients with hepatic",
+      "which include: Cushing\u2019s syndrome, Cushingoid features, adrenal"
+    ]
+  },
+  "Dexamethasone": {
+    "thresholds": [],
+    "notes": [
+      "multiple myeloma), rheumatic, autoimmune, nervous system, renal, and",
+      "Dosing: Altered Kidney Function",
+      "Adrenal suppression (tertiary adrenal insufficiency): glucocorticoid-induced",
+      "adrenal insufficiency usually resolves with discontinuation of dexamethasone,",
+      "but symptoms may persist for 6 to 12 months. Adrenal crisis, a life-threatening",
+      "\u2022 HPA axis suppression, adrenal insufficiency or hypercortisolism."
+    ]
+  },
+  "Fludrocortisone": {
+    "thresholds": [],
+    "notes": [
+      "Indications Primary adrenal insufficiency (Addison disease): Partial replacement",
+      "Classic congenital adrenal hyperplasia treatment (salt-losing adrenogenital",
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 HPA axis suppression, adrenal insufficiency or hypercortisolism.",
+      "\u2022 Renal insufficiency.",
+      "Hypoadrenalism may occur in newborns following maternal use of"
+    ]
+  },
+  "Hydrocortisone": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Congenital adrenal hyperplasia",
+      "Congenital adrenal hyperplasia: 9\u201315 mg/m2/day divided in 3 doses,",
+      "Renal Impairment: Adults and pediatrics",
+      "\u2022 HPA axis suppression, adrenal insufficiency or hypercortisolism.",
+      "\u2022 Renal insufficiency.",
+      "risk. Observe infants for hypoadrenalism. Hydrocortisone for replacement"
+    ]
+  },
+  "Methylprednisolone": {
+    "thresholds": [
+      "established septic shock who exhibit adrenal insufficiency. Course of 5-11 days of"
+    ],
+    "notes": [
+      "\u2022 Primary and secondary adrenal insufficiency.",
+      "\u2022 Congenital adrenal hyperplasia.",
+      "12. Renal Diseases:",
+      "Dosing: Renal Impairment",
+      "No dosage adjustment is necessary for any degree of kidney impairment.",
+      "Endocrine disorders: Cushingoid; Hypothalamic pituitary adrenal axis"
+    ]
+  },
+  "Mometasone": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment: Adult, Pediatrics",
+      "\u2022 HPA axis suppression, adrenal insufficiency or hypercortisolism.",
+      "infants for hypoadrenalism.",
+      "include: Cushing\u2019s syndrome, Cushingoid features, adrenal suppression,"
+    ]
+  },
+  "Prednisolone": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "\u2022 Renal function (s-creatinine) routinely in patients with systemic sclerosis.",
+      "\u2022 HPA axis suppression, adrenal insufficiency, or hypercortisolism.",
+      "\u2022 Renal insufficiency.",
+      "hypothalamic-pituitary-adrenal (HPA) suppression particularly in children and",
+      "hepatic patients. HPA axis suppression may lead to adrenal crisis."
+    ]
+  },
+  "Triamcinolone": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Renal disease: such as acute interstitial nephritis, minimal change",
+      "Dosing Kidney Impairment",
+      "Specific guidelines for dosage adjustments in renal impairment are not",
+      "\u2022 HPA axis suppression, adrenal insufficiency or hypercortisolism.",
+      "\u2022 Renal insufficiency.",
+      "risk. Observe infants for hypoadrenalism."
+    ]
+  },
+  "Bromocriptine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function"
+    ]
+  },
+  "Cabergoline": {
+    "thresholds": [],
+    "notes": [
+      "Dosing Kidney Function",
+      "- Renal function.",
+      "- Renal insufficiency or ureteral, abdominal vascular obstructions as well as"
+    ]
+  },
+  "Estradiol": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "Renal and urinary disorders: Cystitis-like symptom.",
+      "patients with cardiac or renal dysfunction should be carefully observed."
+    ]
+  },
+  "Glucagon": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Kidney Function",
+      "states of starvation, with adrenal insufficiency or chronic hypoglycemia may"
+    ]
+  },
+  "Degludec Long acting Insulin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal or Hepatic Impairment",
+      "\u2022 May need to monitor: electrolytes; renal function; hepatic function;",
+      "the patient's insulin requirement. Kidney, liver, or adrenal diseases,"
+    ]
+  },
+  "Detemir Long-acting Insulin": {
+    "thresholds": [],
+    "notes": [
+      "Renal, hepatic impairment, elderly and pediatrics",
+      "\u2022 May need to monitor: electrolytes; renal function; hepatic function;",
+      "the patient's insulin requirement. Kidney, liver, or adrenal diseases,"
+    ]
+  },
+  "Glargine Long-acting Insulin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal or Hepatic Impairment",
+      "\u2022 May need to monitor: electrolytes; renal function; hepatic function;",
+      "the patient's insulin requirement. Kidney, liver, or adrenal diseases,"
+    ]
+  },
+  "Neutral Protamine Hagedorn (NPH) insulin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal or Hepatic Impairment",
+      "\u2022 May need to monitor: electrolytes; renal function; hepatic function;",
+      "patient's insulin requirement. Kidney, liver, or adrenal diseases, pituitary"
+    ]
+  },
+  "Short-acting Insulin (soluble, neutral, or regular)": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal or Hepatic Impairment",
+      "\u2022 May need to monitor: electrolytes; renal function; hepatic function;",
+      "the patient's insulin requirement. Kidney, liver, or adrenal diseases,"
+    ]
+  },
+  "Clomiphene": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function",
+      "\u2022 Uncontrolled thyroid or adrenal dysfunction.",
+      "carcinoma, adrenal disorders, thyroid disorders, hyperprolactinemia, and"
+    ]
+  },
+  "Follitropin Alfa": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult",
+      "\u2022 Uncontrolled thyroid, pituitary, or adrenal dysfunction."
+    ]
+  },
+  "Human Chorionic Gonadotropin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function",
+      "\u2022 Uncontrolled non-gonadal endocrinopathies (e.g. thyroid, adrenal, or",
+      "with caution in patients with cardiac or renal disease, epilepsy, migraine or"
+    ]
+  },
+  "Urofollitropin": {
+    "thresholds": [],
+    "notes": [
+      "Dosage Adjustment Dosing: Altered Kidney Function: Adult",
+      "\u2022 Uncontrolled thyroid, pituitary, or adrenal dysfunction."
+    ]
+  },
+  "Carbetocin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function:",
+      "Avoid in cases of renal disease.",
+      "\u2022 Liver or kidney disease"
+    ]
+  },
+  "Oxytocin": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function"
+    ]
+  },
+  "Methylergometrine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered Kidney Function: Adult"
+    ]
+  },
+  "Desmopressin Acetate": {
+    "thresholds": [
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary. Caution.",
+      "CrCl <50 mL/minute: Use is contraindicated."
+    ],
+    "notes": [
+      "To establish renal concentration capacity.",
+      "Establishing renal concentration capacity.",
+      "\u2022 Renal Function Testing",
+      "Adults and children with normal renal function can be expected to achieve",
+      "Dosing: Renal Impairment",
+      "CrCl \u226550 mL/minute: No dosage adjustment necessary. Caution."
+    ]
+  },
+  "Levothyroxine": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Renal Impairment",
+      "\u2022 Uncorrected adrenal insufficiency.",
+      "\u2022 Adrenal insufficiency: Use with caution in patients with adrenal",
+      "adrenal insufficiency. Use is contraindicated in patients with uncorrected",
+      "adrenal insufficiency.",
+      "glomerular filtration rate and downregulates aquaporin channels in the renal"
+    ]
+  },
+  "Iron Carboxymaltose": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Adult patients who have non-dialysis dependent chronic kidney disease.",
+      "Patients with hemodialysis-dependent chronic kidney disease",
+      "Renal Impairment",
+      "Hemodialysis-dependent chronic kidney disease: No safety data for single"
+    ]
+  },
+  "Iron Dextran": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Acute renal failure: Contraindicated.",
+      "\u2022 Acute renal failure (renal disease with severe oliguria or anuria)."
+    ]
+  },
+  "Iron Sucrose": {
+    "thresholds": [],
+    "notes": [
+      "kidney disease).",
+      "Renal Impairment"
+    ]
+  },
+  "Cyanocobalamin (Vitamin B12)": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "aluminum, which may accumulate in renal impairment."
+    ]
+  },
+  "Folic acid": {
+    "thresholds": [],
+    "notes": [
+      "renal dialysis.",
+      "\u2022 Prophylaxis in chronic hemolytic states or in renal dialysis",
+      "\u2022 Prophylaxis of folate deficiency in renal dialysis",
+      "Renal Impairment"
+    ]
+  },
+  "Hydroxocobalamin": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Dabigatran": {
+    "thresholds": [
+      "moderate renal impairment (CrCL \u2265 30-< 50 mL/min).",
+      "CrCl \u226550 mL/minute: Discontinue therapy 1-2 days before surgery.",
+      "CrCl <50 mL/minute: Discontinue therapy 3-5 days before surgery.",
+      "eGFR > 80 mL/min/1.73 m2: Discontinue therapy 1 day before elective",
+      "eGFR 50-80 mL/min/1.73 m2: Discontinue therapy 2 days before elective",
+      "eGFR 5< 50 mL/min/1.73 m2: Dabigatran should not be used (has not been",
+      "\u2022 Severe renal impairment (CrCl < 30 mL/min): Contraindicated.",
+      "\u2022 Moderate renal impairment (CrCl 30-50 mL/min)",
+      "Patients with moderate renal impairment (CrCl 30-50 mL/min), patients",
+      "Patients between 75-80 years and patients with moderate renal",
+      "impairment (CrCl 30-50 mL/min) or patients with gastritis, esophagitis or",
+      "Pediatric patients with eGFR <50 mL/min/1.73m2: Contraindicated.",
+      "\u2022 Severe renal impairment (CrCl < 30 mL/minute) in adult patients.",
+      "\u2022 eGFR <50 mL/min/1.73m2 in pediatric patients."
+    ],
+    "notes": [
+      "moderate renal impairment (CrCL \u2265 30-< 50 mL/min).",
+      "CrCl \u226550 mL/minute: Discontinue therapy 1-2 days before surgery.",
+      "CrCl <50 mL/minute: Discontinue therapy 3-5 days before surgery.",
+      "eGFR > 80 mL/min/1.73 m2: Discontinue therapy 1 day before elective",
+      "eGFR 50-80 mL/min/1.73 m2: Discontinue therapy 2 days before elective",
+      "eGFR 5< 50 mL/min/1.73 m2: Dabigatran should not be used (has not been"
+    ]
+  },
+  "Enoxaparin": {
+    "thresholds": [
+      "Mild to moderate renal impairment (Cr Cl>30 mL/min): No dose adjustment",
+      "Severe renal impairment (15-30 mL/min) : Dosage adjustments as in the",
+      "End stage renal disease ( CrCl < 15 mL/min): Use is not recommended (due"
+    ],
+    "notes": [
+      "the elderly patients, unless kidney function is impaired.",
+      "geriatric patients unless kidney function is impaired.",
+      "Renal Impairment: Adult",
+      "Mild to moderate renal impairment (Cr Cl>30 mL/min): No dose adjustment",
+      "Severe renal impairment (15-30 mL/min) : Dosage adjustments as in the",
+      "End stage renal disease ( CrCl < 15 mL/min): Use is not recommended (due"
+    ]
+  },
+  "Heparin Calcium": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Advanced renal disease: A reduction of dose may be necessary.",
+      "hyperkalemia may occur, especially in patients with diabetes, renal"
+    ]
+  },
+  "Heparin sodium": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "\u25aa Hematologic and oncologic: Hemorrhage (including adrenal hemorrhage,",
+      "embolism, renal artery thrombosis, skin necrosis)",
+      "renal impairment, history of metabolic acidosis, history of hyperkalemia,"
+    ]
+  },
+  "Apixaban": {
+    "thresholds": [
+      "creatinine \u2265 1.5 mg/dL.",
+      "dose adjudtment except in case serum creatinine \u2265 1.5 mg/dL (133",
+      "\u2022 Severe renal impairment (creatinine clearance 15-29 mL/min):"
+    ],
+    "notes": [
+      "creatinine \u2265 1.5 mg/dL.",
+      "Renal Impairment",
+      "\u2022 Mild or moderate renal impairment:",
+      "dose adjudtment except in case serum creatinine \u2265 1.5 mg/dL (133",
+      "\u2022 Severe renal impairment (creatinine clearance 15-29 mL/min):",
+      "\u2022 Kidney and hepatic function prior to initiation and periodically."
+    ]
+  },
+  "Rivaroxaban": {
+    "thresholds": [
+      "CrCl < 15 ml/min (including patients on dialysis): Not dialyzable: Avoid."
+    ],
+    "notes": [
+      "Renal Impairment",
+      "CrCl < 15 ml/min (including patients on dialysis): Not dialyzable: Avoid.",
+      "\u2022 Kidney and hepatic function prior to initiation and periodically.",
+      "Kidney impairment",
+      "develop acute renal failure while on therapy."
+    ]
+  },
+  "Warfarin": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Moderate to severe renal impairment: Close monitoring of INR is",
+      "hepatic and renal impairment, thyroid dysfunction, and genetic",
+      "\u2022 Renal and hepatic functions.",
+      "trauma, renal insufficiency, concomitant drugs. More frequent INR",
+      "Acute kidney injury may occur during episodes of excessive"
+    ]
+  },
+  "Fondaparinux": {
+    "thresholds": [
+      "\u25aa CrCl >30 ml/min: No dosage adjustment is necessary.",
+      "\u25aa CrCl 30 to 50 ml/min: Patients with body weight > 100 kg: initial 10",
+      "\u25aa CrCl <30 ml/min: Use is not recommended.",
+      "\u25aa CrCl >20 ml/min: No dosage adjustment is necessary.",
+      "\u25aa CrCl 20 to 50 ml/min: 1.5 mg once daily. Caution.",
+      "\u2022 Severe renal impairment defined by creatinine clearance < 20 ml/min.",
+      "body weight <50 kg and renal patients have higher risk of bleeding due to"
+    ],
+    "notes": [
+      "\u2022 Renal impairment",
+      "\u25aa CrCl >30 ml/min: No dosage adjustment is necessary.",
+      "\u25aa CrCl 30 to 50 ml/min: Patients with body weight > 100 kg: initial 10",
+      "\u25aa CrCl <30 ml/min: Use is not recommended.",
+      "\u25aa CrCl >20 ml/min: No dosage adjustment is necessary.",
+      "\u25aa CrCl 20 to 50 ml/min: 1.5 mg once daily. Caution."
+    ]
+  },
+  "Emicizumab": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "recommended (including renal monitoring, platelet testing, and evaluation"
+    ]
+  },
+  "Factor": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Renal: Renal infarction (2%)."
+    ]
+  },
+  "Phytomenadione (Phytonadione) (Vitamin K1)": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment: Adult/Pediatric"
+    ]
+  },
+  "Tranexamic acid": {
+    "thresholds": [
+      "Serum creatinine <1.4 mg/dL: No dosage adjustment necessary.",
+      "Serum creatinine \u22651.4 to <2.8 mg/dL: 10 mg/kg every 12 hours.",
+      "Serum creatinine \u22652.8 to <5.7 mg/dL: 10 mg/kg every 24 hours.",
+      "Serum creatinine \u22655.7 mg/dL: 5 mg/kg every 24 hours OR 10 mg/kg",
+      "Serum creatinine \u22651.4 to <2.8 mg/dL: 15 mg/kg (or 1300mg) every 12",
+      "Serum creatinine \u22652.8 to <5.7 mg/dL: 15 mg/kg (or 1300mg) every 24",
+      "Serum creatinine \u22655.7 mg/dL: 650 mg once a day"
+    ],
+    "notes": [
+      "Renal Impairment: Adult/Pediatric",
+      "Serum creatinine <1.4 mg/dL: No dosage adjustment necessary.",
+      "Serum creatinine \u22651.4 to <2.8 mg/dL: 10 mg/kg every 12 hours.",
+      "Serum creatinine \u22652.8 to <5.7 mg/dL: 10 mg/kg every 24 hours.",
+      "Serum creatinine \u22655.7 mg/dL: 5 mg/kg every 24 hours OR 10 mg/kg",
+      "Serum creatinine \u22651.4 to <2.8 mg/dL: 15 mg/kg (or 1300mg) every 12"
+    ]
+  },
+  "Tirofiban": {
+    "thresholds": [
+      "\u2022 CrCl 30-60 ml/min: Carefully monitor for bleeding.",
+      "\u2022 Severe renal failure (CrCl <30 ml/min): Dosage is reduced to 50%."
+    ],
+    "notes": [
+      "Renal Impaiment",
+      "\u2022 CrCl 30-60 ml/min: Carefully monitor for bleeding.",
+      "\u2022 Severe renal failure (CrCl <30 ml/min): Dosage is reduced to 50%.",
+      "\u2022 Renal and hepatic functions."
+    ]
+  },
+  "Deferasirox": {
+    "thresholds": [
+      "\u2022 CrCl < 60 ml/min: Contraindicated.",
+      "\u2022 During therapy: If CrCl < 90 ml/min and serum creatinine >33% above",
+      "remined CrCl < 90 ml/min or serum creatinine >33% above",
+      "\u2022 Patients with estimated creatinine clearance <60 ml/min.",
+      "Renal: Increased serum creatinine (7% to 11%; increase >33% from"
+    ],
+    "notes": [
+      "Renal Impairment",
+      "\u2022 CrCl < 60 ml/min: Contraindicated.",
+      "\u2022 During therapy: If CrCl < 90 ml/min and serum creatinine >33% above",
+      "remined CrCl < 90 ml/min or serum creatinine >33% above",
+      "\u2022 Patients with estimated creatinine clearance <60 ml/min.",
+      "Renal: Increased serum creatinine (7% to 11%; increase >33% from"
+    ]
+  },
+  "Phenobarbital": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "\u2022 Severe impairment of renal and hepatic function.",
+      "\u2022 Liver and renal functions (periodic).",
+      "patients, thyroid patients, renal impairment or existing liver disease."
+    ]
+  },
+  "Clonazepam": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Liver and renal function prior to use."
+    ]
+  },
+  "Diazepam": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Dosage reduction may be required in patients with kidney dysfunction."
+    ]
+  },
+  "Carbamazepine": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "\u2022 Kidney function test.",
+      "\u2022 Serum sodium prior to therapy in patients with preexisting renal disease or",
+      "o Patients with renal conditions associated with low sodium."
+    ]
+  },
+  "Oxcarbazepine": {
+    "thresholds": [
+      "\u2022 CrCl \u2265 30 ml/min: No dose adjustments.",
+      "\u2022 Creatinine clearance < 30 ml/min: Start at half the regular dose (300"
+    ],
+    "notes": [
+      "Renal impairment",
+      "\u2022 CrCl \u2265 30 ml/min: No dose adjustments.",
+      "\u2022 Creatinine clearance < 30 ml/min: Start at half the regular dose (300",
+      "\u2022 Liver and kidney function test.",
+      "\u2022 Serum sodium prior to therapy in patients with preexisting renal disease",
+      "\u2022 Changes in renal function."
+    ]
+  },
+  "Lamotrigine Dosage Form/ Strengths Tablet": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Caution. For significant renal function impairment: Reduced maintenance"
+    ]
+  },
+  "Phenytoin": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Hepatic and renal impairment",
+      "acidosis, renal dysfunction, cardiotoxicity; central nervous system"
+    ]
+  },
+  "Ethosuximide": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Effects on Liver and Kidneys",
+      "Abnormal liver and renal function have been reported. Extreme caution",
+      "to patients with known liver or renal disease. Periodic urinalysis and liver"
+    ]
+  },
+  "Lacosamide Dosage Form /Strengths Tablet": {
+    "thresholds": [
+      "\u2022 Mild and moderate impairment (CrCl > 30 ml/min): No dose",
+      "\u2022 Severe renal impairment (CrCl \u226430 ml/min): Caution while dose"
+    ],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Mild and moderate impairment (CrCl > 30 ml/min): No dose",
+      "\u2022 Severe renal impairment (CrCl \u226430 ml/min): Caution while dose"
+    ]
+  },
+  "Levetiracetam": {
+    "thresholds": [
+      "If Severe hepatic impairment combined with creatinine clearance < 60"
+    ],
+    "notes": [
+      "Renal impairment",
+      "than 50 kg with impaired renal function",
+      "Group Creatinine",
+      "End-stage renal",
+      "If Severe hepatic impairment combined with creatinine clearance < 60",
+      "\u2022 Renal functions."
+    ]
+  },
+  "Gabapentin": {
+    "thresholds": [
+      "Creatinine Clearance (mL/min) Total Daily Dose (mg/day)"
+    ],
+    "notes": [
+      "May need dosage adjustment due to decreased renal function and to",
+      "\u2022 Renal Impairment",
+      "CrCl (mL/minute) Total Daily Dose (mg/day)",
+      "Reduce daily dose in proportion to creatinine",
+      "CrCl",
+      "Reduce daily dose in proportion to creatinine clearance"
+    ]
+  },
+  "Magnesium Sulfate Heptahydrate": {
+    "thresholds": [
+      "Renal insufficient patients: 25-50% of the initial dose."
+    ],
+    "notes": [
+      "Renal Impairment",
+      "Renal insufficient patients: 25-50% of the initial dose.",
+      "Severe renal impairment or renal failure: Contraindicated.",
+      "\u2022 Renal failure, severe renal impairment, anuria.",
+      "Renal impairment",
+      "Used with caution in impaired renal function. Dosage reduction should be"
+    ]
+  },
+  "Topiramate": {
+    "thresholds": [
+      "CrCl <70 mL/minute/1.73 m2: Reduce dose to 50% of the indication-specific"
+    ],
+    "notes": [
+      "Renal impairment",
+      "CrCl <70 mL/minute/1.73 m2: Reduce dose to 50% of the indication-specific",
+      "Renal: Nephrolithiasis (adolescents and adults: 3%).",
+      "\u2022 Risk factors include renal disease, severe respiratory disorders, status",
+      "Kidney stones",
+      "\u2022 Associated signs and symptoms such as renal colic or renal pain."
+    ]
+  },
+  "Valproic acid": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Amantadine": {
+    "thresholds": [
+      "\u2022 CrCl > 35 ml/min: 100mg every day.",
+      "\u2022 CrCl 15 \u2013 35 ml/min: 100mg every 2 to 3 days.",
+      "\u2022 CrCl < 15 ml/min: Contraindicated.",
+      "\u2022 CrCl 30-50 ml/min/1.73m2: 200 mg 1st day followed by 100 mg daily.",
+      "\u2022 CrCl 15-29 ml/min/1.73m2: 200 mg 1st day followed by 100 mg on",
+      "\u2022 CrCl <15 ml/min/1.73m2: 200 mg every 7 days."
+    ],
+    "notes": [
+      "Renal Impairment",
+      "\u2022 CrCl > 35 ml/min: 100mg every day.",
+      "\u2022 CrCl 15 \u2013 35 ml/min: 100mg every 2 to 3 days.",
+      "\u2022 CrCl < 15 ml/min: Contraindicated.",
+      "\u2022 CrCl 30-50 ml/min/1.73m2: 200 mg 1st day followed by 100 mg daily.",
+      "\u2022 CrCl 15-29 ml/min/1.73m2: 200 mg 1st day followed by 100 mg on"
+    ]
+  },
+  "Carbidopa and Levodopa": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "\u2022 Liver and kidney functions.",
+      "asthma, renal, hepatic, or endocrine disorders, or a history of peptic ulcer"
+    ]
+  },
+  "Pramipexole": {
+    "thresholds": [
+      "- CrCl >50 mL/min: No dose adjustment is needed.",
+      "- CrCl: 20 to 50 mL/min: Initial 0.088 mg of base twice daily. Maximum",
+      "- CrCl < 20 ml/min: 0.088 mg base once daily. Maximum dose 1.1 mg",
+      "- CrCl >20 ml/min: No dose adjustment needed."
+    ],
+    "notes": [
+      "Renal impairment",
+      "- CrCl >50 mL/min: No dose adjustment is needed.",
+      "- CrCl: 20 to 50 mL/min: Initial 0.088 mg of base twice daily. Maximum",
+      "- CrCl < 20 ml/min: 0.088 mg base once daily. Maximum dose 1.1 mg",
+      "- If renal function declines during maintenance therapy the pramipexole",
+      "creatinine clearance."
+    ]
+  },
+  "Rasagiline Dosage Form /Strengths Tablets": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Trihexyphenidyl": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment.",
+      "Patients with cardiac, liver, or kidney disorders, or with hypertension,"
+    ]
+  },
+  "Neostigmine": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Pyridostigmine": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Cladribine": {
+    "thresholds": [
+      "\u2022 Moderate to severe renal impairment (Crcl < 50): Use is not"
+    ],
+    "notes": [
+      "- If neurotoxicity or renal toxicity occurred, delaying or discontinuation",
+      "Renal impairment",
+      "\u2022 Mild renal impairment: No dosage adjustments.",
+      "\u2022 Moderate to severe renal impairment (Crcl < 50): Use is not",
+      "\u2022 Monitor baseline hepatic and renal function and as clinically indicated.",
+      "Renal or hepatic insufficiency"
+    ]
+  },
+  "Dimethyl Fumarate Dosage Form /Strengths Delayed Release Capsule": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "\u2022 Renal function prior to treatment initiation, after 3 and 6 months of",
+      "\u2022 Changes in renal laboratory tests have been seen in clinical trials.",
+      "lithium) may increase the potential of renal adverse reactions."
+    ]
+  },
+  "Fingolimod Dosage Form /Strengths Capsules": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Glatiramer acetate": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Renal function (regularly during therapy in patients with renal"
+    ]
+  },
+  "Dasatinib": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Renal: Increased serum creatinine (grades 3/4: 1% to 8%)."
+    ]
+  },
+  "Imatinib": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Renal dysfunction or on dialysis patients: Caution. Initial dose: the minimum",
+      "Renal: Increased serum creatinine (10% to 44%) and nephrotoxicity (14%;",
+      "\u2022 Renal function test baseline and as clinically needed.",
+      "reported. Cardiac disease and comorbidities, e.g., renal disease, are risk factors.",
+      "Renal Toxicity"
+    ]
+  },
+  "Nilotinib": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "No dose modifications needed. Not studied but not renally excreted.",
+      "Renal: Flank pain."
+    ]
+  },
+  "Ibrutinib": {
+    "thresholds": [
+      "\u2022 Mild or moderate renal impairment (greater than 30 mL/min creatinine",
+      "\u2022 Severe renal impairment (<30 mL/min creatinine clearance): No data."
+    ],
+    "notes": [
+      "Renal Impairment: Adult",
+      "\u2022 Mild or moderate renal impairment (greater than 30 mL/min creatinine",
+      "clearance): No dose adjustment is needed. Monitor renal functions periodically",
+      "\u2022 Severe renal impairment (<30 mL/min creatinine clearance): No data.",
+      "\u2022 Renal and hepatic function baseline and periodically as clinically indicated."
+    ]
+  },
+  "Abemaciclib": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "\u2022 Mild or moderate renal impairment: No dose adjustment is necessary.",
+      "\u2022 Severe renal impairment: No data. Caution. Close monitoring for toxicity.",
+      "Renal: Increased serum creatinine (99%)."
+    ]
+  },
+  "Ribociclib": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Mild or moderate renal impairment: No dose adjustment is necessary.",
+      "\u2022 Severe renal impairment: Initial dose: 200mg.",
+      "Renal: Increased serum creatinine (8% to 65%).",
+      "Blood creatinine increases",
+      "Blood creatinine may increase. Evaluate for renal impairment."
+    ]
+  },
+  "Erlotinib": {
+    "thresholds": [],
+    "notes": [
+      "Epidermal Growth Factor Receptor (EGFR) Inhibitor; Tyrosine Kinase Inhibitor ,",
+      "with Epidermal Growth Factor Receptor (EGFR) activating mutations ( exon",
+      "o In patients with tumours without EGFR activating mutations, erlotinib is",
+      "Renal Impairment",
+      "\u2022 Severe renal impairment: use is not recommended.",
+      "\u2022 Renal functions"
+    ]
+  },
+  "Gefitinib": {
+    "thresholds": [
+      "\u2022 CrCl >20 ml/min: No dosage adjustment likely to be necessary.",
+      "\u2022 CrCl \u2264 20 ml/min: Limited data. Caution should be taken."
+    ],
+    "notes": [
+      "Antineoplastic Agent, Epidermal Growth Factor Receptor (EGFR) Inhibitor; Tyrosine",
+      "non-small cell lung cancer (NSCLC) with activating mutations of EGFR -TK (exon",
+      "Renal Impairment",
+      "\u2022 CrCl >20 ml/min: No dosage adjustment likely to be necessary.",
+      "\u2022 CrCl \u2264 20 ml/min: Limited data. Caution should be taken.",
+      "Renal: Increased serum creatinine (2%)."
+    ]
+  },
+  "Lapatinib": {
+    "thresholds": [],
+    "notes": [
+      "Antineoplastic Agent, Anti-HER2; Epidermal Growth Factor Receptor (EGFR)",
+      "Renal impairment",
+      "\u2022 Mild to moderate renal impairment: No dosage adjustment is necessary.",
+      "renal insufficiency, neutropenia, and/or electrolyte imbalances. Fatal cases have"
+    ]
+  },
+  "Everolimus": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Kidney and heart transplantation",
+      "immunological risk receiving an allogeneic renal or cardiac transplant (in",
+      "\u2022 Renal cell carcinoma",
+      "o Treatment of patients with advanced renal cell carcinoma, whose disease",
+      "o Adults with renal angiomyolipoma and tuberous sclerosis complex (TSC),",
+      "\u2022 Kidney and heart transplant"
+    ]
+  },
+  "Sorafenib": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Advanced renal cell carcinoma (RCC) patients with advanced renal cell",
+      "Renal Impairment",
+      "\u2022 No dose adjustment is necessary in renal impairment of any degree.",
+      "\u2022 Hepatocellular carcinoma and advanced renal cell carcinoma",
+      "Renal: Renal failure syndrome.",
+      "\u2022 Renal function test (in the elderly)"
+    ]
+  },
+  "Sunitinib": {
+    "thresholds": [],
+    "notes": [
+      "Renal cell carcinoma (RCC)",
+      "Sunitinib is indicated for the treatment of advanced/metastatic renal cell carcinoma",
+      "\u2022 Gastrointestinal stromal tumor (GIST) and Renal cell carcinoma (RCC)",
+      "Renal impairment",
+      "\u2022 No initial dose adjustment is recommended at any stage of renal impairment.",
+      "Renal: Increased serum creatinine (12% to 70%)."
+    ]
+  },
+  "Rituximab": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "\u2022 Renal functions",
+      "Renal toxicities",
+      "Monitor closely for signs of renal failure and discontinue rituximab in patients",
+      "with a rising serum creatinine or oliguria.",
+      "EGFR inhibitors"
+    ]
+  },
+  "Cetuximab": {
+    "thresholds": [],
+    "notes": [
+      "Antineoplastic Agent, Epidermal Growth Factor Receptor (EGFR) Inhibitor,",
+      "Colorectal Cancer (K-Ras wild-type, EGFR-expressing, metastatic disease)",
+      "Renal Impairment"
+    ]
+  },
+  "Pertuzumab": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Mild or moderate renal impairment: No dose modification is needed.",
+      "\u2022 Severe renal impairment: Limited data."
+    ]
+  },
+  "Trastuzumab": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "No dosage adjustments provided. No pharmacokinetic changes in renal impairment."
+    ]
+  },
+  "Nivolumab": {
+    "thresholds": [
+      "Renal: Increased serum creatinine (12% to 19%), kidney impairment (\u226417%)",
+      "Renal: Nephritis (\u22641%)."
+    ],
+    "notes": [
+      "4. Renal cell carcinoma (RCC)",
+      "4. Renal cell carcinoma (RCC) (Advanced)",
+      "Renal Impairment",
+      "\u2022 Mild or moderate renal impairment: No dose adjustment is required.",
+      "\u2022 Severe renal impairment: limited data.",
+      "Renal: Increased serum creatinine (12% to 19%), kidney impairment (\u226417%)"
+    ]
+  },
+  "Bevacizumab": {
+    "thresholds": [
+      "Renal: Renal fistula (\u22642%)."
+    ],
+    "notes": [
+      "paclitaxel, or with erlotinib in EGFR mutant patients.",
+      "Advanced and/or metastatic renal cell carcinoma",
+      "\u2022 In combination with erlotinib in EGFR mutant patients",
+      "\u2022 Renal Impairment",
+      "Renal: Increased serum creatinine (16%).",
+      "Renal: Renal fistula (\u22642%)."
+    ]
+  },
+  "Bortezomib": {
+    "thresholds": [
+      "CrCL > 20 ml/min/1.73 m2: No dose adjustment necessary.",
+      "CrCL < 20 ml/min/1.73 m2: No data."
+    ],
+    "notes": [
+      "\u2022 Renal Impairment",
+      "CrCL > 20 ml/min/1.73 m2: No dose adjustment necessary.",
+      "CrCL < 20 ml/min/1.73 m2: No data.",
+      "Renal impairment",
+      "Renal complications are frequent in patients with multiple myeloma. Patients",
+      "with renal impairment should be monitored closely."
+    ]
+  },
+  "Denosumab": {
+    "thresholds": [
+      "Crcl <30 mL/min: risk for hypocalcemia. Monitor calcium level closely."
+    ],
+    "notes": [
+      "Renal impairment",
+      "No dose adjustment is required in renal patients.",
+      "Crcl <30 mL/min: risk for hypocalcemia. Monitor calcium level closely.",
+      "\u2022 Patients with severe renal impairment are at higher risk of hypocalcemia.",
+      "Chronic kidney disease",
+      "\u2022 The presence of chronic kidney disease -mineral bone disorder (CKD -MBD)"
+    ]
+  },
+  "Loperamide": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Aprepitant": {
+    "thresholds": [
+      "Renal: Increased blood urea nitrogen (<3%)."
+    ],
+    "notes": [
+      "Renal Impairment",
+      "No dose adjustment is necessary with renal impairment or for patients undergoing",
+      "Renal: Increased blood urea nitrogen (<3%)."
+    ]
+  },
+  "Granisetron Dosage Form/ Strengths Solution for IV injection": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Ondansetron Dosage Form/ Strengths Solution for I": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment"
+    ]
+  },
+  "Palonosetron Dosage Form/ Strengths Solution for IV injection or Infusion": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "\u2022 End-stage renal disease with hemodialysis: No available data."
+    ]
+  },
+  "Domperidone": {
+    "thresholds": [],
+    "notes": [
+      "Altered kidney function",
+      "\u2022 Renal function; ECG (baseline and then periodically during therapy).",
+      "Renal impairment",
+      "Use with caution in patients with severe renal impairment; dosage and/or frequency",
+      "therapy. Monitor renal function regularly, particularly with long-term therapy."
+    ]
+  },
+  "Metoclopramide Dosage Forms/ Strengths Tablets, Scored tablet": {
+    "thresholds": [
+      "\u2022 CrCl >60 mL/minute: No dosage adjustment necessary.",
+      "\u2022 CrCl >15 to 60 mL/minute (Moderate to severe impairment): Dose should",
+      "\u2022 CrCl \u2264 15 ml/min (End-stage renal disease): Daily dose should be reduced",
+      "\u2022 CrCl \u2264 60 mL/minute (Moderate or severe renal impairment): 5 mg four"
+    ],
+    "notes": [
+      "A dose reduction should be considered, taking into account the kidney and liver",
+      "Renal Impairment",
+      "\u2022 CrCl >60 mL/minute: No dosage adjustment necessary.",
+      "\u2022 CrCl >15 to 60 mL/minute (Moderate to severe impairment): Dose should",
+      "\u2022 CrCl \u2264 15 ml/min (End-stage renal disease): Daily dose should be reduced",
+      "\u2022 CrCl \u2264 60 mL/minute (Moderate or severe renal impairment): 5 mg four"
+    ]
+  },
+  "Itopride Dosage Form/ Strengths Tablets": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Renal and urinary disorders: BUN (blood urea nitrogen) and creatinine"
+    ]
+  },
+  "Prucalopride": {
+    "thresholds": [
+      "\u2500 Severe renal impairment (CrCl <30 mL/minute): 1 mg once daily"
+    ],
+    "notes": [
+      "\u2022 Dosing: Altered Kidney Function",
+      "\u2500 No dose adjustment is required for patients with mild to moderate renal",
+      "\u2500 Severe renal impairment (CrCl <30 mL/minute): 1 mg once daily",
+      "\u2022 Renal impairment requiring dialysis.",
+      "\u2022 Use with caution in severe renal or hepatic impairment."
+    ]
+  },
+  "Simethicone Dosage Form /Strengths Chewable Tablets": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Hyoscine-N-butyl bromide/ Scopolamine butylbromide Dosage Form /Strengths Solution for I": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Treatment of acute spasm, as in renal or biliary colic.",
+      "Renal impairment",
+      "Pediatric, elderly, hepatic, or renal impairment patients"
+    ]
+  },
+  "Mebeverine Dosage Form/ Strengths Tablets": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment"
+    ]
+  },
+  "Dicyclomine (Dicycloverine) hydrochloride Dosage Form/ Strengths Oral syrup": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Trimebutine": {
+    "thresholds": [],
+    "notes": [
+      "\u2022 Dosing: Altered Kidney Function:",
+      "\u2500 IM and IV: Use with caution in renal impairment.",
+      "\u2022 In IM and IV administration, use with caution in patients with hepatic or kidney"
+    ]
+  },
+  "Ursodeoxycholic acid Dosage Form/ Strengths Tablets": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Renal: Increased serum creatinine (1%)."
+    ]
+  },
+  "Famotidine Dosage Form/ Strengths": {
+    "thresholds": [
+      "CrCl \u226530 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <30 mL/minute: Administer 50% or less of the usual dose.",
+      "CrCl \u226550 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <50 mL/minute: Administer 50% or less of the usual dose or continue"
+    ],
+    "notes": [
+      "Renal Impairment",
+      "CrCl \u226530 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <30 mL/minute: Administer 50% or less of the usual dose.",
+      "CrCl \u226550 mL/minute: No dosage adjustment is necessary.",
+      "CrCl <50 mL/minute: Administer 50% or less of the usual dose or continue",
+      "\u2022 Kidney function (before therapy)."
+    ]
+  },
+  "Esomeprazole Dosage Form/ Strengths": {
+    "thresholds": [
+      "Renal: Increased serum creatinine (\u22641%)."
+    ],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Severe renal insufficiency: Limited experience. Caution.",
+      "Renal: Increased serum creatinine (\u22641%).",
+      "Renal effects",
+      "\u2022 Acute tubulointerstitial nephritis can progress to renal failure. If suspected,"
+    ]
+  },
+  "Dexlansoprazole": {
+    "thresholds": [],
+    "notes": [
+      "Altered kidney function",
+      "\u2022 Renal: Increased serum creatinine"
+    ]
+  },
+  "Lansoprazole": {
+    "thresholds": [],
+    "notes": [
+      "Altered kidney function"
+    ]
+  },
+  "Omeprazole Dosage Form/ Strengths": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "Renal effects",
+      "\u2022 Acute tubulointerstitial nephritis can progress to renal failure. If suspected,"
+    ]
+  },
+  "Pantoprazole Dosage Form /Strengths Enteric-coated tablet": {
+    "thresholds": [],
+    "notes": [
+      "Renal impairment",
+      "Renal effects",
+      "\u2022 Acute tubulointerstitial nephritis can progress to renal failure. If suspected,"
+    ]
+  },
+  "Rabeprazole": {
+    "thresholds": [],
+    "notes": [
+      "Altered kidney function"
+    ]
+  },
+  "Mesalazine (Mesalamine) Dosage Form/ Strengths Tablet": {
+    "thresholds": [
+      "Renal: Decreased creatinine clearance (<3%)."
+    ],
+    "notes": [
+      "Renal impairment",
+      "\u2022 Mild to moderate renal impairment: Extreme caution. Utilize the lowest effective",
+      "\u2022 Contraindicated in severe renal impairment.",
+      "\u2022 Discontinue mesalamine if renal function deteriorates while on therapy.",
+      "\u2022 Severe liver or renal impairment.",
+      "Renal: Decreased creatinine clearance (<3%)."
+    ]
+  },
+  "Sulfasalazine Dosage Form/ Strengths Tablet": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "\u2022 Baseline renal impairment: Use should only be initiated if the benefits are",
+      "\u2022 Deterioration of renal function: Treatment should be discontinued.",
+      "\u2022 Renal function (including urinalysis): initially and at least at monthly intervals",
+      "\u2022 Assess baseline renal function and periodically during treatment.",
+      "\u2022 Treatment with sulfasalazine should be discontinued if renal function"
+    ]
+  },
+  "Lactulose Dosage Form/ Strengths Syrup or oral solution": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Polyethylene glycol 3350 (macrogol)": {
+    "thresholds": [],
+    "notes": [
+      "with impaired renal or cardiovascular function is not supported by clinical",
+      "Altered kidney function:",
+      "\u2022 No dosage adjustment necessary for any degree of kidney dysfunction (systemic",
+      "\u2022 Administered with caution in renal impairment or patients taking concomitant",
+      "medications that affect renal function.",
+      "tests (electrolytes, creatinine, and BUN) in these patients."
+    ]
+  },
+  "Bisacodyl Dosage Form/ Strengths Enteric-coated tablet": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "\u2022 In renal insufficient or elderly patients suffering from fluid loss, bisacodyl"
+    ]
+  },
+  "Sodium Picosulfate Dosage Form /Strengths Oral drops 7": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment",
+      "\u2022 May cause intestinal loss of fluids, which may result in dehydration. Renal",
+      "\u2022 Severe dehydration may cause tremors, blurred vision, fainting, or kidney"
+    ]
+  },
+  "Docusate sodium Dosage Form/ Strengths Oral solution or syrup": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Lubiprostone Dosage Form/ Strengths Capsule": {
+    "thresholds": [],
+    "notes": [
+      "Renal Impairment"
+    ]
+  },
+  "Bismuth subcitrate": {
+    "thresholds": [],
+    "notes": [
+      "Dosing: Altered kidney function: Adult/Pediatrics",
+      "\u2022 Severe kidney impairment.",
+      "result in fatal renal toxicity.",
+      "be taken into account in the treatment of patients with renal insufficiency or"
+    ]
+  }
+}

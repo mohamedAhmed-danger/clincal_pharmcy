@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clinical Pharmacist DSS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy:   #0f172a;
+    --navy2:  #1e293b;
+    --blue:   #2563eb;
+    --blue-l: #3b82f6;
+    --teal:   #0d9488;
+    --green:  #16a34a;
+    --amber:  #d97706;
+    --red:    #dc2626;
+    --bg:     #f1f5f9;
+    --card:   #ffffff;
+    --border: #e2e8f0;
+    --text:   #0f172a;
+    --muted:  #64748b;
+    --sidebar-w: 220px;
+  }
+
+  body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); display: flex; min-height: 100vh; }
+
+  /* ── Sidebar ── */
+  .sidebar {
+    width: var(--sidebar-w); background: var(--navy); color: #fff;
+    display: flex; flex-direction: column; position: fixed; top: 0; left: 0; height: 100vh; z-index: 100;
+  }
+  .sidebar-brand {
+    padding: 24px 20px 16px;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+  }
+  .sidebar-brand h2 { font-size: 14px; font-weight: 700; color: var(--blue-l); text-transform: uppercase; letter-spacing: .06em; }
+  .sidebar-brand p  { font-size: 11px; color: rgba(255,255,255,.4); margin-top: 2px; }
+
+  .nav { flex: 1; padding: 12px 0; }
+  .nav-item {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 20px; cursor: pointer; font-size: 13px; font-weight: 500;
+    color: rgba(255,255,255,.6); transition: all .15s; border-left: 3px solid transparent;
+  }
+  .nav-item:hover   { background: rgba(255,255,255,.07); color: #fff; }
+  .nav-item.active  { background: rgba(37,99,235,.25); color: #fff; border-left-color: var(--blue-l); }
+  .nav-item .icon   { font-size: 16px; width: 20px; text-align: center; }
+
+  .sidebar-footer { padding: 16px 20px; border-top: 1px solid rgba(255,255,255,.08); font-size: 11px; color: rgba(255,255,255,.3); }
+
+  /* ── Main ── */
+  .main { margin-left: var(--sidebar-w); flex: 1; display: flex; flex-direction: column; min-height: 100vh; }
+
+  .topbar {
+    background: var(--card); border-bottom: 1px solid var(--border);
+    padding: 14px 28px; display: flex; align-items: center; justify-content: space-between;
+    position: sticky; top: 0; z-index: 50;
+  }
+  .topbar h1 { font-size: 17px; font-weight: 700; }
+  .topbar .pill { background: var(--blue); color: #fff; font-size: 11px; padding: 3px 10px; border-radius: 20px; font-weight: 600; }
+
+  .content { padding: 24px 28px; flex: 1; }
+
+  /* ── Sections ── */
+  .section { display: none; }
+  .section.active { display: block; }
+
+  /* ── Cards ── */
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 20px; margin-bottom: 20px;
+  }
+  .card-title { font-size: 13px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 16px; }
+
+  /* ── Patient selector ── */
+  .patient-selector { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .patient-selector select { flex: 1; min-width: 200px; }
+
+  /* ── Patient card ── */
+  .patient-card {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 100%);
+    color: #fff; border-radius: 12px; padding: 20px 24px;
+    display: flex; gap: 32px; flex-wrap: wrap; margin-bottom: 20px;
+  }
+  .patient-card .field { display: flex; flex-direction: column; gap: 2px; }
+  .patient-card .label { font-size: 10px; text-transform: uppercase; color: rgba(255,255,255,.4); letter-spacing: .06em; }
+  .patient-card .value { font-size: 15px; font-weight: 600; }
+  .patient-card .name-area { flex: 1; }
+  .patient-card .name-area .value { font-size: 20px; }
+
+  /* ── Grid ── */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } }
+
+  /* ── Forms ── */
+  .form-group { margin-bottom: 14px; }
+  label { font-size: 12px; font-weight: 600; color: var(--muted); display: block; margin-bottom: 5px; }
+  input, select, textarea {
+    width: 100%; padding: 9px 12px; border: 1.5px solid var(--border);
+    border-radius: 8px; font-size: 13px; font-family: inherit;
+    background: #fff; color: var(--text); transition: border-color .15s;
+  }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--blue); }
+  select { cursor: pointer; }
+
+  /* ── Buttons ── */
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 9px 16px; border-radius: 8px; border: none; cursor: pointer;
+    font-size: 13px; font-weight: 600; font-family: inherit; transition: all .15s;
+  }
+  .btn-primary   { background: var(--blue);  color: #fff; }
+  .btn-primary:hover  { background: #1d4ed8; }
+  .btn-teal      { background: var(--teal);  color: #fff; }
+  .btn-teal:hover     { background: #0f766e; }
+  .btn-success   { background: var(--green); color: #fff; }
+  .btn-success:hover  { background: #15803d; }
+  .btn-danger    { background: var(--red);   color: #fff; }
+  .btn-danger:hover   { background: #b91c1c; }
+  .btn-outline   { background: transparent; color: var(--blue); border: 1.5px solid var(--blue); }
+  .btn-outline:hover  { background: var(--blue); color: #fff; }
+  .btn:disabled  { opacity: .5; cursor: not-allowed; }
+  .btn-sm { padding: 6px 12px; font-size: 12px; }
+
+  /* ── Badges ── */
+  .badge {
+    display: inline-block; padding: 3px 10px; border-radius: 20px;
+    font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+  }
+  .badge-success  { background: #dcfce7; color: #15803d; }
+  .badge-warning  { background: #fef3c7; color: #92400e; }
+  .badge-danger   { background: #fee2e2; color: #b91c1c; }
+  .badge-dark     { background: #1e293b; color: #fff; }
+  .badge-info     { background: #dbeafe; color: #1d4ed8; }
+  .badge-major    { background: #fee2e2; color: #b91c1c; }
+  .badge-moderate { background: #fef3c7; color: #92400e; }
+  .badge-minor    { background: #dbeafe; color: #1d4ed8; }
+
+  /* ── CrCl Panel ── */
+  .crcl-panel {
+    background: linear-gradient(135deg, #1e3a5f 0%, #1e293b 100%);
+    color: #fff; border-radius: 12px; padding: 24px;
+    display: flex; align-items: center; gap: 24px; flex-wrap: wrap;
+  }
+  .crcl-value { font-size: 48px; font-weight: 800; line-height: 1; }
+  .crcl-unit  { font-size: 14px; color: rgba(255,255,255,.5); margin-top: 4px; }
+  .crcl-details { display: flex; flex-direction: column; gap: 6px; }
+  .crcl-details .row { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+
+  /* ── Table ── */
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: var(--bg); padding: 10px 14px; text-align: left; font-size: 11px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; border-bottom: 1px solid var(--border); }
+  td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: #f8fafc; }
+
+  /* ── Warnings ── */
+  .warning-item {
+    padding: 12px 16px; border-radius: 8px; margin-bottom: 8px;
+    font-size: 13px; font-weight: 500; border-left: 4px solid;
+  }
+  .warning-critical { background: #fee2e2; color: #7f1d1d; border-color: var(--red); }
+  .warning-warning  { background: #fef3c7; color: #78350f; border-color: var(--amber); }
+  .warning-info     { background: #dbeafe; color: #1e3a8a; border-color: var(--blue); }
+
+  /* ── Lab trend ── */
+  .lab-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+  .lab-row:last-child { border-bottom: none; }
+  .lab-row .date { color: var(--muted); }
+  .lab-row .val  { font-weight: 700; }
+
+  /* ── Chat ── */
+  .chat-container { display: flex; flex-direction: column; height: 520px; }
+  .chat-messages  { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .bubble {
+    max-width: 75%; padding: 11px 15px; border-radius: 16px; font-size: 13px; line-height: 1.55;
+    white-space: pre-wrap; word-wrap: break-word;
+  }
+  .bubble-user { background: var(--blue); color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; }
+  .bubble-ai   { background: #f1f5f9; color: var(--text); align-self: flex-start; border-bottom-left-radius: 4px; border: 1px solid var(--border); }
+  .bubble-time { font-size: 10px; margin-top: 4px; opacity: .5; }
+  .chat-input-area {
+    display: flex; gap: 8px; padding: 14px 16px; border-top: 1px solid var(--border);
+    background: #f8fafc; border-radius: 0 0 12px 12px;
+  }
+  .chat-input-area input { flex: 1; border-radius: 24px; }
+  .typing-indicator { display: flex; gap: 4px; align-items: center; padding: 12px 16px; }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); animation: bounce 1.2s infinite; }
+  .dot:nth-child(2) { animation-delay: .2s; }
+  .dot:nth-child(3) { animation-delay: .4s; }
+  @keyframes bounce { 0%, 80%, 100% { transform: translateY(0); } 40% { transform: translateY(-8px); } }
+
+  /* ── Empty / Loading ── */
+  .empty { text-align: center; padding: 40px 20px; color: var(--muted); font-size: 14px; }
+  .empty .icon { font-size: 36px; margin-bottom: 10px; }
+  .loading { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; }
+  .spinner { width: 16px; height: 16px; border: 2px solid var(--border); border-top-color: var(--blue); border-radius: 50%; animation: spin .6s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* ── Alert ── */
+  .alert { padding: 12px 16px; border-radius: 8px; font-size: 13px; margin-bottom: 12px; }
+  .alert-error   { background: #fee2e2; color: #7f1d1d; border: 1px solid #fca5a5; }
+  .alert-success { background: #dcfce7; color: #14532d; border: 1px solid #86efac; }
+
+  /* ── Modal ── */
+  .modal-overlay { position: fixed; inset: 0; background: rgba(0,0,0,.5); z-index: 200; display: none; align-items: center; justify-content: center; }
+  .modal-overlay.open { display: flex; }
+  .modal { background: #fff; border-radius: 16px; width: 520px; max-width: 95vw; max-height: 90vh; overflow-y: auto; }
+  .modal-header { display: flex; justify-content: space-between; align-items: center; padding: 20px 24px; border-bottom: 1px solid var(--border); }
+  .modal-header h3 { font-size: 16px; font-weight: 700; }
+  .modal-close { background: none; border: none; cursor: pointer; font-size: 20px; color: var(--muted); }
+  .modal-body { padding: 24px; }
+  .modal-footer { padding: 16px 24px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 8px; }
+
+  /* ── Misc ── */
+  .flex { display: flex; }
+  .gap-2 { gap: 8px; }
+  .gap-3 { gap: 12px; }
+  .mb-1 { margin-bottom: 6px; }
+  .mb-2 { margin-bottom: 12px; }
+  .mb-3 { margin-bottom: 20px; }
+  .text-muted { color: var(--muted); font-size: 12px; }
+  .font-bold { font-weight: 700; }
+  .w-full { width: 100%; }
+  .no-data { color: var(--muted); font-size: 13px; padding: 20px; text-align: center; }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════ SIDEBAR ═══════════════════════════ -->
+<aside class="sidebar">
+  <div class="sidebar-brand">
+    <h2>💊 PharmDSS</h2>
+    <p>Clinical Decision Support</p>
+  </div>
+  <nav class="nav">
+    <div class="nav-item active" onclick="showSection('patients')">
+      <span class="icon">👤</span> Patients
+    </div>
+    <div class="nav-item" onclick="showSection('history')">
+      <span class="icon">🧪</span> Lab History
+    </div>
+    <div class="nav-item" onclick="showSection('medications')">
+      <span class="icon">💊</span> Medication Review
+    </div>
+    <div class="nav-item" onclick="showSection('report')">
+      <span class="icon">📋</span> Clinical Report
+    </div>
+    <div class="nav-item" onclick="showSection('chat')">
+      <span class="icon">🤖</span> AI Assistant
+    </div>
+  </nav>
+  <div class="sidebar-footer">Powered by Gemini 2.5 Flash<br>EDA Egypt Drug Database</div>
+</aside>
+
+<!-- ═══════════════════════════ MAIN ═══════════════════════════ -->
+<main class="main">
+  <div class="topbar">
+    <h1 id="pageTitle">Patient Management</h1>
+    <div style="display:flex;align-items:center;gap:12px">
+      <span id="selectedPatientBadge" class="pill" style="display:none"></span>
+      <button class="btn btn-primary btn-sm" onclick="openNewPatientModal()">+ New Patient</button>
+    </div>
+  </div>
+
+  <div class="content">
+
+    <!-- Patient Selector (shown on all sections) -->
+    <div class="card mb-2">
+      <div class="patient-selector">
+        <select id="patientSelect" onchange="selectPatient(this.value)">
+          <option value="">— Select a patient —</option>
+        </select>
+        <button class="btn btn-outline btn-sm" onclick="loadPatients()">↻ Refresh</button>
+      </div>
+    </div>
+
+    <!-- Patient Info Card -->
+    <div id="patientCard" class="patient-card" style="display:none">
+      <div class="name-area field">
+        <span class="label">Patient Name</span>
+        <span class="value" id="pcName">—</span>
+        <span class="text-muted" id="pcId" style="margin-top:4px;font-size:11px;color:rgba(255,255,255,.4)"></span>
+      </div>
+      <div class="field"><span class="label">Age</span><span class="value" id="pcAge">—</span></div>
+      <div class="field"><span class="label">Sex</span><span class="value" id="pcSex">—</span></div>
+      <div class="field"><span class="label">Weight</span><span class="value" id="pcWeight">—</span></div>
+      <div class="field"><span class="label">Department</span><span class="value" id="pcDept">—</span></div>
+      <div class="field"><span class="label">Diagnosis</span><span class="value" id="pcDiag">—</span></div>
+    </div>
+
+    <!-- ── SECTION: Patients ── -->
+    <div id="section-patients" class="section active">
+      <div id="patientsTableWrap">
+        <div class="card">
+          <div class="card-title">All Patients</div>
+          <div id="patientsTableContent"><div class="empty"><div class="icon">👤</div>Loading patients…</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SECTION: Lab History ── -->
+    <div id="section-history" class="section">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Add Lab Entry</div>
+          <div class="form-group">
+            <label>Date</label>
+            <input type="date" id="labDate">
+          </div>
+          <div class="form-group">
+            <label>Serum Creatinine (mg/dL)</label>
+            <input type="number" id="labScr" step="0.01" min="0.1" placeholder="e.g. 1.8">
+          </div>
+          <button class="btn btn-teal w-full" onclick="addLab()">Save Lab Entry</button>
+        </div>
+        <div class="card">
+          <div class="card-title">Lab History Trend</div>
+          <div id="labTrendContent"><div class="no-data">Select a patient to view labs</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Creatinine Clearance (CrCl)</div>
+        <div id="crclPanel">
+          <div class="no-data">Calculate CrCl by selecting a patient with lab data</div>
+        </div>
+        <div style="margin-top:14px">
+          <button class="btn btn-primary" onclick="calculateCrCl()">📊 Calculate CrCl</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SECTION: Medication Review ── -->
+    <div id="section-medications" class="section">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title">Update Medications</div>
+          <div class="form-group">
+            <label>Drug Classes / Brand Names (comma-separated)</label>
+            <textarea id="medInput" rows="4" placeholder="e.g. ACE inhibitor, Metformin, Diuretic"></textarea>
+          </div>
+          <button class="btn btn-teal w-full" onclick="saveMedications()">💊 Save Medications</button>
+        </div>
+        <div class="card">
+          <div class="card-title">Current Medications</div>
+          <div id="currentMeds"><div class="no-data">Select a patient</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Brand → Generic Mapping</div>
+        <div id="mappingTable"><div class="no-data">Run mapping after selecting patient</div></div>
+        <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-primary" onclick="runMapping()">🔗 Map Drugs</button>
+          <button class="btn btn-danger" onclick="checkInteractions()">⚡ Check Interactions</button>
+        </div>
+      </div>
+
+      <div class="card" id="interactionCard" style="display:none">
+        <div class="card-title">Drug-Drug Interactions</div>
+        <div id="interactionsTable"></div>
+      </div>
+    </div>
+
+    <!-- ── SECTION: Clinical Report ── -->
+    <div id="section-report" class="section">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px">
+        <button class="btn btn-success" onclick="generateReport()">📋 Generate Full Report</button>
+      </div>
+      <div id="reportContent"><div class="empty"><div class="icon">📋</div><p>Select a patient and click Generate Full Report</p></div></div>
+    </div>
+
+    <!-- ── SECTION: Chat ── -->
+    <div id="section-chat" class="section">
+      <div class="card" style="padding:0;overflow:hidden">
+        <div style="padding:16px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:10px">
+          <span style="font-size:22px">🤖</span>
+          <div>
+            <div style="font-weight:700;font-size:14px">Gemini Clinical Assistant</div>
+            <div class="text-muted">Answers based on the selected patient's report</div>
+          </div>
+        </div>
+        <div class="chat-container">
+          <div class="chat-messages" id="chatMessages">
+            <div class="bubble bubble-ai">
+              Hello! I'm your clinical pharmacist AI assistant. Select a patient and ask me anything about their medications, renal function, or dose adjustments.
+            </div>
+          </div>
+          <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Ask about medications, dose adjustments, interactions…" onkeydown="if(event.key==='Enter') sendChat()">
+            <button class="btn btn-primary" onclick="sendChat()">Send ➤</button>
+          </div>
+        </div>
+      </div>
+      <div class="text-muted" style="margin-top:8px;text-align:center">The AI uses ONLY the patient's generated report. Ensure report is generated before chatting.</div>
+    </div>
+
+  </div><!-- /content -->
+</main>
+
+<!-- ═══════════════════════════ NEW PATIENT MODAL ═══════════════════════════ -->
+<div class="modal-overlay" id="newPatientModal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3>➕ New Patient</h3>
+      <button class="modal-close" onclick="closeNewPatientModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div id="modalAlert"></div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="np-name" placeholder="Ahmed Ali">
+        </div>
+        <div class="form-group">
+          <label>Age (years) *</label>
+          <input type="number" id="np-age" min="1" max="120" placeholder="65">
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Sex *</label>
+          <select id="np-sex">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Weight (kg) *</label>
+          <input type="number" id="np-weight" min="1" step="0.5" placeholder="70">
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Department</label>
+          <input type="text" id="np-dept" placeholder="Cardiology">
+        </div>
+        <div class="form-group">
+          <label>Diagnosis</label>
+          <input type="text" id="np-diag" placeholder="Hypertension">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Comorbidities</label>
+        <input type="text" id="np-comorbid" placeholder="CKD, T2DM, HTN">
+      </div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label>Admission Date</label>
+          <input type="date" id="np-adm">
+        </div>
+        <div class="form-group">
+          <label>Discharge Date</label>
+          <input type="date" id="np-dis">
+        </div>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-outline" onclick="closeNewPatientModal()">Cancel</button>
+      <button class="btn btn-primary" onclick="submitNewPatient()">Create Patient</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ═════════════════════════════════════════════════════════════════
+//  STATE
+// ═════════════════════════════════════════════════════════════════
+let currentPatient = null;
+let currentReport  = null;
+
+const sectionTitles = {
+  patients: 'Patient Management',
+  history: 'Lab History & CrCl',
+  medications: 'Medication Review',
+  report: 'Clinical Report',
+  chat: 'AI Chat Assistant',
+};
+
+// ═════════════════════════════════════════════════════════════════
+//  NAVIGATION
+// ═════════════════════════════════════════════════════════════════
+function showSection(name) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  document.getElementById('section-' + name).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(n => {
+    if (n.textContent.toLowerCase().includes(name === 'patients' ? 'patient' : name.slice(0,4))) n.classList.add('active');
+  });
+  document.getElementById('pageTitle').textContent = sectionTitles[name] || name;
+}
+
+// ═════════════════════════════════════════════════════════════════
+//  PATIENTS
+// ═════════════════════════════════════════════════════════════════
+async function loadPatients() {
+  const res  = await fetch('/patients');
+  const data = await res.json();
+  const patients = data.patients || [];
+
+  // Populate selector
+  const sel = document.getElementById('patientSelect');
+  const cur = sel.value;
+  sel.innerHTML = '<option value="">— Select a patient —</option>';
+  patients.forEach(p => {
+    const opt = document.createElement('option');
+    opt.value = p.id;
+    opt.textContent = `${p.name} (${p.id}) — ${p.department || 'No dept'}`;
+    sel.appendChild(opt);
+  });
+  if (cur) sel.value = cur;
+
+  // Patients table
+  if (!patients.length) {
+    document.getElementById('patientsTableContent').innerHTML = '<div class="no-data">No patients found. Add a new patient.</div>';
+    return;
+  }
+  let rows = patients.map(p => `
+    <tr>
+      <td><strong>${p.name}</strong><br><span class="text-muted">${p.id}</span></td>
+      <td>${p.age} yrs / ${p.sex}</td>
+      <td>${p.department || '—'}</td>
+      <td>${p.diagnosis || '—'}</td>
+      <td>
+        <button class="btn btn-primary btn-sm" onclick="selectPatient('${p.id}')">Select</button>
+      </td>
+    </tr>`).join('');
+  document.getElementById('patientsTableContent').innerHTML = `
+    <table>
+      <thead><tr><th>Name</th><th>Age / Sex</th><th>Department</th><th>Diagnosis</th><th>Action</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>`;
+}
+
+async function selectPatient(id) {
+  if (!id) {
+    currentPatient = null;
+    document.getElementById('patientCard').style.display = 'none';
+    document.getElementById('selectedPatientBadge').style.display = 'none';
+    return;
+  }
+  document.getElementById('patientSelect').value = id;
+  const res = await fetch('/patients/' + id);
+  currentPatient = await res.json();
+  updatePatientCard();
+  updateLabTrend();
+  updateCurrentMeds();
+}
+
+function updatePatientCard() {
+  if (!currentPatient) return;
+  const p = currentPatient;
+  document.getElementById('patientCard').style.display = 'flex';
+  document.getElementById('pcName').textContent  = p.name;
+  document.getElementById('pcId').textContent    = p.id + (p.department ? ' · ' + p.department : '');
+  document.getElementById('pcAge').textContent   = p.age + ' yrs';
+  document.getElementById('pcSex').textContent   = p.sex.charAt(0).toUpperCase() + p.sex.slice(1);
+  document.getElementById('pcWeight').textContent= p.weight + ' kg';
+  document.getElementById('pcDept').textContent  = p.department || '—';
+  document.getElementById('pcDiag').textContent  = p.diagnosis || '—';
+  const badge = document.getElementById('selectedPatientBadge');
+  badge.textContent = p.name;
+  badge.style.display = 'inline';
+}
+
+// ═════════════════════════════════════════════════════════════════
+//  LAB HISTORY
+// ═════════════════════════════════════════════════════════════════
+function updateLabTrend() {
+  const el = document.getElementById('labTrendContent');
+  if (!currentPatient || !currentPatient.labs?.length) {
+    el.innerHTML = '<div class="no-data">No lab entries yet</div>';
+    return;
+  }
+  const labs = [...currentPatient.labs].sort((a, b) => a.date.localeCompare(b.date));
+  el.innerHTML = labs.map(l => `
+    <div class="lab-row">
+      <span class="date">📅 ${l.date}</span>
+      <span class="val">${l.serum_creatinine} mg/dL</span>
+    </div>`).join('');
+}
+
+async function addLab() {
+  if (!currentPatient) return alert('Please select a patient first.');
+  const date = document.getElementById('labDate').value;
+  const scr  = parseFloat(document.getElementById('labScr').value);
+  if (!date || isNaN(scr) || scr <= 0) return alert('Enter a valid date and creatinine value.');
+
+  const res = await fetch('/patients/update', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({ patient_id: currentPatient.id, labs: [{date, serum_creatinine: scr}] })
+  });
+  const data = await res.json();
+  if (data.error) return alert('Error: ' + data.error);
+  currentPatient = data.patient;
+  updatePatientCard();
+  updateLabTrend();
+  document.getElementById('labDate').value = '';
+  document.getElementById('labScr').value  = '';
+  showToast('Lab entry saved ✓');
+}
+
+async function calculateCrCl() {
+  if (!currentPatient) return alert('Please select a patient first.');
+  if (!currentPatient.labs?.length) return alert('Add at least one lab entry first.');
+
+  const res  = await fetch('/analyze', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({patient_id: currentPatient.id})
+  });
+  const data = await res.json();
+  if (data.error) return alert('Error: ' + data.error);
+
+  const catColors = {
+    'Normal': '#16a34a', 'Mild impairment': '#d97706',
+    'Moderate impairment': '#dc2626', 'Severe impairment': '#0f172a'
+  };
+  const catBadge = {
+    'Normal': 'badge-success', 'Mild impairment': 'badge-warning',
+    'Moderate impairment': 'badge-danger', 'Severe impairment': 'badge-dark'
+  };
+  const cat = data.renal_category;
+
+  document.getElementById('crclPanel').innerHTML = `
+    <div class="crcl-panel">
+      <div>
+        <div class="crcl-value" style="color:${catColors[cat]||'#fff'}">${data.crcl}</div>
+        <div class="crcl-unit">mL / min</div>
+      </div>
+      <div class="crcl-details">
+        <div class="row">Renal Category: <span class="badge ${catBadge[cat]||'badge-info'}" style="margin-left:6px">${cat}</span></div>
+        <div class="row">Latest SCr: <strong style="margin-left:4px">${data.latest_creatinine} mg/dL</strong> (${data.latest_lab_date||''})</div>
+        <div class="row">Formula: Cockcroft-Gault</div>
+      </div>
+    </div>`;
+}
+
+// ═════════════════════════════════════════════════════════════════
+//  MEDICATIONS
+// ═════════════════════════════════════════════════════════════════
+function updateCurrentMeds() {
+  const el = document.getElementById('currentMeds');
+  if (!currentPatient?.medications?.length) {
+    el.innerHTML = '<div class="no-data">No medications on file</div>';
+    document.getElementById('medInput').value = '';
+    return;
+  }
+  const meds = currentPatient.medications;
+  document.getElementById('medInput').value = meds.join(', ');
+  el.innerHTML = meds.map(m => `<div style="display:inline-block;background:#f1f5f9;border:1px solid var(--border);padding:4px 12px;border-radius:20px;font-size:13px;margin:3px">${m}</div>`).join('');
+}
+
+async function saveMedications() {
+  if (!currentPatient) return alert('Please select a patient first.');
+  const raw   = document.getElementById('medInput').value;
+  const meds  = raw.split(',').map(m => m.trim()).filter(Boolean);
+  if (!meds.length) return alert('Enter at least one medication.');
+
+  const res  = await fetch('/patients/update', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({patient_id: currentPatient.id, medications: meds})
+  });
+  const data = await res.json();
+  if (data.error) return alert('Error: ' + data.error);
+  currentPatient = data.patient;
+  updateCurrentMeds();
+  showToast('Medications saved ✓');
+}
+
+async function runMapping() {
+  if (!currentPatient) return alert('Please select a patient first.');
+  const res  = await fetch('/analyze', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({patient_id: currentPatient.id})
+  });
+  const data = await res.json();
+  if (data.error) { document.getElementById('mappingTable').innerHTML = `<div class="alert alert-error">${data.error}</div>`; return; }
+
+  if (!data.mapped_drugs?.length) {
+    document.getElementById('mappingTable').innerHTML = '<div class="no-data">No medications to map</div>';
+    return;
+  }
+  const rows = data.mapped_drugs.map(d => `
+    <tr>
+      <td>${d.brand}</td>
+      <td>→</td>
+      <td><strong>${d.generic}</strong></td>
+      <td>${d.generic === 'unknown' ? '<span class="badge badge-danger">Not found</span>' : '<span class="badge badge-success">Mapped</span>'}</td>
+    </tr>`).join('');
+  document.getElementById('mappingTable').innerHTML = `
+    <table>
+      <thead><tr><th>Brand / Class</th><th></th><th>Generic Name</th><th>Status</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>`;
+}
+
+async function checkInteractions() {
+  if (!currentPatient) return alert('Please select a patient first.');
+  const res  = await fetch('/analyze', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({patient_id: currentPatient.id})
+  });
+  const data = await res.json();
+  if (data.error) return alert(data.error);
+
+  const card = document.getElementById('interactionCard');
+  card.style.display = 'block';
+  const el   = document.getElementById('interactionsTable');
+
+  if (!data.interactions?.length) {
+    el.innerHTML = '<div class="no-data" style="color:#16a34a">✅ No significant drug-drug interactions detected.</div>';
+    return;
+  }
+  const rows = data.interactions.map(i => `
+    <tr>
+      <td><strong>${i.drug_a}</strong></td>
+      <td><strong>${i.drug_b}</strong></td>
+      <td><span class="badge badge-${i.severity}">${i.severity.toUpperCase()}</span></td>
+      <td>${i.description}</td>
+    </tr>`).join('');
+  el.innerHTML = `
+    <table>
+      <thead><tr><th>Drug A</th><th>Drug B</th><th>Severity</th><th>Clinical Note</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>`;
+}
+
+// ═════════════════════════════════════════════════════════════════
+//  REPORT
+// ═════════════════════════════════════════════════════════════════
+async function generateReport() {
+  if (!currentPatient) return alert('Please select a patient first.');
+  document.getElementById('reportContent').innerHTML = '<div class="loading"><div class="spinner"></div> Generating clinical report…</div>';
+
+  const res  = await fetch('/report', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({patient_id: currentPatient.id})
+  });
+  const data = await res.json();
+  if (data.error) {
+    document.getElementById('reportContent').innerHTML = `<div class="alert alert-error">${data.error}</div>`;
+    return;
+  }
+  currentReport = data;
+  renderReport(data);
+}
+
+function renderReport(r) {
+  const catBadge = {
+    'Normal': 'badge-success', 'Mild impairment': 'badge-warning',
+    'Moderate impairment': 'badge-danger', 'Severe impairment': 'badge-dark'
+  };
+
+  // Warnings
+  const warningsHtml = r.warnings?.length
+    ? r.warnings.map(w => `<div class="warning-item warning-${w.level}">${w.message}</div>`).join('')
+    : '<div style="color:#16a34a;padding:10px">✅ No critical warnings</div>';
+
+  // Dose recs table
+  const doseRows = r.dose_recommendations?.map(d => `
+    <tr>
+      <td><strong>${d.drug}</strong></td>
+      <td><span class="badge ${catBadge[d.category]||'badge-info'}">${d.category}</span></td>
+      <td>${d.recommendation}</td>
+      <td>${d.has_eda_data ? '<span class="badge badge-info">EDA ✓</span>' : ''}</td>
+    </tr>`).join('') || '<tr><td colspan="4" class="no-data">No recommendations</td></tr>';
+
+  // Interactions
+  const ixnRows = r.interactions?.length
+    ? r.interactions.map(i => `
+      <tr>
+        <td><strong>${i.drug_a}</strong></td>
+        <td><strong>${i.drug_b}</strong></td>
+        <td><span class="badge badge-${i.severity}">${i.severity.toUpperCase()}</span></td>
+        <td>${i.description}</td>
+      </tr>`).join('')
+    : '<tr><td colspan="4" class="no-data" style="color:#16a34a">✅ No significant interactions</td></tr>';
+
+  // Lab trend
+  const labRows = r.lab_trend?.map(l => `
+    <div class="lab-row"><span class="date">${l.date}</span><span class="val">${l.serum_creatinine} mg/dL</span></div>`).join('') || '';
+
+  document.getElementById('reportContent').innerHTML = `
+    <!-- Summary row -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-bottom:20px">
+      ${statCard('CrCl', r.crcl + ' mL/min', '💧')}
+      ${statCard('Renal Status', r.renal_category, '🫘')}
+      ${statCard('Latest SCr', r.latest_creatinine + ' mg/dL', '🧪')}
+      ${statCard('Medications', r.mapped_drugs?.length || 0, '💊')}
+      ${statCard('Interactions', r.interactions?.length || 0, '⚡')}
+      ${statCard('Warnings', r.warnings?.length || 0, '⚠️')}
+    </div>
+
+    <!-- Warnings -->
+    <div class="card mb-2">
+      <div class="card-title">⚠️ Clinical Warnings</div>
+      ${warningsHtml}
+    </div>
+
+    <!-- Dose recs -->
+    <div class="card mb-2">
+      <div class="card-title">💊 Dose Adjustment Recommendations</div>
+      <table>
+        <thead><tr><th>Drug</th><th>Renal Category</th><th>Recommendation</th><th>Data Source</th></tr></thead>
+        <tbody>${doseRows}</tbody>
+      </table>
+    </div>
+
+    <!-- Interactions -->
+    <div class="card mb-2">
+      <div class="card-title">⚡ Drug-Drug Interactions</div>
+      <table>
+        <thead><tr><th>Drug A</th><th>Drug B</th><th>Severity</th><th>Clinical Note</th></tr></thead>
+        <tbody>${ixnRows}</tbody>
+      </table>
+    </div>
+
+    <!-- Lab trend -->
+    <div class="card">
+      <div class="card-title">🧪 Serum Creatinine Trend</div>
+      ${labRows || '<div class="no-data">No lab history</div>'}
+    </div>
+  `;
+}
+
+function statCard(label, value, icon) {
+  return `<div class="card" style="padding:16px;margin:0">
+    <div style="font-size:22px;margin-bottom:6px">${icon}</div>
+    <div style="font-size:20px;font-weight:800;line-height:1">${value}</div>
+    <div class="text-muted" style="margin-top:4px">${label}</div>
+  </div>`;
+}
+
+// ═════════════════════════════════════════════════════════════════
+//  CHAT
+// ═════════════════════════════════════════════════════════════════
+async function sendChat() {
+  if (!currentPatient) { alert('Please select a patient first.'); return; }
+  const input = document.getElementById('chatInput');
+  const msg   = input.value.trim();
+  if (!msg) return;
+  input.value = '';
+
+  appendBubble(msg, 'user');
+
+  // Typing indicator
+  const tid = appendTyping();
+
+  const res  = await fetch('/chat', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({patient_id: currentPatient.id, message: msg})
+  });
+  const data = await res.json();
+  removeTyping(tid);
+
+  if (data.error) {
+    appendBubble('Error: ' + data.error, 'ai');
+  } else {
+    appendBubble(data.reply, 'ai');
+  }
+}
+
+function appendBubble(text, role) {
+  const container = document.getElementById('chatMessages');
+  const now = new Date().toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
+  const div = document.createElement('div');
+  div.innerHTML = `<div class="bubble bubble-${role}">${escapeHtml(text)}<div class="bubble-time">${now}</div></div>`;
+  container.appendChild(div);
+  container.scrollTop = container.scrollHeight;
+}
+
+function appendTyping() {
+  const container = document.getElementById('chatMessages');
+  const id  = 'typing-' + Date.now();
+  const div = document.createElement('div');
+  div.id    = id;
+  div.innerHTML = `<div class="bubble bubble-ai typing-indicator"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>`;
+  container.appendChild(div);
+  container.scrollTop = container.scrollHeight;
+  return id;
+}
+
+function removeTyping(id) {
+  const el = document.getElementById(id);
+  if (el) el.remove();
+}
+
+function escapeHtml(text) {
+  return text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\n/g,'<br>');
+}
+
+// ═════════════════════════════════════════════════════════════════
+//  NEW PATIENT MODAL
+// ═════════════════════════════════════════════════════════════════
+function openNewPatientModal() {
+  document.getElementById('newPatientModal').classList.add('open');
+  document.getElementById('modalAlert').innerHTML = '';
+}
+function closeNewPatientModal() {
+  document.getElementById('newPatientModal').classList.remove('open');
+}
+
+async function submitNewPatient() {
+  const alertEl = document.getElementById('modalAlert');
+  const payload = {
+    name:           document.getElementById('np-name').value.trim(),
+    age:            document.getElementById('np-age').value,
+    sex:            document.getElementById('np-sex').value,
+    weight:         document.getElementById('np-weight').value,
+    department:     document.getElementById('np-dept').value.trim(),
+    diagnosis:      document.getElementById('np-diag').value.trim(),
+    comorbidities:  document.getElementById('np-comorbid').value.trim(),
+    admission_date: document.getElementById('np-adm').value,
+    discharge_date: document.getElementById('np-dis').value,
+    labs: [],
+    medications: [],
+  };
+  if (!payload.name || !payload.age || !payload.weight) {
+    alertEl.innerHTML = '<div class="alert alert-error">Name, age, and weight are required.</div>';
+    return;
+  }
+
+  const res  = await fetch('/patients/create', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify(payload)
+  });
+  const data = await res.json();
+  if (data.error) {
+    alertEl.innerHTML = `<div class="alert alert-error">${data.error}</div>`;
+    return;
+  }
+  closeNewPatientModal();
+  await loadPatients();
+  selectPatient(data.patient.id);
+  showToast('Patient created: ' + data.patient.name);
+}
+
+// ═════════════════════════════════════════════════════════════════
+//  TOAST
+// ═════════════════════════════════════════════════════════════════
+function showToast(msg) {
+  const t = document.createElement('div');
+  t.style.cssText = 'position:fixed;bottom:24px;right:24px;background:#0f172a;color:#fff;padding:12px 20px;border-radius:8px;font-size:13px;z-index:999;box-shadow:0 4px 12px rgba(0,0,0,.3)';
+  t.textContent = msg;
+  document.body.appendChild(t);
+  setTimeout(() => t.remove(), 3000);
+}
+
+// ═════════════════════════════════════════════════════════════════
+//  INIT
+// ═════════════════════════════════════════════════════════════════
+document.addEventListener('DOMContentLoaded', () => {
+  loadPatients();
+
+  // Set today's date as default for lab date
+  const today = new Date().toISOString().split('T')[0];
+  document.getElementById('labDate').value = today;
+  document.getElementById('np-adm').value  = today;
+});
+</script>
+</body>
+</html>
