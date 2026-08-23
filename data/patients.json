@@ -35,11 +35,17 @@
       {
         "date": "2026-01-04",
         "serum_creatinine": 0.96
+      },
+      {
+        "date": "2026-05-04",
+        "serum_creatinine": 12
       }
     ],
     "medications": [
       "Calcium channel blocker",
-      "Metformin"
+      "Metformin",
+      "Methotrexate",
+      "folic acid"
     ]
   },
   {
